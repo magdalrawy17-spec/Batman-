@@ -1,0 +1,74 @@
+{
+ "title": "한강 밑 지하철에 100톤짜리 문이 숨어 있는 진짜 이유",
+ "status": "승인 대기",
+ "object": "비상방수문",
+ "notice": "강물이 터널로 들어오는 장면은 재구성한 가상 상황입니다. 실제 사고가 아니며, 크기와 비율은 설명을 위해 단순하게 그렸습니다.",
+ "cells": [
+  {
+   "cell": "사건",
+   "ko": "한강 밑 지하철 터널로 강물이 쏟아지면, 어떻게 될까요?",
+   "voice": "한강 밑 지하철 터널로 강물이 쏟아지면, 어떻게 될까요?",
+   "en": "What if the Han River burst into a subway tunnel?",
+   "scene": "터널 안, 물이 카메라 쪽으로 밀려옴"
+  },
+  {
+   "cell": "안심",
+   "ko": "수인분당선은 한강 수면에서 50m 아래를 지납니다. 평소엔 터널 벽이 강물을 막아 주죠.",
+   "voice": "수인분당선은 한강 수면에서 오십 미터 아래를 지납니다. 평소엔 터널 벽이 강물을 막아 주죠.",
+   "en": "The Suin-Bundang Line runs 50 m below the surface, sealed by its walls.",
+   "scene": "한강 단면, 강바닥 아래로 불 켜진 열차가 지나감"
+  },
+  {
+   "cell": "뚜껑",
+   "ko": "그런데 이 벽이 뚫리면, 터널은 그대로 물길이 됩니다. 가까운 역까지 물이 번질 수 있죠.",
+   "voice": "그런데 이 벽이 뚫리면, 터널은 그대로 물길이 됩니다. 가까운 역까지 물이 번질 수 있죠.",
+   "en": "But if that wall breaks, the tunnel becomes a waterway to the stations.",
+   "scene": "강바닥이 갈라지고 파란 물이 터널 양쪽으로 번짐"
+  },
+  {
+   "cell": "반론",
+   "ko": "펌프로 퍼내면 되는 거 아니냐고요? 한강을 통째로 퍼낼 수는 없습니다.",
+   "voice": "펌프로 퍼내면 되는 거 아니냐고요? 한강을 통째로 퍼낼 수는 없습니다.",
+   "en": "Just pump it out? You can't pump out a whole river.",
+   "scene": "가는 펌프관과 굵은 빨간 화살표, 빨간 X"
+  },
+  {
+   "cell": "쌓기",
+   "ko": "그래서 터널 양 끝에 비상방수문을 숨겨 뒀습니다. 폭 7m, 높이 6m, 무게는 100톤이죠.",
+   "voice": "그래서 터널 양 끝에, 비상방수문을 숨겨 뒀습니다. 폭 칠 미터, 높이 육 미터, 무게는 백 톤이죠.",
+   "en": "So floodgates hide at both ends: 7 m wide, 6 m high, 100 tons.",
+   "scene": "판, 뼈대, 테두리가 차례로 끼워져 문이 완성됨"
+  },
+  {
+   "cell": "시험",
+   "ko": "감지기 36개가 물을 알아채면 제어반에 알립니다. 위험하면 문을 내려 물길을 끊죠.",
+   "voice": "감지기 서른여섯 개가 물을 알아채면, 제어반에 알립니다. 위험하면 문을 내려 물길을 끊죠.",
+   "en": "36 sensors alert the control panel. In danger, the gate drops to cut off the water.",
+   "scene": "문이 떨어지고 밀려온 물이 막힘, 빨간 화살표"
+  },
+  {
+   "cell": "진짜",
+   "ko": "설마 진짜 쓰냐고요? 2019년 5월 새벽, 5호선 마포역에서는 이런 문을 실제로 내려 봤습니다.",
+   "voice": "설마 진짜 쓰냐고요? 이천십구년 오월 새벽, 오호선 마포역에서는 이런 문을 실제로 내려 봤습니다.",
+   "en": "Is it real? Before dawn in May 2019, Mapo Station lowered one in a test.",
+   "scene": "한밤 터널에서 작업자들이 문이 내려오는 것을 지켜봄 (재구성)"
+  },
+  {
+   "cell": "불 켜기",
+   "ko": "오늘 한강 밑을 지난 여러분, 이 문을 알고 계셨나요?",
+   "voice": "오늘 한강 밑을 지난 여러분, 이 문을 알고 계셨나요?",
+   "en": "If you rode under the Han today, did you know about this gate?",
+   "scene": "노을이 진 잔잔한 한강, 그 아래로 열차가 지나감"
+  }
+ ],
+ "sources": [
+  {
+   "fact": "수인분당선 하저터널: 한강 수면에서 약 50m, 양 끝 비상방수문, 폭 7.05m, 높이 6.28m, 무게 100톤 (서울숲역 기준), 수위검출기 36개, 수위가 일정 수준을 넘으면 제어반에 통보하고 CCTV로 확인",
+   "url": "https://www.news1.kr/realestate/general/5441052"
+  },
+  {
+   "fact": "2019년 5월 3일 새벽 1시~3시 5호선 마포역 비상방수문 종합시험, 낙하와 인상 점검",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20190503500167"
+  }
+ ]
+}
