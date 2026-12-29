@@ -35,7 +35,23 @@ def check(d):
     return bad, n
 
 
+def advise(d):
+    """막지는 않고 권하는 것"""
+    tip = []
+    if not d.get("compare"):
+        tip.append("큰 숫자를 아는 물건에 빗댄 것이 없음 (compare)")
+    if not d.get("wrong"):
+        tip.append("화면에서 무너뜨릴 틀린 답이 없음 (wrong)")
+    for c in d["cells"]:
+        if c["cell"] in ("쌓기", "시험") and c.get("scene", "").count(",") + c.get("scene", "").count("→") < 1:
+            tip.append(f"{c['cell']} 칸 장면이 한 단계뿐임 (컷 안에서 두세 번 변하게)")
+    return tip
+
+
 if __name__ == "__main__":
-    bad, n = check(json.load(open(sys.argv[1], encoding="utf-8")))
+    d = json.load(open(sys.argv[1], encoding="utf-8"))
+    bad, n = check(d)
     print("\n".join("고칠 것: " + b for b in bad) or f"통과 (내레이션 {n}자, 대략 {n/5.8:.0f}초)")
+    for t in advise(d):
+        print("권함: " + t)
     sys.exit(bool(bad))
