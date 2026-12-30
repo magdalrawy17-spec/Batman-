@@ -35,4 +35,5 @@ export function start(){
   document.addEventListener('visibilitychange',()=>document.hidden?ac.suspend():ac.resume());
 }
 export function toggle(){on=!on;if(ac)master.gain.setTargetAtTime(on?.8:0,ac.currentTime,.08);return on}
+export function ding(i){if(!ac)return;const m=[74,76,78,81,83,86,88,90,93,95][i%10];note(m,ac.currentTime,1.6,.16,'sine');note(m+7,ac.currentTime+.09,1.6,.1,'sine')}
 export function chime(){if(!ac)return;bright=1;[74,78,81,86,90,93].forEach((m,i)=>note(m,ac.currentTime+i*.11,3,.14,'sine'))}

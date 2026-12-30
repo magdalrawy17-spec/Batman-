@@ -44,13 +44,13 @@ h1,h2,.hand{font-family:"Aref Ruqaa",serif;font-weight:700;margin:0;line-height:
 #ans{position:relative;height:60px;width:min(320px,86vw)}
 #ans button{position:absolute;top:0;min-width:140px}#yes{right:0}#no{left:0;background:#3b2230cc;color:var(--cream);transition:left .22s,top .22s}
 #no.run{position:fixed!important}
-#yay{justify-content:flex-start}#yay h2{font-size:clamp(46px,13vw,84px);margin-top:3vh}#yay p{margin:0;font-size:21px;text-shadow:0 1px 10px #2a1025}
+#yay,#kilo{justify-content:flex-start}#kg{position:fixed;top:calc(64px + env(safe-area-inset-top));left:50%;width:min(300px,70vw);transform:translateX(-50%);text-align:center;font-weight:700;opacity:0;transition:opacity .5s;pointer-events:none;text-shadow:0 1px 10px #2a1025}#kg.on{opacity:1}#kg div{height:16px;border-radius:8px;background:#3a2340aa;overflow:hidden;margin-bottom:6px}#kg i{display:block;height:100%;width:0;border-radius:8px;background:#ffc53d;transition:width .5s}#yay h2,#kilo h2{font-size:clamp(46px,13vw,84px);margin-top:3vh}#yay p,#kilo p{margin:0;font-size:21px;text-shadow:0 1px 10px #2a1025}
 #bars{position:fixed;inset:0;pointer-events:none}#bars:before,#bars:after{content:"";position:absolute;inset-inline:0;height:0;background:#170c17;transition:height 1s}#bars:before{top:0}#bars:after{bottom:0}#bars.on:before,#bars.on:after{height:9vh}
 #fade{position:fixed;inset:0;background:#2a1528;opacity:1;transition:opacity .7s;pointer-events:none}#fade.off{opacity:0}
 #stick{position:fixed;left:0;top:0;width:112px;height:112px;margin:-56px;border-radius:50%;border:2px solid #fff3dd88;background:#fff3dd1c;opacity:0;pointer-events:none;transition:opacity .2s}#stick i{position:absolute;left:32px;top:32px;width:44px;height:44px;border-radius:50%;background:#fff3ddcc}
 #stick.on{opacity:1}
-@media(max-height:480px){#title h1{margin-top:0;font-size:58px}#ask h2,#yay h2{font-size:42px}#paper{padding:16px 24px}#paper .msg{margin:4px 0;font-size:40px}#paper hr{margin:8px 0}}
-@media(min-aspect-ratio:1/1){#act{bottom:26px}#ask{padding-bottom:16px;padding-top:12px}#ask h2{font-size:clamp(36px,9vh,70px);line-height:1.2}#yay h2{margin-top:0;font-size:clamp(38px,11vh,80px)}}
+@media(max-height:480px){#title h1{margin-top:0;font-size:58px}#ask h2,#yay h2,#kilo h2{font-size:42px}#paper{padding:16px 24px}#paper .msg{margin:4px 0;font-size:40px}#paper hr{margin:8px 0}}
+@media(min-aspect-ratio:1/1){#act{bottom:26px}#ask{padding-bottom:16px;padding-top:12px}#ask h2{font-size:clamp(36px,9vh,70px);line-height:1.2}#yay h2,#kilo h2{margin-top:0;font-size:clamp(38px,11vh,80px)}}
 </style>
 </head>
 <body>
@@ -61,7 +61,9 @@ h1,h2,.hand{font-family:"Aref Ruqaa",serif;font-weight:700;margin:0;line-height:
 <div id="stick"><i></i></div>
 <button id="act"></button>
 <section class="layer" id="title"><div><h1 id="t-to"></h1><p id="t-from"></p></div><div><button id="start">ادخلي الجزيرة</button><small>شغّلي الصوت</small></div></section>
-<section class="layer" id="letter"><div id="paper"><div class="hand to" id="l-to"></div><div class="hand msg" id="l-msg"></div><div class="hand by" id="l-by"></div><hr><div><p>هسه باوعي للسما</p><button id="sky">يلا</button></div></div></section>
+<section class="layer" id="letter"><div id="paper"><div class="hand to" id="l-to"></div><div class="hand msg" id="l-msg"></div><div class="hand by" id="l-by"></div><hr><div><p>وأدري بيج تريدين كيلو ذهب...<br>ضامّه إلج بالجزيرة، دوري عليه</p><button id="sky">وينه؟</button></div></div></section>
+<div id="kg" role="status"><div><i></i></div><span></span></div>
+<section class="layer" id="kilo"><h2>كيلو ذهب كامل</h2><p>طلبات نوني أوامر</p></section>
 <section class="layer" id="ask"><h2><span id="a-to"></span><b id="a-q"></b></h2><div id="ans"><button id="yes">نعم</button><button id="no" tabindex="-1">لا</button></div></section>
 <section class="layer" id="yay" role="status"><h2>نعم، وألف نعم</h2><p id="y-p"></p></section>
 <div id="fade"></div>

@@ -1,7 +1,7 @@
 import * as T from 'three';
 import C from './config.js';
 import * as W from './world.js';
-import {Person} from './people.js';
+import {Person,goldBar} from './people.js';
 import * as A from './audio.js';
 const $=i=>document.getElementById(i),HEART='<svg class="h" viewBox="0 0 22 24"><path d="M11 22C-4 11-1 1 6 1c4 0 5 4 5 4s1-4 5-4c7 0 10 10-5 21z"/></svg>';
 $('t-to').textContent='إلى '+C.to;$('t-from').textContent='من '+C.from;$('l-to').textContent='إلى '+C.to+'،';$('l-msg').textContent=C.letter;$('l-by').textContent=C.from;
@@ -47,9 +47,25 @@ async function main(){
   $('start').onclick=()=>{A.start();$('start').blur();on('title',false);fade(()=>{state='walk';free=true;shot=null;cp.set(0,3.4,18);yaw=0;on('name');hint(matchMedia('(pointer:coarse)').matches?`اسحبي بإصبعج وروحي ل${C.from}`:`روحي ل${C.from} بالأسهم أو WASD`)})};
   $('mute').onclick=()=>{$('mute').classList.toggle('off',!A.toggle());$('mute').blur()};
   const read=()=>{state='letter';free=false;hint();on('letter');on('name',false);N.pose='shy'};
-  $('sky').onclick=async()=>{if(state!=='letter')return;state='sky';on('letter',false);$('sky').blur();N.pose='stand';
-    await fade(()=>{put(N,0,-6,Math.PI);put(B,1.3,-6.4,Math.PI);yaw=0;pitch=-.02;cp.set(0,3.6,-.6);free=follow=true;on('name');pl.o.visible=true;planeMode='pass';pT=0;hint('روحي باتجاه البحر... اكو شي بالأفق')});
-    await wait(5);on('say');await wait(4);on('say',false);const t0=t;while(N.root.position.z>-15&&t-t0<9)await wait(.2);ask()};
+  // فعالية كيلو الذهب
+  const bars=[[-2.4,-8],[-5.6,-11.2],[-9,-14.2],[-4.2,-16.4],[-.2,-12.6],[3.4,-9],[7.8,-5.4],[11.2,-3.6],[11,-12.2],[3.8,-17]].map(([x,z],i)=>{const o=new T.Group(),g=goldBar(.8);o.position.set(x,W.ground(x,z),z);o.add(g);
+    const l=new T.Mesh(new T.CylinderGeometry(.16,.3,5,16,1,true).translate(0,2.5,0),new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,vertexShader:'varying float h;void main(){h=position.y/5.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying float h;void main(){gl_FragColor=vec4(1.,.72,.2,.42*pow(1.-h,1.6));}'}));o.add(l);
+    const s=new T.Sprite(new T.SpriteMaterial({map:tex,color:'#ffb830',blending:T.AdditiveBlending,depthWrite:false,opacity:.6}));s.position.y=.5;s.scale.setScalar(1.7);o.add(s);o.visible=false;S.add(o);return{o,g,l,s,got:0,i}});
+  const arrow=new T.Mesh(new T.ConeGeometry(.13,.36,4).rotateX(Math.PI/2),new T.MeshStandardMaterial({color:'#ffc53d',emissive:'#c07800',emissiveIntensity:.7}));arrow.visible=false;S.add(arrow);
+  let got=0,sayOff=0;const say=(s,d)=>{$('say').firstChild.data=s;on('say');sayOff=t+d};
+  const weigh=()=>{$('kg').querySelector('i').style.width=got*10+'%';$('kg').querySelector('span').textContent=got*100+' غم من 1000'};
+  function hunt(dt){if(state!=='gold')return;let near=null,nd=1e9;for(const b of bars){const h=b.g;if(b.got){b.got+=dt;h.position.y+=dt*3.2;h.rotation.y+=dt*14;const k=Math.max(0,1-b.got*1.4);h.scale.setScalar(k||.001);b.l.scale.set(k||.001,1,k||.001);b.s.material.opacity=k;continue}
+      h.position.y=.45+Math.sin(t*2+b.i)*.1;h.rotation.y=t*1.3+b.i;const d=Math.hypot(b.o.position.x-n0.x,b.o.position.z-n0.z);if(d<1.05&&free){b.got=.001;got++;A.ding(got-1);weigh();hint();if(C.gold[got])say(C.gold[got],3);if(got===10)kilo()}else if(d<nd){nd=d;near=b}}
+    arrow.visible=!!near&&free;if(near){const a=Math.atan2(near.o.position.x-n0.x,near.o.position.z-n0.z);arrow.position.set(n0.x+Math.sin(a)*.55,n0.y+2.05+Math.sin(t*4)*.05,n0.z+Math.cos(a)*.55);arrow.rotation.y=a}}
+  const n0=N.root.position;
+  $('sky').onclick=async()=>{if(state!=='letter')return;state='gold';on('letter',false);$('sky').blur();N.pose='stand';
+    await fade(()=>{put(N,0,-5,Math.PI);put(B,1.3,-5.3,Math.PI);yaw=0;pitch=.08;cp.set(0,3.6,.4);bars.forEach(b=>b.o.visible=true);free=follow=true;on('name');weigh();on('kg');hint('اجمعي السبايك ورا السهم')})};
+  const kilo=async()=>{await wait(1.1);free=follow=false;on('kg',false);on('say',false);sayOff=0;on('name',false);
+    await fade(()=>{state='kilo';arrow.visible=false;bars.forEach(b=>b.o.visible=false);put(B,.5,-14,.0);put(N,-.55,-13.8,.35);N.v=B.v=0;B.pose='lift';B.gold.visible=true;N.pose='shy';const f=cam.aspect<1;shot=()=>[V(-.1,2.5,f?-8.9:-9.3),V(0,f?2.75:2.35,-14)];snap()});
+    A.chime();on('kilo');await wait(5.5);on('kilo',false);skyward()};
+  const skyward=async()=>{state='sky';
+    await fade(()=>{shot=null;B.gold.visible=false;B.pose=N.pose='stand';$('say').firstChild.data=C.bubble;put(N,0,-9,Math.PI);put(B,1.3,-9.4,Math.PI);yaw=0;pitch=-.02;cp.set(0,3.6,-3.6);free=follow=true;on('name');pl.o.visible=true;planeMode='pass';pT=0;hint('هسه باوعي للسما')});
+    await wait(5);say(C.bubble,4);await wait(4);const t0=t;while(N.root.position.z>-15&&t-t0<9)await wait(.2);ask()};
   const ask=async()=>{state='ask';hint();free=follow=false;on('name',false);await fade(()=>{put(N,-.62,-18.2,Math.PI/2);put(B,.62,-18.2,-Math.PI/2);N.v=B.v=0;B.pose='kneel';B.ring.visible=true;N.pose='shy';planeMode='hover';pT=0;const f=cam.aspect<1;shot=()=>[V(0,2.5,f?-12.4:-11.6),V(0,f?3.55:2.45,-22)];snap();petals=.6});
     await wait(1.6);on('ask')};
   const flee=e=>{e.preventDefault();const n=$('no'),r=n.getBoundingClientRect(),y=$('yes').getBoundingClientRect();if(!n.classList.contains('run')){n.style.left=r.left+'px';n.style.top=r.top+'px';n.classList.add('run');n.offsetWidth}
@@ -60,7 +76,8 @@ async function main(){
     burst(0,13,-44,true);await wait(5.5);on('yay',false);
     await fade(()=>{on('bars');planeMode='tour';pT=0;shot=()=>{const p=pl.o.position,f=cam.aspect<1,k=Math.min(1,pT/11);return f?[V(p.x+15-k*6,p.y+4-k*2,p.z-29),V(p.x+11.5,p.y-3.2,p.z)]:[V(p.x+13-k*9,p.y+3.5,p.z-21-k*3),V(p.x+7.5,p.y-2.2,p.z)]};move(0);snap()});
     await wait(9.5);await fade(()=>{on('bars',false);sit();state='free';planeMode='far';pT=0;snap()});hint('الجزيرة إلكم');await wait(5);hint()};
-  function sit(){const{x,z}=W.BENCH;put(N,x-.4,z+.02,Math.PI);put(B,x+.4,z+.02,Math.PI);N.v=B.v=0;N.pose=B.pose='sit';free=follow=false;on('name',false);shot=()=>[V(x-.2,2.75,z+(cam.aspect<1?6.6:5.2)),V(x-.1,2.35,z-6)];setAct('قومي',()=>{shot=null;put(N,x-.5,z+1.3,Math.PI);put(B,x+.7,z+1.3,Math.PI);N.pose=B.pose='stand';free=follow=true;yaw=0;pitch=.05;on('name')})}
+  const kb=goldBar(.75,true);kb.position.set(W.BENCH.x-1.45,W.ground(W.BENCH.x-1.45,W.BENCH.z+.5),W.BENCH.z+.5);kb.rotation.y=.3;kb.visible=false;S.add(kb);
+  function sit(){const{x,z}=W.BENCH;put(N,x-.4,z+.02,Math.PI);put(B,x+.4,z+.02,Math.PI);kb.visible=true;N.v=B.v=0;N.pose=B.pose='sit';free=follow=false;on('name',false);shot=()=>[V(x-.2,2.75,z+(cam.aspect<1?6.6:5.2)),V(x-.1,2.35,z-6)];setAct('قومي',()=>{shot=null;put(N,x-.5,z+1.3,Math.PI);put(B,x+.7,z+1.3,Math.PI);N.pose=B.pose='stand';free=follow=true;yaw=0;pitch=.05;on('name')})}
   const snap=()=>{const[x,y]=shot();cp.copy(x);cl.copy(y)};
   function move(dt){pT+=dt;const o=pl.o;let x,y,z,r=0;if(!planeMode)return;
     if(planeMode==='pass'){x=-52+pT*3.6;y=13.5;z=-62}
@@ -76,7 +93,7 @@ async function main(){
     for(const p of[N,B]){const q=p.root.position,f=W.floor(q.x,q.z);q.y+=(f-q.y)*Math.min(1,dt*14)}
     if(state==='walk'){const d=n.distanceTo(m);turn(B,Math.atan2(n.x-m.x,n.z-m.z),dt*3);if(d<9&&!main.w){main.w=1;B.wave=2.4}setAct(d<2.4?'افتحي الرسالة':null,read)}
     if(state==='free'&&free){const d=Math.hypot(n.x-W.BENCH.x,n.z-W.BENCH.z);setAct(d<2.2?'اكعدي':null,()=>{sit()})}
-    N.update(dt,t);B.update(dt,t);move(dt);if(planeMode)pl.update(t);fly(t);
+    N.update(dt,t);B.update(dt,t);hunt(dt);if(sayOff&&t>sayOff){sayOff=0;on('say',false)}move(dt);if(planeMode)pl.update(t);fly(t);
     W.crowns.forEach((c,i)=>{c.rotation.z=Math.sin(t*.9+i)*.035;c.rotation.x=Math.cos(t*.7+i*2)*.03});W.glows.forEach((g,i)=>{g.material.opacity=(.5+du.value*.5)*(.88+.12*Math.sin(t*7+i*3));g.scale.setScalar(1.1+du.value*1.5)});sk.clouds.forEach((c,i)=>c.position.x+=Math.sin(i)*dt*.12);
     if(party>0){party-=dt;bT-=dt;if(bT<=0){bT=calm?1.6:.65;burst((Math.random()-.5)*(cam.aspect<1?20:44),15+Math.random()*13,planeMode==='tour'?14+Math.random()*20:-52-Math.random()*8,Math.random()<.3)}}
     for(let i=0;i<PN;i++){const p=pv[i],k=i*3;if(p.l>0){p.l-=dt;const f=Math.exp(-dt*1.1);p.v.multiplyScalar(f);p.v.y-=dt*1.3;pp[k]+=p.v.x*dt;pp[k+1]+=p.v.y*dt;pp[k+2]+=p.v.z*dt;const q=Math.max(0,Math.min(1,p.l));pc[k]=p.c.r*q;pc[k+1]=p.c.g*q;pc[k+2]=p.c.b*q}else pc[k]=pc[k+1]=pc[k+2]=0}pg.attributes.position.needsUpdate=pg.attributes.color.needsUpdate=true;
@@ -88,11 +105,11 @@ async function main(){
     cam.position.copy(cp);cam.lookAt(cl);const f=state==='title'?V(0,0,0):n;sun.target.position.set(f.x,1,f.z-2);sun.position.set(f.x-9,18,f.z-24);
     if(state!=='title'&&!shot){tag('name',B,2.02);tag('say',B,2.3)}
   }
-  const q=V(0,0,0);function tag(i,p,h){q.copy(p.root.position);q.y+=h;q.project(cam);const e=$(i);e.style.visibility=q.z<1?'':'hidden';e.style.transform=`translate(-50%,-100%) translate(${((q.x+1)/2*innerWidth).toFixed(1)}px,${((1-q.y)/2*innerHeight).toFixed(1)}px)`}
+  const q=V(0,0,0);function tag(i,p,h){const e=$(i),w=e.offsetWidth/2+8;q.copy(p.root.position);q.y+=h;q.project(cam);e.style.visibility=q.z<1?'':'hidden';e.style.transform=`translate(-50%,-100%) translate(${Math.max(w,Math.min(innerWidth-w,(q.x+1)/2*innerWidth)).toFixed(1)}px,${((1-q.y)/2*innerHeight).toFixed(1)}px)`}
   on('title');update(.016);R.render(S,cam);$('fade').classList.add('off');
   let last=performance.now(),slow=0,manual=false;
   (function loop(now){requestAnimationFrame(loop);if(manual)return;const r=(now-last)/1000||0;last=now;update(Math.min(.05,r));R.render(S,cam);
     if(r>.03&&r<.2)slow++;else slow=Math.max(0,slow-1);if(slow>50&&pr>1){pr=Math.max(1,pr-.35);R.setPixelRatio(pr);size();slow=0}})(last);
-  if(location.hash==='#test')window.game={async run(s){manual=true;for(let i=0;i<s*30;i++){update(1/30);await 0}R.render(S,cam)},get state(){return state},N,B,keys,info:R.info,face(p,d=1.3){const h=p.root.position,r=p.root.rotation.y;cam.position.set(h.x+Math.sin(r+.5)*d,h.y+1.75,h.z+Math.cos(r+.5)*d);cam.lookAt(h.x,h.y+1.55,h.z);R.render(S,cam)}};
+  if(location.hash==='#test')window.game={async run(s){manual=true;for(let i=0;i<s*30;i++){update(1/30);await 0}R.render(S,cam)},get state(){return state},N,B,keys,bars,info:R.info,face(p,d=1.3){const h=p.root.position,r=p.root.rotation.y;cam.position.set(h.x+Math.sin(r+.5)*d,h.y+1.75,h.z+Math.cos(r+.5)*d);cam.lookAt(h.x,h.y+1.55,h.z);R.render(S,cam)}};
 }
 main().catch(e=>{console.error(e);$('fade').classList.add('off');$('hint').textContent='المتصفح ما يدعم العرض الثلاثي الأبعاد. افتحي الرابط بـ Chrome أو Safari.';$('hint').classList.add('on')});
