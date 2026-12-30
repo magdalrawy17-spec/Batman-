@@ -1,0 +1,1 @@
+{"name":"noor-gift","private":true,"type":"module","scripts":{"build":"node build.mjs","qr":"node qr.mjs"},"devDependencies":{"@fontsource/aref-ruqaa":"^6.0.0","@fontsource/tajawal":"^6.0.0","esbuild":"^0.28.2","jsqr":"^1.4.0","pngjs":"^7.0.0","qrcode":"^1.5.4","three":"^0.188.0"}}
