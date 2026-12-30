@@ -1,0 +1,22 @@
+{
+ "title": "새해마다 울리는 보신각종이 사실 조선의 종이 아닌 이유",
+ "status": "승인 대기",
+ "object": "종",
+ "cells": [
+  {"cell": "사건", "ko": "새해마다 울리는 보신각종, 사실 조선의 그 종이 아닙니다.", "en": "Seoul's New Year bell isn't the original Joseon bell.", "scene": "눈 내리는 새벽 보신각, 당목이 종을 치는 순간"},
+  {"cell": "안심", "ko": "원래 종은 1468년에 만들어졌죠. 500년을 버틴 종입니다.", "en": "The original was cast in 1468 and lasted 500 years.", "scene": "옛 종 둘레를 도는 카메라, 왼쪽 위 1468"},
+  {"cell": "뚜껑", "ko": "그런데 1979년, 종 안쪽에서 큰 금이 발견됩니다.", "en": "But in 1979, a large crack was found inside.", "scene": "종이 반으로 잘리며 안쪽 균열이 드러남"},
+  {"cell": "반론", "ko": "겉만 살짝 갈라진 거 아니냐고요? 감마선으로 들여다보니, 금의 깊이는 약 5cm였습니다.", "en": "Just a scratch? Gamma rays showed cracks about 5 cm deep.", "scene": "단면 확대, 빨간 치수선"},
+  {"cell": "쌓기", "ko": "그래서 1985년, 약 20톤짜리 새 종을 만들었습니다. 연구진은 모형 종까지 만들어 소리부터 실험했죠.", "en": "So in 1985 a new bell of about 20 tons was made, its sound first tested on model bells.", "scene": "작은 모형 종 옆으로 새 종이 내려와 걸림"},
+  {"cell": "시험", "ko": "종은 온몸이 함께 떨려야 웁니다. 아주 가까운 두 음이 겹치면, 소리가 커졌다 작아졌다 숨을 쉬죠.", "en": "A bell sings when its whole body vibrates. Two close tones overlap, and the sound breathes.", "scene": "종을 치자 몸체가 떨리고 바닥 물에 물결이 겹침, 빨간 화살표"},
+  {"cell": "진짜", "ko": "조선의 진짜 종은 지금, 국립중앙박물관에서 쉬고 있습니다.", "en": "The original now rests at the National Museum of Korea.", "scene": "조용히 놓인 옛 종 (재구성)"},
+  {"cell": "불 켜기", "ko": "올해도 33번 울릴 이 종에, 여러분은 어떤 소원을 비나요?", "en": "It will ring 33 times again. What will you wish for?", "scene": "노을빛 등불이 켜진 보신각"}
+ ],
+ "sources": [
+  {"fact": "1468년 제작. 1985년까지 사용 뒤 국립중앙박물관 이관 (500년은 두 해의 차이 517년을 줄인 말)", "url": "https://encykorea.aks.ac.kr/Article/E0028001"},
+  {"fact": "1979년 종 안쪽 큰 균열 발견", "url": "https://koreascience.kr/article/JAKO198516419563681.page"},
+  {"fact": "감마선 투과조사, 균열 깊이 5cm 안팎 (2005년 논문)", "url": "https://koreascience.kr/article/JAKO200522663515474.page?lang=ko"},
+  {"fact": "1985년 새 종 약 20톤, 모형종 실험", "url": "https://koreascience.kr/article/CFKO198511920211300.pdf"},
+  {"fact": "제야의 종 33번 타종", "url": "https://news.seoul.go.kr/culture/archives/24692"}
+ ]
+}

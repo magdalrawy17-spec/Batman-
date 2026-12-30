@@ -1,0 +1,80 @@
+{
+ "title": "한강 밑 지하철에 100톤짜리 문이 숨어 있는 진짜 이유",
+ "status": "5판 확정 (2026-12-30), 업로드는 사용자가 직접",
+ "object": "비상방수문",
+ "notice": "강물이 터널로 들어오는 장면은 재구성한 가상 상황입니다. 실제 사고가 아니며, 크기와 비율은 설명을 위해 단순하게 그렸습니다. 중형차 60여 대는 쏘나타 2.0 공차중량 1,475kg으로 계산했습니다.",
+ "cells": [
+  {
+   "cell": "사건",
+   "ko": "지금 한강 밑 지하철에는, 100톤짜리 문이 숨어 있습니다. 이 문이 내려오는 순간은, 한강물이 쏟아져 들어올 때죠.",
+   "voice": "지금 한강 밑 지하철에는, 백 톤짜리 문이 숨어 있습니다. 이 문이 내려오는 순간은, 한강물이 쏟아져 들어올 때죠.",
+   "en": "A 100-ton gate hides under the Han River. It drops when the river breaks in.",
+   "scene": "한강 풍경 → 땅속으로 내려감 → 터널에서 방수문이 떨어짐 → 물이 카메라를 덮침"
+  },
+  {
+   "cell": "안심",
+   "ko": "수인분당선을 타면, 한강 수면보다 50m 아래를 지납니다. 창밖이 깜깜해서 모를 뿐이죠.",
+   "voice": "수인분당선을 타면, 한강 수면보다 오십 미터 아래를 지납니다. 창밖이 깜깜해서 모를 뿐이죠.",
+   "en": "The Suin-Bundang Line runs 50 m below the river's surface. It's just too dark to notice.",
+   "scene": "한강 단면, 강바닥 아래로 불 켜진 열차가 지나감"
+  },
+  {
+   "cell": "뚜껑",
+   "ko": "그런데 만약, 벽이 뚫리면? 터널은 그대로 물길이 됩니다. 물이 가까운 역까지 번질 수 있죠.",
+   "voice": "그런데 만약, 벽이 뚫리면? 터널은 그대로 물길이 됩니다. 물이 가까운 역까지 번질 수 있죠.",
+   "en": "But if the wall breaks? The tunnel becomes a waterway to the stations.",
+   "scene": "강바닥이 갈라지고 파란 물이 터널 양쪽으로 번짐"
+  },
+  {
+   "cell": "반론",
+   "ko": "물을 퍼내면 되지 않냐고요? 한강을 통째로 퍼낼 순 없습니다.",
+   "voice": "물을 퍼내면 되지 않냐고요? 한강을 통째로 퍼낼 순 없습니다.",
+   "en": "Just pump it out? You can't pump out a whole river.",
+   "scene": "펌프를 돌려도 물이 계속 차오름 → 빨간 X"
+  },
+  {
+   "cell": "쌓기",
+   "ko": "그래서, 아예 막아 버립니다. 폭 7m, 높이 6m, 무게는 100톤입니다. 중형차 60여 대와 맞먹는 비상방수문이, 터널 양 끝에 숨어 있죠.",
+   "voice": "그래서, 아예 막아 버립니다. 폭 칠 미터, 높이 육 미터, 무게는 백 톤입니다. 중형차 육십여 대와 맞먹는 비상방수문이, 터널 양 끝에 숨어 있죠.",
+   "en": "So they block it. 7 m wide, 6 m high, 100 tons: as heavy as 60-odd midsize cars. One hides at each end.",
+   "scene": "판 → 뼈대 → 테두리로 문이 완성됨 → 옆에 승용차가 쌓임 (한 컷)"
+  },
+  {
+   "cell": "시험",
+   "ko": "감지기 36개가 물을 알아채면, 제어반에 알립니다. 그리고 위험하면, 문이 내려옵니다.",
+   "voice": "감지기 서른여섯 개가 물을 알아채면, 제어반에 알립니다. 그리고 위험하면, 문이 내려옵니다.",
+   "en": "36 sensors alert the control panel. And in danger, the gate comes down.",
+   "scene": "위는 강변 풍경, 아래는 단면. 물이 밀려옴 → 감지기 깜빡임 → 문이 떨어짐 → 막고 버팀 (한 컷)"
+  },
+  {
+   "cell": "진짜",
+   "ko": "설마 진짜 쓰냐고요? 2019년 5월 새벽, 5호선 마포역에서 이런 문을 실제로 내려 봤습니다.",
+   "voice": "설마 진짜 쓰냐고요? 이천십구년 오월 새벽, 오호선 마포역에서 이런 문을 실제로 내려 봤습니다.",
+   "en": "Is it real? Before dawn in May 2019, Mapo Station lowered a gate like this for real.",
+   "scene": "한밤 터널에서 작업자들이 문이 내려오는 것을 지켜봄 (재구성)"
+  },
+  {
+   "cell": "불 켜기",
+   "ko": "내일 한강 밑을 지날 때, 창밖을 한번 보세요. 그 문이 보일까요?",
+   "voice": "내일 한강 밑을 지날 때, 창밖을 한번 보세요. 그 문이 보일까요?",
+   "en": "Next time you pass under the Han, look out the window. Will you spot the gate?",
+   "scene": "노을이 진 잔잔한 한강, 그 아래로 열차가 지나감"
+  }
+ ],
+ "sources": [
+  {
+   "fact": "수인분당선 하저터널: 한강 수면에서 약 50m, 양 끝 비상방수문, 폭 7.05m, 높이 6.28m, 무게 100톤 (서울숲역 기준), 수위검출기 36개, 수위가 일정 수준을 넘으면 제어반에 통보하고 CCTV로 확인",
+   "url": "https://www.news1.kr/realestate/general/5441052"
+  },
+  {
+   "fact": "2019년 5월 3일 새벽 1시~3시 5호선 마포역 비상방수문 종합시험, 낙하와 인상 점검",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20190503500167"
+  },
+  {
+   "fact": "중형차(쏘나타 2.0) 공차중량 1,475kg → 100톤은 60여 대",
+   "url": "https://www.carnoon.co.kr/newcar/vehicle/11462-115235"
+  }
+ ],
+ "compare": "100톤 = 중형차 60여 대 (한 대 약 1.5톤으로 계산)",
+ "wrong": "펌프로 퍼내기: 돌려도 물이 계속 차오른다"
+}

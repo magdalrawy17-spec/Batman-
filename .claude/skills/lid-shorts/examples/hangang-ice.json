@@ -1,0 +1,69 @@
+{
+ "title": "한강이 꽁꽁 얼어도 사실 언 게 아닐 수 있는 이유",
+ "status": "승인 대기",
+ "object": "한강대교 교각",
+ "cells": [
+  {
+   "cell": "사건",
+   "ko": "한강이 꽁꽁 얼어도, 공식으로는 안 언 것일 수 있습니다.",
+   "en": "Even when the Han River looks frozen, officially it may not be.",
+   "scene": "얼음판이 번져 가는 한강 항공샷, 한강대교 교각 사이만 검은 물"
+  },
+  {
+   "cell": "안심",
+   "ko": "기상청 기록은 1906년부터 시작됩니다. 한강이 언 날을 해마다 적어 왔죠.",
+   "en": "Records began in 1906, noting the day the river froze each winter.",
+   "scene": "교각 쪽으로 다가가는 카메라, 왼쪽 위 작은 글자 1906"
+  },
+  {
+   "cell": "뚜껑",
+   "ko": "그런데 보는 곳은 딱 한 군데, 한강대교 2번과 4번 교각에서 상류로 100m쯤 되는 자리입니다.",
+   "en": "But only one spot counts: about 100 m upstream of piers 2 and 4 of Hangang Bridge.",
+   "scene": "카메라가 수면을 뚫고 내려가 교각과 강바닥 단면이 드러남"
+  },
+  {
+   "cell": "반론",
+   "ko": "얼음만 두꺼우면 되는 거 아니냐고요? 두께는 상관없습니다. 강물이 조금이라도 보이면 안 언 겁니다.",
+   "en": "Isn't thick ice enough? Thickness doesn't matter. If any water shows, it isn't frozen.",
+   "scene": "띠 모양 관측 구역이 빨간 테두리로 표시되고 물 한 줄기가 보임"
+  },
+  {
+   "cell": "쌓기",
+   "ko": "강은 위에서부터 업니다. 물이 식고, 살얼음이 뜨고, 조각끼리 붙어 뚜껑이 되죠.",
+   "en": "A river freezes from the top: water cools, thin ice floats, and the pieces lock into a lid.",
+   "scene": "잘린 강 모형 위에 얼음 조각이 하나씩 떠올라 맞물림"
+  },
+  {
+   "cell": "시험",
+   "ko": "하지만 이 자리는 깊고 물살이 빨라서, 웬만한 추위에는 뚜껑이 닫히지 않습니다.",
+   "en": "But here the water is deep and fast, so ordinary cold can't close the lid.",
+   "scene": "같은 모형에 빨간 물살 화살표, 얼음 조각이 밀려나 벌어짐"
+  },
+  {
+   "cell": "진짜",
+   "ko": "기상청 기록을 보면, 겨울 내내 한 번도 얼지 않은 해가 아홉 번입니다. 2019년과 2021년도 그랬죠.",
+   "en": "Weather agency records show nine winters with no freeze at all, including 2019 and 2021.",
+   "scene": "얼음 덮인 옛 한강이 지금의 물 흐르는 한강으로 바뀜 (재구성)"
+  },
+  {
+   "cell": "불 켜기",
+   "ko": "올겨울 여러분이 본 한강은, 정말 언 한강이었나요?",
+   "en": "The Han River you saw this winter: was it really frozen?",
+   "scene": "노을빛이 얼음과 교각에 닿는 조용한 강"
+  }
+ ],
+ "sources": [
+  {
+   "fact": "관측 1906년 시작, 한강대교 2번째와 4번째 교각 상류 100m 부근 띠 모양 구역, 두께와 무관, 강물이 보이지 않아야 결빙",
+   "url": "https://www.kma.go.kr/kma/flexer/html/press/2025/02/09/ATC202502090953162_40b0e946-6c60-4716-b676-93f44e833630.hwp.files/Sections1.html"
+  },
+  {
+   "fact": "결빙이 관측되지 않은 해 9차례 (2019년, 2021년 포함)",
+   "url": "https://www.kma.go.kr/kma/flexer/html/press2/2022/12/25/ATC202212251114501_33516a4c-56f3-4dc8-8ce5-5dafdb7df057.hwp.files/Sections1.html"
+  },
+  {
+   "fact": "관측 지점은 물살이 빠르고 수심이 깊음",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20120128011006"
+  }
+ ]
+}

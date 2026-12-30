@@ -1,0 +1,95 @@
+{
+ "title": "한국은행 금 104톤이 전부 런던 땅속에 있던 진짜 이유",
+ "status": "승인 대기",
+ "cells": [
+  {
+   "cell": "사건",
+   "ko": "한국은행 금고를 열어도, 금은 없었습니다. 104톤 전부, 런던 땅속에 있었죠.",
+   "voice": "한국은행 금고를 열어도, 금은 없었습니다. 백사 톤 전부, 런던 땅속에 있었죠.",
+   "en": "Open the Bank of Korea's vault and there was no gold. All 104 tons sat under London.",
+   "scene": "서울 도심 풍경 → 땅속으로 내려감 → 거대한 금고 문이 열림 → 텅 빈 선반"
+  },
+  {
+   "cell": "안심",
+   "ko": "금괴로 치면 약 8,400개. 한 덩어리로 뭉치면 한 변이 1.8m, 어른 키만 합니다.",
+   "voice": "금괴로 치면 약 팔천사백 개. 한 덩어리로 뭉치면 한 변이 일 점 팔 미터, 어른 키만 합니다.",
+   "en": "That's about 8,400 bars. Melted into one cube, just 1.8 m a side, as tall as an adult.",
+   "scene": "금괴가 쏟아져 쌓임 → 한 덩어리로 합쳐짐 → 옆에 선 사람과 키를 비교"
+  },
+  {
+   "cell": "뚜껑",
+   "ko": "그런데 왜 하필 런던일까요? 도심 땅 밑으로 내려가면, 금괴 40만 개가 쌓인 금고가 나옵니다.",
+   "voice": "그런데 왜 하필 런던일까요? 도심 땅 밑으로 내려가면, 금괴 사십만 개가 쌓인 금고가 나옵니다.",
+   "en": "But why London? Beneath the city lies a vault holding some 400,000 gold bars.",
+   "scene": "런던 거리 → 땅 단면을 따라 내려감 → 금괴 선반이 끝없이 이어짐, 불이 차례로 켜짐"
+  },
+  {
+   "cell": "반론",
+   "ko": "비상금이면 서울에 둬야 하지 않냐고요? 금덩이째로는, 급할 때 바로 쓰기 어렵습니다.",
+   "voice": "비상금이면 서울에 둬야 하지 않냐고요? 금덩이째로는, 급할 때 바로 쓰기 어렵습니다.",
+   "en": "Shouldn't an emergency fund stay in Seoul? Solid gold is hard to spend in a hurry.",
+   "scene": "서울 금고의 금을 꺼냄 → 트럭에 실음 → 비행기를 기다리는 사이 시계가 돎 → 빨간 X"
+  },
+  {
+   "cell": "쌓기",
+   "ko": "런던은 세계 금 거래의 중심입니다. 여기 두면 사고팔기도, 달러로 바꾸기도 쉽습니다. 빌려주고 수익도 낼 수 있죠.",
+   "voice": "런던은 세계 금 거래의 중심입니다. 여기 두면 사고팔기도, 달러로 바꾸기도 쉽습니다. 빌려주고 수익도 낼 수 있죠.",
+   "en": "London is the hub of gold trading. Kept here, it's easy to trade, swap for dollars, or lend for income.",
+   "scene": "금고 모형 한 컷: 금괴 선반이 채워짐 → 이름표만 바뀜 → 옆에 달러 묶음이 쌓임 (금은 제자리)"
+  },
+  {
+   "cell": "시험",
+   "ko": "그럼, 진짜 거기 있긴 할까요? 2023년 한국은행이 직접 가서, 205개를 골라 무게를 쟀습니다. 이상은 없었죠.",
+   "voice": "그럼, 진짜 거기 있긴 할까요? 이천이십삼년 한국은행이 직접 가서, 이백다섯 개를 골라 무게를 쟀습니다. 이상은 없었죠.",
+   "en": "But is it really there? In 2023 the Bank went and weighed 205 bars. All checked out.",
+   "scene": "선반에서 금괴를 꺼냄 → 0.4초 정적 → 저울에 '쿵' → 바늘이 흔들리다 멈춤 (한 컷)"
+  },
+  {
+   "cell": "진짜",
+   "ko": "그리고 2026년 12월, 13년 만에 금을 샀습니다. 350kg. 이번엔 국내에 보관합니다.",
+   "voice": "그리고 이천이십육년 십이월, 십삼 년 만에 금을 샀습니다. 삼백오십 킬로그램. 이번엔 국내에 보관합니다.",
+   "en": "Then in December 2026 it bought gold for the first time in 13 years: 350 kg, kept in Korea.",
+   "scene": "금괴 상자가 한국에 도착함 → 치수와 무게 표시 (재구성)"
+  },
+  {
+   "cell": "불 켜기",
+   "ko": "텅 비었던 금고, 이제 조금씩 채워질까요?",
+   "voice": "텅 비었던 금고, 이제 조금씩 채워질까요?",
+   "en": "Will that empty vault slowly fill up again?",
+   "scene": "1칸의 텅 빈 금고로 돌아옴, 선반 하나에 따뜻한 불이 켜짐, 서울 노을"
+  }
+ ],
+ "sources": [
+  {
+   "fact": "한국은행 보유 금 104톤(104.4톤) 전량을 영란은행에 보관해 왔음. 2026년 12월 14일 국내 생산 금 350kg 매입, 총 104.75톤",
+   "url": "https://www.segye.com/newsView/20261214517542"
+  },
+  {
+   "fact": "13년 만의 실물 금 매입 (2013년 이후 처음)",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=760860"
+  },
+  {
+   "fact": "런던이 금 거래의 중심이라 거래와 달러 환전이 원활하고 대여 수익도 가능. 1990년 영란은행으로 이전",
+   "url": "https://www.hankyung.com/article/202306050774i"
+  },
+  {
+   "fact": "2023년 5월 205개 골드바 표본 실사, 무게와 순도 이상 없음. 3개는 장부의 제련업자 표기가 틀려 고침",
+   "url": "https://www.etoday.co.kr/news/view/2254987"
+  },
+  {
+   "fact": "실물 금은 급할 때 바로 쓰기 어렵다는 판단",
+   "url": "https://magazine.hankyung.com/business/article/202609032258b"
+  },
+  {
+   "fact": "영란은행 금고에 금괴 약 40만 개(400,000 bars)",
+   "url": "https://www.bankofengland.co.uk/explainers/how-much-gold-is-kept-in-the-bank-of-england"
+  },
+  {
+   "fact": "금괴 하나 약 12.4kg → 104.4톤은 약 8,400개. 금 밀도 19.3으로 계산하면 5.4㎥, 한 변 약 1.8m (자체 계산)",
+   "url": "https://www.bankofengland.co.uk/statistics/gold"
+  }
+ ],
+ "compare": "금 104톤 = 한 변 약 1.8m 정육면체, 어른 키",
+ "wrong": "서울에 두기: 급할 때 런던 시장까지 옮기는 데 시간이 걸린다",
+ "notice": "금고 안의 모습과 금괴를 옮기는 장면은 재구성한 가상 장면이며 실제 구조와 다릅니다. 내레이션은 AI 음성입니다. 금괴 개수와 정육면체 크기는 무게와 밀도로 계산한 값입니다."
+}
