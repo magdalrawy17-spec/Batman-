@@ -47,7 +47,7 @@ export function room(S){
   const hp=[];for(let i=0;i<=14;i++){const u=i/14;hp.push(new T.Vector2(.025+.27*u**2.4,u*.5))}const hn=mesh(new T.LatheGeometry(hp,30),brass,-.08,1.12,-.1,gm);brass.side=T.DoubleSide;hn.rotation.set(.75,0,-.75);mesh(new T.TorusGeometry(.12,.014,8,20,2.2),brass,-.06,1.02,-.14,gm);
   // باب ورا
   box(1.15,2.35,.06,wal,.0,1.175,5.96,S);for(const y of[.6,1.65])box(.75,.8,.04,wal,0,y,5.92,S);mesh(new T.SphereGeometry(.04,14,10),brass,-.45,1.1,5.88,S);
-  return{glow,brass,fire(t){let v=0;ff.forEach((f,i)=>{const k=.75+.25*Math.sin(t*(7+i%4)+i*2.1);v+=k;f.scale.set(.2*k+.08,(.5-Math.abs(i-4)*.05)*k,1);f.position.y=.2+f.scale.y*.36});disc.rotation.y=t*3;return v/9},snow(dt,t){const a=sg.attributes.position;for(let i=0;i<SN;i++){sp[i*3+1]-=dt*(.22+(i%7)*.035);sp[i*3]+=Math.sin(t*.6+i)*dt*.07;if(sp[i*3+1]<0)sp[i*3+1]=4}a.needsUpdate=true}};
+  return{glow,brass,disc,fire(t){let v=0;ff.forEach((f,i)=>{const k=.75+.25*Math.sin(t*(7+i%4)+i*2.1);v+=k;f.scale.set(.2*k+.08,(.5-Math.abs(i-4)*.05)*k,1);f.position.y=.2+f.scale.y*.36});disc.rotation.y=t*3;return v/9},snow(dt,t){const a=sg.attributes.position;for(let i=0;i<SN;i++){sp[i*3+1]-=dt*(.22+(i%7)*.035);sp[i*3]+=Math.sin(t*.6+i)*dt*.07;if(sp[i*3+1]<0)sp[i*3+1]=4}a.needsUpdate=true}};
 }
 // شجرة: طبقات أغصان بخامة إبر
 export function tree(S,glow,star,LN){

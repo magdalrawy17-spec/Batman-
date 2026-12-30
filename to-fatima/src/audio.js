@@ -1,7 +1,7 @@
-import song from './song.mp3';
-import kiss from './kiss.mp3';
+import song from './piano.mp3';
+import kiss from './painting.mp3';
 import film from './film.mp3';
-let ac,master,rev,on=true,loop=null;
+let ac,master,rev,on=true,loop=null,raw=null;
 // الموسيقى الخلفية: ملف وحده حتى تفتح الصفحة بسرعة. توكف وقت العزف وترجع بعده
 let bg=null,bgG=null,bgOn=true,bgT=0;
 fetch('music.mp3').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{bg=new Audio(URL.createObjectURL(b));bg.loop=true;bgPlay()}).catch(()=>{});
@@ -9,9 +9,12 @@ function bgPlay(){if(!ac||!bg||!bgOn)return;if(!bgG){bgG=ac.createGain();bgG.gai
   if(bg.paused&&!document.hidden)bg.play().then(()=>bgOn?bgG.gain.setTargetAtTime(.8,ac.currentTime,.9):bg.pause(),()=>{})}
 export function music(v){if(bgOn===v)return;bgOn=v;clearTimeout(bgT);if(v){bgPlay();if(bgG)bgG.gain.setTargetAtTime(.8,ac.currentTime,.9)}else if(bgG){bgG.gain.setTargetAtTime(0,ac.currentTime,.3);bgT=setTimeout(()=>!bgOn&&bg.pause(),1600)}}
 for(const e of['pointerup','click'])addEventListener(e,()=>{if(ac){if(ac.state!=='running')ac.resume();bgPlay()}});
-// المقطع: 6 مازورات 6/8 بالضبط، كل ضغطة = نص مازورة
-export const STEP=.9741,STEPS=12;
-const S0=.0697,LEN=STEP*STEPS;
+// أغنية العزف: وقت كل نغمة تنضغط بالتسجيل (ثواني). إيقاعها حر، لهذا الأوقات مو متساوية
+const CUE=[.12,.59,1.24,1.81,2.18,2.88,3.66,4.57,4.99,5.6,6.16,6.51,7.23,8.13,9.31,9.78,10.44,11.04,12.03,12.87,13.84,14.27,15.52,15.92];
+// لفّة نظيفة: ذيل المقطع يتداخل ويا بدايته
+function mkLoop(x,s0,len,f){const sr=x.sampleRate,s=Math.round(s0*sr),N=Math.min(Math.round(len*sr),x.length-s),F=Math.min(f*sr|0,x.length-s-N),o=ac.createBuffer(x.numberOfChannels,N,sr);
+  for(let c=0;c<x.numberOfChannels;c++){const a=x.getChannelData(c),q=o.getChannelData(c);for(let i=0;i<N;i++)q[i]=a[s+i];for(let i=0;i<F;i++){const k=i/F;q[i]=a[s+i]*Math.sqrt(k)+a[s+N+i]*Math.sqrt(1-k)}}return o}
+const tidy=x=>mkLoop(x,.03,x.duration-.69,.6);
 export function start(){
   if(ac){if(ac.state!=='running')ac.resume();bgPlay();return}
   try{ac=new (window.AudioContext||window.webkitAudioContext)()}catch{return}
@@ -24,10 +27,7 @@ export function start(){
   const nb=ac.createBuffer(1,ac.sampleRate*5,ac.sampleRate),d=nb.getChannelData(0);let v=0;for(let i=0;i<d.length;i++){v=v*.97+(Math.random()*2-1)*.03;d[i]=v*3}
   const n=ac.createBufferSource();n.buffer=nb;n.loop=true;const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=420;f.Q.value=.8;const w=ac.createGain();w.gain.value=.07;
   const l=ac.createOscillator(),lg=ac.createGain();l.frequency.value=.09;lg.gain.value=.05;l.connect(lg).connect(w.gain);l.start();n.connect(f).connect(w).connect(master);n.start();
-  ac.decodeAudioData(song.slice().buffer).then(x=>{ // لفّة نظيفة: ذيل المقطع يتداخل ويا بدايته
-    const sr=x.sampleRate,N=Math.round(LEN*sr),s=Math.round(S0*sr),F=Math.min(.5*sr|0,x.length-s-N),o=ac.createBuffer(x.numberOfChannels,N,sr);
-    for(let c=0;c<x.numberOfChannels;c++){const a=x.getChannelData(c),q=o.getChannelData(c);for(let i=0;i<N;i++)q[i]=a[s+i];for(let i=0;i<F;i++){const k=i/F;q[i]=a[s+i]*Math.sqrt(k)+a[s+N+i]*Math.sqrt(1-k)}}
-    loop=o;if(free)resume()},()=>{});
+  ac.decodeAudioData(song.slice().buffer).then(x=>{raw=x;loop=tidy(x);if(free)resume()},()=>{});
   document.addEventListener('visibilitychange',()=>{if(document.hidden){ac.suspend();bg&&bg.pause()}else{ac.resume();bgPlay()}});bgPlay();
 }
 // أغاني اللوحات: تلف بنعومة لحد ما تكمّل
@@ -35,7 +35,7 @@ let cl=null;const CL={kiss,film},buf={};
 export async function clip(k){if(cl){const c=cl;cl=null;c.g.gain.setTargetAtTime(0,ac.currentTime,.35);if(c.s.buffer)c.s.stop(ac.currentTime+2.5)}
   if(!k||!ac||!CL[k])return;const me=cl={g:ac.createGain(),s:ac.createBufferSource()};me.g.gain.value=0;me.g.connect(master);me.s.connect(me.g);
   try{buf[k]??=await ac.decodeAudioData(CL[k].slice().buffer)}catch{return}
-  const x=buf[k],sr=x.sampleRate,F=.6*sr|0,N=x.length-F-(.06*sr|0),o=ac.createBuffer(x.numberOfChannels,N,sr),z=.03*sr|0;for(let c=0;c<x.numberOfChannels;c++){const i0=x.getChannelData(c),q=o.getChannelData(c);for(let i=0;i<N;i++)q[i]=i0[z+i];for(let i=0;i<F;i++)q[i]=i0[z+i]*Math.sqrt(i/F)+i0[z+N+i]*Math.sqrt(1-i/F)}
+  const x=buf[k],o=k==='kiss'?mkLoop(x,.0697,11.6892,.5):tidy(x); // أغنية اللوحة الصفراء: 6 مازورات بالضبط
   me.s.buffer=o;me.s.loop=true;me.s.start();if(cl===me)me.g.gain.setTargetAtTime(.9,ac.currentTime,.25);else me.s.stop()}
 export function toggle(){on=!on;if(ac)master.gain.setTargetAtTime(on?.85:0,ac.currentTime,.08);return on}
 // صوت بيانو: توافقيات تخفت
@@ -47,15 +47,15 @@ export function note(m,vel=.5,delay=0){
 export const chord=(a,v=.2,roll=.03)=>a.forEach((m,i)=>note(m,v,i*roll));
 export const shimmer=()=>[86,90,93,98,102,105,110].forEach((m,i)=>note(m,.16,i*.075));
 
-// العزف: كل ضغطة تمشّي الأغنية خطوة، وإذا ماكو ضغطة توكف وتنتظر
+// العزف: كل ضغطة تمشّي الأغنية للنغمة الجاية، وإذا ماكو ضغطة توكف وتنتظر
 let fed=0,src=null,sg=null,t0=0,from=0,free=false;
-const pos=()=>src?from+(ac.currentTime-t0)/STEP:fed;
-function resume(){if(!ac||!loop||src)return;sg=ac.createGain();const n=ac.currentTime+.01;sg.gain.setValueAtTime(0,n);sg.gain.linearRampToValueAtTime(.9,n+.03);sg.connect(master);
-  src=ac.createBufferSource();src.buffer=loop;src.loop=true;src.connect(sg);from=fed-(free?0:1);if(from<0)from=0;src.start(n,(from%STEPS)*STEP);t0=n}
-function release(tail=.22){if(!src)return;const n=ac.currentTime;sg.gain.setTargetAtTime(0,n,tail);const s=sg,r=ac.createGain();r.gain.value=.5;s.connect(r).connect(rev);src.stop(n+tail*6);src=null;sg=null}
-export const ready=()=>!ac||!loop||fed-pos()<.62; // وقت المفتاح الجاي
-export function step(){if(!ready())return false;fed++;if(ac&&loop&&!src)resume();return true}
-export function tick(){if(src&&!free&&pos()>fed+.1)release();return !src&&fed>0}
-export function setFree(){free=true;if(!src)resume()}
+const lim=()=>fed<CUE.length?CUE[fed]-.1:1e9,pos=()=>src?from+ac.currentTime-t0:lim();
+function resume(){const b=free?loop:raw;if(!ac||!b||src)return;sg=ac.createGain();const n=ac.currentTime+.01;from=free?0:Math.max(0,CUE[fed-1]-.03);sg.gain.setValueAtTime(0,n);sg.gain.linearRampToValueAtTime(1,n+(free?.6:.015));sg.connect(master);
+  src=ac.createBufferSource();src.buffer=b;src.loop=free;src.connect(sg);src.start(n,from);t0=n}
+function release(tail=.045){if(!src)return;const n=ac.currentTime;sg.gain.setTargetAtTime(0,n,tail);const s=sg,r=ac.createGain();r.gain.value=.5;s.connect(r).connect(rev);src.stop(n+tail*7);src=null;sg=null}
+export const ready=()=>!ac||!raw||!src||lim()-pos()<.4; // وقت المفتاح الجاي
+export function step(){if(fed>=CUE.length||!ready())return false;fed++;if(ac&&raw&&!src)resume();return true}
+export function tick(){if(src&&!free&&pos()>lim())release();return !src&&fed>0}
+export function setFree(){release(.3);free=true;resume()}
 export function reset(){release(.4);fed=0;free=false}
 export const probe=()=>{const a=ac.createAnalyser();a.fftSize=8192;master.connect(a);return()=>{const d=new Float32Array(8192);a.getFloatTimeDomainData(d);return{state:ac.state,clip:cl&&+cl.g.gain.value.toFixed(2),bg:bg&&{t:+bg.currentTime.toFixed(1),paused:bg.paused,g:+(bgG?.gain.value||0).toFixed(2),d:bg.duration},len:loop?.duration,fed,pos:+pos().toFixed(2),playing:!!src,rms:+Math.sqrt(d.reduce((s,x)=>s+x*x,0)/8192).toFixed(3)}}};

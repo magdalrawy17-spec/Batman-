@@ -5,11 +5,12 @@ import {Person} from './people.js';
 import {jewelBox,worn,starTex,tick as shine} from './jewel.js';
 import * as A from './audio.js';
 import {gallery} from './art.js';
+import {bake} from './bake.js';
 import {gifts,GP} from './games.js';
 const $=i=>document.getElementById(i),V=(x,y,z)=>new T.Vector3(x,y,z),on=(i,v=true)=>$(i).classList.toggle('on',v),L=T.MathUtils.lerp;
 $('f-p').textContent=C.frost;$('f-b').textContent=C.enter;$('l-to').textContent=C.to+'،';$('l-by').textContent=C.from;$('l-x').textContent=C.close;C.letter.forEach(s=>{const p=document.createElement('p');p.textContent=s;$('l-b').append(p)});
 // لحن الأغنية: 12 نغمة باللفّة، وأوتار أحمد
-const TUNE=[69,67,64,64,66,73,74,62,67,74,64,66],CH=[[43,59],[43,62],[45,61],[45,64],[50,57],[49,57],[43,59],[43,62],[43,59],[43,62],[45,61],[42,57]],TOTAL=24;
+const TUNE=[73,66,69,66,74,69,71,64,66,69,66,73,68,66,73,66,69,66,69,71,71,69,66,73],CH=[[52,64],[54,61],[45,57],[45,57],[52,61],[52,61],[54,62],[47,59],[52,64],[52,62],[52,62],[45,61]],TOTAL=24;
 
 async function main(){
   await Promise.all(['700 40px "Aref Ruqaa"','400 20px Amiri','700 20px Amiri'].map(f=>document.fonts.load(f,'فاطمة')));
@@ -66,7 +67,7 @@ async function main(){
   const glowKey=m=>{if(goal===m)return;if(goal)KEY[goal].classList.remove('go');goal=m;if(m)KEY[m].classList.add('go')};
   function hit(m){A.start();press[m]=.2;const e=KEY[m];e.classList.add('dn');setTimeout(()=>e.classList.remove('dn'),160);
     if(state!=='play'||m!==goal||!A.step()){A.note(m,.22);return}
-    A.note(m,.4);A.note(m+12,.12);N.hit[done%2]=1;if(duet){A.chord(CH[done%12],.2);B.hit=[1,1]}
+    A.note(m,.2);A.note(m+12,.06);N.hit[done%2]=1;if(duet){A.chord(CH[done%12],.09);B.hit=[1,1]}
     const i=done++;const k=key3(m);lit=Math.round(done/TOTAL*LN);const l=tr.lights[Math.max(0,lit-3)].b.getWorldPosition(V(0,0,0));fly(k.getWorldPosition(V(0,0,0)).setY(.8),l,9);glowKey(null);hint();
     if(done===12){duet=true;hint(C.duet);B.look=.5;wait(2).then(()=>{B.look=0;hint()})}if(done===TOTAL)finale();void i}
   for(const m in KEY)KEY[m].addEventListener('pointerdown',e=>{e.preventDefault();hit(+m)});
@@ -132,7 +133,7 @@ async function main(){
   cv.onpointerup=cv.onpointercancel=e=>{dr=null;if(e.pointerId===joy.id){joy.id=null;joy.x=joy.y=0;stk.classList.remove('on')}if(e.pointerId===look.id)look.id=null};
 
   function update(dt){t+=dt;const due=timers.filter(q=>q[0]<=t);if(due.length){timers=timers.filter(q=>q[0]>t);due.forEach(q=>q[1]())}
-    if(state==='play'){const w=A.tick();if(A.ready())glowKey(TUNE[done%12]);if(w&&done&&!$('hint').classList.contains('on'))hint(C.wait)}
+    if(state==='play'){const w=A.tick();if(done<TOTAL&&A.ready())glowKey(TUNE[done]);if(w&&done&&!$('hint').classList.contains('on'))hint(C.wait)}
     if(auto)auto(dt);walk(dt);N.update(dt,t);B.update(dt,t);rm.snow(dt,t);gf.update(dt,t);for(const q of arts)q.update(dt,t);night+=(nightTo-night)*Math.min(1,dt*.7);artL+=((state==='art'||state==='look'?1:0)-artL)*Math.min(1,dt*2);hemi.intensity=HK[0]*(1-.55*night+.75*artL);fill.intensity=HK[1]*(1-.7*night);key.intensity=HK[2]*(1-.6*night);shake=Math.max(0,shake-dt);moon.intensity+=(moonTo-moon.intensity)*Math.min(1,dt*3);fr.intensity=1.2+3*rm.fire(t);if(say0&&t>say0){say0=0;on('say',false)}shine(t);bx.gl.update(open>.9?t:-1.4);if(wr.on)wr.update(t);
     let sum=0;tr.lights.forEach((l,i)=>{l.v+=((i<lit?1:0)-l.v)*Math.min(1,dt*4);const f=l.v*(.82+.18*Math.sin(t*2.3+i*1.7));sum+=l.v;l.b.material.color.set('#4a3a26').lerp(l.c,l.v);l.s.material.opacity=f*.7;l.s.scale.setScalar(.05+f*.13)});tl.intensity=sum/LN*7;
     const so=tr.ss.material;so.opacity+=(starOn-so.opacity)*Math.min(1,dt*3);tr.ss.scale.setScalar(.5+so.opacity*(.65+.08*Math.sin(t*3)));tr.st.material.emissiveIntensity=so.opacity*1.2;
@@ -144,8 +145,14 @@ async function main(){
     const[a,b]=shot();if(cut){cp.copy(a);cl.copy(b);cut=false}else{const k=1-Math.exp(-dt*(free?6:1.9));cp.lerp(a,k);cl.lerp(b,k)}cam.position.copy(cp);cam.lookAt(cl);
     if(say0&&sayFix){$('say').style.transform=`translate(-50%,0) translate(${innerWidth/2}px,${Math.max(84,innerHeight*.12)}px)`}else if(say0){cam.updateMatrixWorld();const q=B.root.position.clone();q.y+=B.b.position.y+1.18;q.project(cam);const e=$('say'),w=e.offsetWidth/2+10;e.style.transform=`translate(-50%,-100%) translate(${Math.max(w,Math.min(innerWidth-w,(q.x+1)/2*innerWidth))}px,${Math.max(130,(1-q.y)/2*innerHeight)}px)`}
   }
-  update(.016);R.render(S,cam);
-  let last=performance.now(),slow=0,manual=false;(function loop(now){requestAnimationFrame(loop);if(manual)return;const r=Math.max(0,(now-last)/1000||0);last=now;update(Math.min(.05,r));R.render(S,cam);if(r>.03&&r<.2)slow++;else slow=Math.max(0,slow-1);if(slow>50&&pr>1){pr=Math.max(1,pr-.35);R.setPixelRatio(pr);size();slow=0}})(last);
-  if(location.hash==='#test')window.game={hunt,artWalk,ending,arts,joy,GP,get label(){return label},probe:()=>A.probe(),A,openGift,gf,N,B,cam,S,R,T,async run(s){manual=true;for(let i=0;i<s*20;i++){update(.05);await 0;await 0}cut||R.render(S,cam)},get state(){return state},get goal(){return goal},get done(){return done},hit,face(p,d=1.1,a=.4){const h=p.root.position,r=p.root.rotation.y,y=p.b.position.y+.78;cam.position.set(h.x+Math.sin(r+a)*d,y+.05,h.z+Math.cos(r+a)*d);cam.lookAt(h.x,y-.05,h.z);R.render(S,cam)}};
+  // دمج الثابت، والظل يتحدث فريم إي وفريم لا
+  bake(S,[rm.disc,N.root,B.root,pn.o,tr.o,bx.o,gf.o,pk,arrow,...arts.map(q=>q.g)],false);for(const p of[N,B])bake(p.root,Object.values(p).flat().filter(o=>o?.isObject3D));
+  bake(pn.o,[...pn.keys,...pn.flames.flatMap(f=>[f.f,f.s])]);bake(tr.o,[tr.st,tr.ss,...tr.lights.flatMap(l=>[l.b,l.s])]);bake(bx.o,[bx.lid,bx.pad]);for(const g of gf.B)bake(g.g,[g.l]);for(const q of arts)bake(q.g,[q.pic]);
+  R.shadowMap.autoUpdate=false;let fr2=0;const draw=()=>{R.shadowMap.needsUpdate=!(fr2++&1);R.render(S,cam)};
+  update(.016);wr.show(true);gf.o.visible=true;R.compile(S,cam);wr.show(false);gf.o.visible=false;draw();
+  // هدفنا 60 فريم: إذا الجهاز ما يلحق ننزل الدقة شوية شوية، وإذا النزول ما فاد (وضع توفير الطاقة) نرجعها
+  let last=performance.now(),manual=false,n60=0,s60=0,tried=false;const full=pr;(function loop(now){requestAnimationFrame(loop);if(manual)return;const r=Math.max(0,(now-last)/1000||0);last=now;update(Math.min(.05,r));draw();
+    if(r>0&&r<.2){s60+=r;if(++n60===45){const v=s60/45;n60=s60=0;if(v>.0185&&!tried){if(pr>1){pr=Math.max(1,pr-.25);R.setPixelRatio(pr);size()}else{tried=true;if(v>.0315&&v<.035){pr=Math.min(full,1.5);R.setPixelRatio(pr);size()}}}}}})(last);
+  if(location.hash==='#test')window.game={hunt,artWalk,ending,arts,joy,GP,get label(){return label},probe:()=>A.probe(),A,openGift,gf,N,B,cam,S,R,T,async run(s){manual=true;for(let i=0;i<s*20;i++){update(.05);await 0;await 0}if(!cut){R.shadowMap.needsUpdate=true;R.render(S,cam)}},get state(){return state},get goal(){return goal},get done(){return done},hit,face(p,d=1.1,a=.4){const h=p.root.position,r=p.root.rotation.y,y=p.b.position.y+.78;cam.position.set(h.x+Math.sin(r+a)*d,y+.05,h.z+Math.cos(r+a)*d);cam.lookAt(h.x,y-.05,h.z);R.render(S,cam)}};
 }
 main().catch(e=>{console.error(e);on('frost',false);$('hint').textContent='المتصفح ما يدعم العرض الثلاثي الأبعاد. افتحي الرابط بـ Chrome أو Safari.';on('hint')});
