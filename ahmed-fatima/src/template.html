@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ليلة شتا لفاطمة</title>
+<meta name="claude:search" content="هدية تفاعلية ثلاثية الأبعاد بالعربي بأجواء كرسمس شتوية قديمة: شباك مغطى بالثلج ينمسح بالإصبع، بيانو كراند تعزف عليه فاطمة الأغنية نغمة نغمة فتضوي الشجرة، وبعدها علبة مخمل بيها طقم ألماس ورسالة من أحمد. Interactive 3D vintage Christmas piano gift.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+/*FONTS*/
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--ivory:#f7edd8;--ink:#33201a;--wine:#7a1a2b;--brass:#d8b56a;--b:env(safe-area-inset-bottom);--t:env(safe-area-inset-top)}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d1d2e;color:var(--ivory);font:400 20px/1.6 Amiri,serif;color-scheme:dark;overscroll-behavior:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;touch-action:none}#c{position:fixed;inset:0;width:100%;height:100%}
+#vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#0000 52%,#120708b8 118%)}
+button{font:700 22px/1 Amiri,serif;color:var(--ink);background:var(--ivory);border:0;border-radius:3px;padding:16px 30px 14px;min-height:52px;cursor:pointer;box-shadow:0 0 0 1px var(--brass),0 0 0 5px #33201acc,0 0 0 6px var(--brass);touch-action:manipulation}
+button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #fff;outline-offset:8px}
+.lay{position:fixed;inset:0;opacity:0;visibility:hidden;transition:opacity .8s,visibility .8s}.lay.on{opacity:1;visibility:visible}
+#frost canvas{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+#frost div{position:absolute;inset-inline:0;bottom:calc(44px + var(--b));text-align:center;pointer-events:none}#frost p{margin:0 0 22px;font-size:23px;color:#17324d;font-weight:700}#frost button{pointer-events:auto}
+#hint{position:fixed;z-index:3;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 148px);top:calc(14px + var(--t));padding:8px 18px 4px;border-radius:14px;background:#1b0b0ecc;text-align:center;font-size:22px;line-height:1.45;opacity:0;transition:opacity .6s;pointer-events:none;text-wrap:balance}#hint.on{opacity:1}
+#act{position:fixed;z-index:3;left:50%;bottom:calc(54px + var(--b));transform:translateX(-50%);white-space:nowrap;display:none}#act.on{display:block}
+#mute{position:fixed;z-index:6;top:calc(14px + var(--t));left:14px;width:46px;min-height:46px;padding:0;display:grid;place-items:center;background:#33201acc;color:var(--ivory);border-radius:50%;box-shadow:0 0 0 1px var(--brass)}#mute svg{width:22px}#mute.off .w,#mute:not(.off) .x{display:none}
+/* المفاتيح */
+#keys{direction:ltr;top:auto;height:calc(196px + var(--b));padding:12px max(8px,calc(50vw - 330px)) var(--b);background:#0d0908;border-top:3px solid var(--wine);transform:translateY(100%);transition:transform .8s,opacity .8s,visibility .8s;box-shadow:0 -1px 0 var(--brass)}#keys.on{transform:none}
+#kb{position:relative;height:100%;display:flex;gap:2px;touch-action:none}
+#kb i{flex:1;border-radius:0 0 6px 6px;background:linear-gradient(#e8dcc2,#fbf5e6 22%,#fbf5e6 86%,#d9ccb0);touch-action:none;cursor:pointer}
+#kb i.k{position:absolute;top:0;height:58%;width:8.6%;transform:translateX(-50%);background:linear-gradient(#2c2422,#0c0908 80%,#3a302d);border-radius:0 0 4px 4px}
+#kb i.dn{filter:brightness(.82)}#kb i.go{background:linear-gradient(#ffcf6b,#ffe9b0);box-shadow:0 0 26px 4px #ffbe4c;z-index:2;animation:pu 1s infinite alternate}#kb i.k.go{background:linear-gradient(#e59a22,#ffd982)}
+@keyframes pu{to{box-shadow:0 0 38px 11px #ffbe4c}}
+#say{position:fixed;left:0;top:0;z-index:1;pointer-events:none;background:var(--ivory);color:var(--ink);font-weight:700;font-size:20px;line-height:1.4;padding:8px 16px 5px;border-radius:18px;max-width:78vw;width:max-content;opacity:0;transition:opacity .25s}#say.on{opacity:1}
+/* الرسالة */
+#letter{display:grid;place-items:center;background:#1207088f;padding:20px;z-index:4}#paper{width:min(100%,430px);max-height:100%;overflow:auto;background:#f2e5c8;color:var(--ink);padding:38px 30px 30px;box-shadow:inset 0 0 60px #b8935277,0 24px 70px #000a;transform:translateY(50px) rotate(2deg);transition:transform 1s cubic-bezier(.2,.9,.3,1)}.on>#paper{transform:rotate(-1deg)}
+#paper h2,#paper .by{font:700 40px/1.4 "Aref Ruqaa",serif;color:var(--wine);margin:0}#paper h2{margin-bottom:14px}#paper p{margin:0 0 14px;font-size:22px;line-height:1.75}#paper .by{font-size:32px;text-align:end}#paper div{text-align:center;margin-top:22px}#paper button{background:var(--wine);color:var(--ivory);box-shadow:none}
+.big{font:700 clamp(40px,11vw,76px)/1.35 "Aref Ruqaa",serif;margin:0;text-align:center;text-shadow:0 2px 4px #000a,0 0 40px #000c;text-wrap:balance}
+#cap{pointer-events:none;padding:calc(64px + var(--t)) 20px 0}#cap p{margin:4px 0 0;text-align:center;text-shadow:0 1px 3px #000,0 0 16px #000}
+#fade{position:fixed;inset:0;z-index:2;background:#120708;opacity:0;transition:opacity .6s;pointer-events:none}#fade.on{opacity:1}
+@media(max-height:480px){#keys{height:128px}#hint{font-size:18px;top:10px}#cap{padding-top:12px}.big{font-size:36px}#act,#frost div{bottom:20px}#frost p{margin-bottom:10px}}
+@media(min-aspect-ratio:9/10){#cap.side{padding:0;inset:0 6vw 0 auto;width:26vw;display:grid;align-content:center}#cap.side .big{font-size:clamp(36px,5vw,72px)}}
+@media(prefers-reduced-motion:reduce){#kb i.go{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="صالون شتوي قديم بيه بيانو وشجرة كرسمس"></canvas>
+<div id="vig"></div><div id="fade"></div>
+<div id="hint" role="status"></div>
+<div id="say" role="status"></div>
+<section class="lay" id="cap"><h2 class="big" id="cap-t"></h2><p id="cap-p"></p></section>
+<section class="lay" id="keys"><div id="kb"></div></section>
+<button id="act"></button>
+<section class="lay" id="letter"><div id="paper"><h2 id="l-to"></h2><div id="l-b" style="text-align:start;margin:0"></div><p class="by" id="l-by"></p><div><button id="l-x"></button></div></div></section>
+<section class="lay on" id="frost" style="z-index:5"><canvas id="fc"></canvas><div><p id="f-p"></p><button id="f-b"></button></div></section>
+<button id="mute" aria-label="الصوت"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="x" d="m17 9.5 5 5m0-5-5 5"/></svg></button>
+<script>/*BUNDLE*/</script>
+</body>
+</html>

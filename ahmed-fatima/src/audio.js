@@ -1,0 +1,45 @@
+import song from './song.mp3';
+let ac,master,rev,on=true,loop=null;
+// المقطع: 6 مازورات 6/8 بالضبط، كل ضغطة = نص مازورة
+export const STEP=.9741,STEPS=12;
+const S0=.0697,LEN=STEP*STEPS;
+export function start(){
+  if(ac){ac.resume();return}
+  try{ac=new (window.AudioContext||window.webkitAudioContext)()}catch{return}
+  try{navigator.audioSession.type='playback'}catch{}
+  master=ac.createGain();master.gain.value=on?.85:0;master.connect(ac.createDynamicsCompressor()).connect(ac.destination);
+  rev=ac.createConvolver();const L=ac.sampleRate*2.6|0,b=ac.createBuffer(2,L,ac.sampleRate);
+  for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<L;i++)d[i]=(Math.random()*2-1)*(1-i/L)**3.2}
+  rev.buffer=b;const g=ac.createGain();g.gain.value=.32;rev.connect(g).connect(master);
+  // هوا الشتا
+  const nb=ac.createBuffer(1,ac.sampleRate*5,ac.sampleRate),d=nb.getChannelData(0);let v=0;for(let i=0;i<d.length;i++){v=v*.97+(Math.random()*2-1)*.03;d[i]=v*3}
+  const n=ac.createBufferSource();n.buffer=nb;n.loop=true;const f=ac.createBiquadFilter();f.type='bandpass';f.frequency.value=420;f.Q.value=.8;const w=ac.createGain();w.gain.value=.07;
+  const l=ac.createOscillator(),lg=ac.createGain();l.frequency.value=.09;lg.gain.value=.05;l.connect(lg).connect(w.gain);l.start();n.connect(f).connect(w).connect(master);n.start();
+  ac.decodeAudioData(song.slice().buffer).then(x=>{ // لفّة نظيفة: ذيل المقطع يتداخل ويا بدايته
+    const sr=x.sampleRate,N=Math.round(LEN*sr),s=Math.round(S0*sr),F=Math.min(.5*sr|0,x.length-s-N),o=ac.createBuffer(x.numberOfChannels,N,sr);
+    for(let c=0;c<x.numberOfChannels;c++){const a=x.getChannelData(c),q=o.getChannelData(c);for(let i=0;i<N;i++)q[i]=a[s+i];for(let i=0;i<F;i++){const k=i/F;q[i]=a[s+i]*Math.sqrt(k)+a[s+N+i]*Math.sqrt(1-k)}}
+    loop=o;if(free)resume()},()=>{});
+  document.addEventListener('visibilitychange',()=>document.hidden?ac.suspend():ac.resume());
+}
+export function toggle(){on=!on;if(ac)master.gain.setTargetAtTime(on?.85:0,ac.currentTime,.08);return on}
+// صوت بيانو: توافقيات تخفت
+export function note(m,vel=.5,delay=0){
+  if(!ac)return;const t=ac.currentTime+delay,f=440*2**((m-69)/12),o=ac.createGain(),lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.setValueAtTime(Math.min(9000,f*9),t);lp.frequency.exponentialRampToValueAtTime(f*2.2,t+1.6);o.connect(lp);lp.connect(master);lp.connect(rev);
+  const life=Math.min(4.5,3.2*(261/f)**.4);[1,.55,.3,.18,.1,.06].forEach((a,i)=>{const k=i+1;if(f*k>16000)return;const s=ac.createOscillator(),g=ac.createGain();s.frequency.value=f*k*Math.sqrt(1+.0004*k*k);
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(a*vel*.34,t+.004);g.gain.exponentialRampToValueAtTime(a*vel*.12,t+.35/k**.4);g.gain.exponentialRampToValueAtTime(.0001,t+life/k**.6);s.connect(g).connect(o);s.start(t);s.stop(t+life)});
+}
+export const chord=(a,v=.2,roll=.03)=>a.forEach((m,i)=>note(m,v,i*roll));
+export const shimmer=()=>[86,90,93,98,102,105,110].forEach((m,i)=>note(m,.16,i*.075));
+
+// العزف: كل ضغطة تمشّي الأغنية خطوة، وإذا ماكو ضغطة توكف وتنتظر
+let fed=0,src=null,sg=null,t0=0,from=0,free=false;
+const pos=()=>src?from+(ac.currentTime-t0)/STEP:fed;
+function resume(){if(!ac||!loop||src)return;sg=ac.createGain();const n=ac.currentTime+.01;sg.gain.setValueAtTime(0,n);sg.gain.linearRampToValueAtTime(.9,n+.03);sg.connect(master);
+  src=ac.createBufferSource();src.buffer=loop;src.loop=true;src.connect(sg);from=fed-(free?0:1);if(from<0)from=0;src.start(n,(from%STEPS)*STEP);t0=n}
+function release(tail=.22){if(!src)return;const n=ac.currentTime;sg.gain.setTargetAtTime(0,n,tail);const s=sg,r=ac.createGain();r.gain.value=.5;s.connect(r).connect(rev);src.stop(n+tail*6);src=null;sg=null}
+export const ready=()=>!ac||!loop||fed-pos()<.62; // وقت المفتاح الجاي
+export function step(){if(!ready())return false;fed++;if(ac&&loop&&!src)resume();return true}
+export function tick(){if(src&&!free&&pos()>fed+.1)release();return !src&&fed>0}
+export function setFree(){free=true;if(!src)resume()}
+export function reset(){release(.4);fed=0;free=false}
+export const probe=()=>{const a=ac.createAnalyser();a.fftSize=8192;master.connect(a);return()=>{const d=new Float32Array(8192);a.getFloatTimeDomainData(d);return{state:ac.state,len:loop?.duration,fed,pos:+pos().toFixed(2),playing:!!src,rms:+Math.sqrt(d.reduce((s,x)=>s+x*x,0)/8192).toFixed(3)}}};

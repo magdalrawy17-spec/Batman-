@@ -1,0 +1,1 @@
+{"name":"winter-piano-gift","private":true,"type":"module","scripts":{"build":"node build.mjs"},"devDependencies":{"@fontsource/amiri":"^6.0.0","@fontsource/aref-ruqaa":"^6.0.0","@fontsource/lalezar":"^6.0.1","esbuild":"^0.28.2","three":"^0.188.0"}}
