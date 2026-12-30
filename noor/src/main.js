@@ -1,7 +1,7 @@
 import * as T from 'three';
 import C from './config.js';
 import * as W from './world.js';
-import {Person,goldBar} from './people.js';
+import {Person,goldBar,weddingRing} from './people.js';
 import * as A from './audio.js';
 const $=i=>document.getElementById(i),HEART='<svg class="h" viewBox="0 0 22 24"><path d="M11 22C-4 11-1 1 6 1c4 0 5 4 5 4s1-4 5-4c7 0 10 10-5 21z"/></svg>';
 $('t-to').textContent='إلى '+C.to;$('t-from').textContent='من '+C.from;$('l-to').textContent='إلى '+C.to+'،';$('l-msg').textContent=C.letter;$('l-by').textContent=C.from;
@@ -37,7 +37,7 @@ async function main(){
   // الحالة
   let t=0,free=false,state='title',shot=null,follow=false,nearSeat=false,duskTo=0,planeMode=null,pT=0,bT=0,timers=[];const wait=s=>new Promise(r=>timers.push([t+s,r]));
   const on=(i,v=true)=>$(i).classList.toggle('on',v),hint=s=>{if(s)$('hint').textContent=s;on('hint',!!s)},fade=async f=>{$('fade').classList.remove('off');await wait(.75);f();$('fade').classList.add('off')};
-  let act=null;const setAct=(s,f)=>{if(act===s)return;act=s;on('act',!!s);if(s){$('act').textContent=s;$('act').onclick=()=>{setAct(null);f()}}};
+  let auto=null,act=null;const setAct=(s,f)=>{if(act===s)return;act=s;on('act',!!s);if(s){$('act').textContent=s;$('act').onclick=()=>{setAct(null);f()}}};
   const cp=V(0,4,20),cl=V(0,2,0),a=V(0,0,0),b=V(0,0,0);
   const obst=[...palms.map(p=>[p[0],p[1],.55]),[1.05,-.5,.7],[-1.75,-1.9,.35],[1.75,-1.9,.35],[W.BENCH.x,W.BENCH.z,.95]];
   function step(p,dx,dz,speed,dt){const l=Math.hypot(dx,dz);p.v+=((l>.01?speed:0)-p.v)*Math.min(1,dt*10);if(l<.01)return;const q=p.root.position;let x=q.x+dx/l*p.v*dt,z=q.z+dz/l*p.v*dt;
@@ -63,24 +63,50 @@ async function main(){
   const kilo=async()=>{await wait(1.1);free=follow=false;on('kg',false);on('say',false);sayOff=0;on('name',false);
     await fade(()=>{state='kilo';arrow.visible=false;bars.forEach(b=>b.o.visible=false);put(B,.5,-14,.0);put(N,-.55,-13.8,.35);N.v=B.v=0;B.pose='lift';B.gold.visible=true;N.pose='shy';const f=cam.aspect<1;shot=()=>[V(-.1,2.5,f?-8.9:-9.3),V(0,f?2.75:2.35,-14)];snap()});
     A.chime();on('kilo');await wait(5.5);on('kilo',false);skyward()};
-  const skyward=async()=>{state='sky';
-    await fade(()=>{shot=null;B.gold.visible=false;B.pose=N.pose='stand';$('say').firstChild.data=C.bubble;put(N,0,-9,Math.PI);put(B,1.3,-9.4,Math.PI);yaw=0;pitch=-.02;cp.set(0,3.6,-3.6);free=follow=true;on('name');pl.o.visible=true;planeMode='pass';pT=0;hint('هسه باوعي للسما')});
-    await wait(5);say(C.bubble,4);await wait(4);const t0=t;while(N.root.position.z>-15&&t-t0<9)await wait(.2);ask()};
-  const ask=async()=>{state='ask';hint();free=follow=false;on('name',false);await fade(()=>{put(N,-.62,-18.2,Math.PI/2);put(B,.62,-18.2,-Math.PI/2);N.v=B.v=0;B.pose='kneel';B.ring.visible=true;N.pose='shy';planeMode='hover';pT=0;const f=cam.aspect<1;shot=()=>[V(0,2.5,f?-12.4:-11.6),V(0,f?3.55:2.45,-22)];snap();petals=.6});
-    await wait(1.6);on('ask')};
+  // ينتظر المقطع يخلص (ويا حد أقصى حتى ما توكف القصة إذا انقطع الصوت)
+  const clipEnd=async(rest=0,max=45)=>{const t0=t;while(A.left()>rest&&t-t0<max)await wait(.1)};
+  const skyward=async()=>{state='sky'; // الشعر كامل ويا الطيارة، بدون تخطي
+    await fade(()=>{B.gold.visible=false;B.pose=N.pose='stand';$('say').firstChild.data=C.bubble;put(N,-.6,-8.5,Math.PI);put(B,.6,-8.5,Math.PI);on('bars');pl.o.visible=true;planeMode='pass';pT=0;hint();
+      auto=dt=>{for(const p of[N,B])step(p,0,p.root.position.z>-17.6?-1:0,.75,dt)};
+      shot=()=>{const z=N.root.position.z,f=cam.aspect<1;return[V(0,2.7,z+(f?6.2:5.4)),V(0,f?4.1:3.5,z-6)]};snap();A.play('poem')});
+    await clipEnd(0,30);await wait(.3);ask()};
+  // الأغنية: يتقدملها بين شموع على شكل قلب
+  const CZ=-17.9,candles=[];{const st=new T.CylinderGeometry(.05,.055,.2,10),wm=new T.MeshStandardMaterial({color:'#fff0d8',emissive:'#ffa050',emissiveIntensity:0}),NC=30;
+    for(let i=0;i<NC;i++){const a=i/NC*6.28318,x=16*Math.sin(a)**3*.107,z=CZ+.25-(13*Math.cos(a)-5*Math.cos(2*a)-2*Math.cos(3*a)-Math.cos(4*a))*.098;const m=W.mesh(st,wm.clone(),x,W.ground(x,z)+.09,z,S);const s=new T.Sprite(new T.SpriteMaterial({map:tex,color:'#ff9a40',opacity:.38,blending:T.AdditiveBlending,depthWrite:false}));s.position.y=.17;m.add(s);m.visible=false;candles.push({m,s,on:1e9})}}
+  const ringFly=weddingRing(.07),spark=new T.Sprite(new T.SpriteMaterial({map:tex,color:'#ffe0a0',blending:T.AdditiveBlending,depthWrite:false}));ringFly.add(spark);ringFly.visible=false;S.add(ringFly);
+  const LN=46,lan=new T.InstancedMesh(new T.CylinderGeometry(.62,.42,1.25,10),new T.MeshBasicMaterial({color:'#ffb866',fog:false}),LN),lseed=Array.from({length:LN},()=>[Math.random()*90-45,-34-Math.random()*50,Math.random()*30,.7+Math.random()*.6]);lan.visible=false;lan.frustumCulled=false;S.add(lan);let lanT=0;
+  const ask=async()=>{state='come';await fade(()=>{on('bars',false);auto=null;put(N,-.62,CZ-.3,Math.PI/2);put(B,4.4,CZ-.3,-Math.PI/2);N.v=B.v=0;N.pose='stand';planeMode='hover';pT=0;petals=.6;
+      candles.forEach((c,i)=>{c.m.visible=true;c.on=t+.5+i*.14});
+      auto=dt=>{step(B,B.root.position.x>.66?-1:0,0,1.05,dt)};
+      const s0=t;shot=()=>{const f=cam.aspect<1,k=T.MathUtils.smoothstep(t-s0,0,5.5);return[V((1-k)*1.6,2.5+(1-k)*.9,(f?-12.2:-11.4)+(1-k)*2.2),V((1-k)*.8,(f?3.45:2.45)-(1-k)*.5,-22)]};snap();A.play('song',true)});
+    await wait(3.6);N.pose='shy';await wait(.5);B.v=0;auto=null;B.root.position.x=.62;B.ring.visible=true;B.pose='kneel';await wait(1.5);state='ask';on('ask')};
   const flee=e=>{e.preventDefault();const n=$('no'),r=n.getBoundingClientRect(),y=$('yes').getBoundingClientRect();if(!n.classList.contains('run')){n.style.left=r.left+'px';n.style.top=r.top+'px';n.classList.add('run');n.offsetWidth}
     let x,z,i=0;do{x=14+Math.random()*(innerWidth-r.width-28);z=innerHeight*.35+Math.random()*(innerHeight*.58-r.height)}while(i++<40&&((x<y.right+12&&x+r.width>y.left-12&&z<y.bottom+12&&z+r.height>y.top-12)||Math.hypot(x-r.left,z-r.top)<120));n.style.left=x+'px';n.style.top=z+'px'};
   $('no').addEventListener('pointerenter',flee);$('no').addEventListener('pointerdown',flee);$('no').addEventListener('click',flee);
   let party=0;
-  $('yes').onclick=async()=>{if(state!=='ask')return;state='yes';on('ask',false);$('yes').blur();A.chime();on('yay');petals=1;duskTo=.55;party=11;bT=0;B.pose='stand';B.ring.visible=false;N.pose='stand';N.wave=2;
-    burst(0,13,-44,true);await wait(5.5);on('yay',false);
-    await fade(()=>{on('bars');planeMode='tour';pT=0;shot=()=>{const p=pl.o.position,f=cam.aspect<1,k=Math.min(1,pT/11);return f?[V(p.x+15-k*6,p.y+4-k*2,p.z-29),V(p.x+11.5,p.y-3.2,p.z)]:[V(p.x+13-k*9,p.y+3.5,p.z-21-k*3),V(p.x+7.5,p.y-2.2,p.z)]};move(0);snap()});
-    await wait(9.5);await fade(()=>{on('bars',false);sit();state='free';planeMode='far';pT=0;snap()});hint('الجزيرة إلكم');await wait(5);hint()};
+  const handPos=v=>N.lE.localToWorld(v.set(0,-.3,0));
+  $('yes').onclick=async()=>{if(state!=='ask')return;state='yes';on('ask',false);$('yes').blur();if(A.left()<21)A.play('song');else A.unloop();on('yay');petals=1;duskTo=.55;N.pose='give';burst(0,13,-44,true);
+    await wait(2.8);on('yay',false);
+    // تلبيس الخاتم
+    const f=cam.aspect<1;shot=()=>[V(-.1,2.25,CZ+(f?3.3:2.7)),V(0,f?2.15:2.05,CZ-.3)];let go;const tap=new Promise(r=>go=r);setAct('البسي الخاتم',go);await Promise.race([tap,wait(4.5)]);setAct(null);
+    const p0=B.ring.getWorldPosition(V(0,0,0)),p1=V(0,0,0),T0=t;ringFly.visible=true;B.ring.children[2].visible=B.ring.children[3].visible=false;
+    auto=()=>{const k=Math.min(1,(t-T0)/2),e=k*k*(3-2*k);handPos(p1);ringFly.position.lerpVectors(p0,p1,e);ringFly.position.y+=Math.sin(e*Math.PI)*.42;ringFly.rotation.y=k*14;ringFly.scale.setScalar(1.25-.75*e);spark.scale.setScalar(.35+.5*Math.sin(k*Math.PI));};
+    await wait(2.05);auto=null;ringFly.visible=false;N.worn.visible=true;const h=handPos(V(0,0,0));pop=1;popS.position.copy(h);await wait(.9);
+    // الرقصة لحد ما تخلص الأغنية
+    state='dance';B.ring.visible=false;B.pose='hold';N.pose='hug';lan.visible=true;lanT=0;party=60;bT=1.5;hint('المسي السما وطلعي ألعاب نارية');const D0=t;
+    auto=()=>{const q=t-D0,a=.45*q*Math.min(1,q/3),r=.62-.2*T.MathUtils.smoothstep(q,0,1.6),z=CZ-.1;for(const[p,s]of[[N,-1],[B,1]]){const x=Math.cos(a)*r*s,y=Math.sin(a)*r*s;p.root.position.x=x;p.root.position.z=z-y;p.root.rotation.y=Math.atan2(-x,y);p.root.rotation.z=Math.sin(t*2)*.035*s}};
+    shot=()=>{const q=t-D0,g=Math.sin(q*.16)*.42,d=(f?6.6:5.8)+Math.min(1.2,q*.1);return[V(Math.sin(g)*d,2.5,CZ+Math.cos(g)*d),V(-Math.sin(g)*4,f?3.7:2.9,CZ-Math.cos(g)*4)]};
+    wait(6).then(()=>state==='dance'&&hint());
+    await clipEnd(.7);hint();state='yes';party=9;await fade(()=>{auto=null;N.root.rotation.z=B.root.rotation.z=0;put(N,-.55,CZ,Math.PI/2);put(B,.55,CZ,-Math.PI/2);N.pose=B.pose='stand';A.calmMusic();TOUR()});
+    await wait(9.5);await fade(()=>{on('bars',false);candles.forEach(c=>c.m.visible=false);sit();state='free';planeMode='far';pT=0;snap()});hint('الجزيرة إلكم');await wait(5);hint()};
+  let pop=0;const popS=new T.Sprite(new T.SpriteMaterial({map:tex,color:'#fff0c0',blending:T.AdditiveBlending,depthWrite:false,opacity:0}));S.add(popS);
+  const ray=new T.Raycaster();cv.addEventListener('pointerdown',e=>{if(state!=='dance')return;ray.setFromCamera(new T.Vector2(e.clientX/innerWidth*2-1,1-e.clientY/innerHeight*2),cam);const p=ray.ray.at(44,V(0,0,0));burst(p.x,Math.max(9,p.y),p.z,Math.random()<.45)});
+  const TOUR=()=>{on('bars');planeMode='tour';pT=0;shot=()=>{const p=pl.o.position,f=cam.aspect<1,k=Math.min(1,pT/11);return f?[V(p.x+15-k*6,p.y+4-k*2,p.z-29),V(p.x+11.5,p.y-3.2,p.z)]:[V(p.x+13-k*9,p.y+3.5,p.z-21-k*3),V(p.x+7.5,p.y-2.2,p.z)]};move(0);snap()};
   const kb=goldBar(.75,true);kb.position.set(W.BENCH.x-1.45,W.ground(W.BENCH.x-1.45,W.BENCH.z+.5),W.BENCH.z+.5);kb.rotation.y=.3;kb.visible=false;S.add(kb);
   function sit(){const{x,z}=W.BENCH;put(N,x-.4,z+.02,Math.PI);put(B,x+.4,z+.02,Math.PI);kb.visible=true;N.v=B.v=0;N.pose=B.pose='sit';free=follow=false;on('name',false);shot=()=>[V(x-.2,2.75,z+(cam.aspect<1?6.6:5.2)),V(x-.1,2.35,z-6)];setAct('قومي',()=>{shot=null;put(N,x-.5,z+1.3,Math.PI);put(B,x+.7,z+1.3,Math.PI);N.pose=B.pose='stand';free=follow=true;yaw=0;pitch=.05;on('name')})}
   const snap=()=>{const[x,y]=shot();cp.copy(x);cl.copy(y)};
   function move(dt){pT+=dt;const o=pl.o;let x,y,z,r=0;if(!planeMode)return;
-    if(planeMode==='pass'){x=-52+pT*3.6;y=13.5;z=-62}
+    if(planeMode==='pass'){x=(cam.aspect<1?-13:-24)+pT*(cam.aspect<1?1.35:1.9);y=13.5;z=-62}
     else if(planeMode==='hover'){x=8.6+Math.sin(pT*.35)*1.2;y=cam.aspect<1?12.3:10.4;z=-52}
     else if(planeMode==='tour'){x=14-pT*2.9;y=12.5;z=-46;r=Math.PI}
     else{const a=pT*.11;x=Math.sin(a)*48;z=-70+Math.cos(a)*18;y=15;r=a}
@@ -88,14 +114,18 @@ async function main(){
   function update(dt){t+=dt;W.U.t.value=t;const due=timers.filter(q=>q[0]<=t);if(due.length){timers=timers.filter(q=>q[0]>t);due.forEach(q=>q[1]())}
     const du=W.U.dusk;du.value+=(duskTo-du.value)*Math.min(1,dt*.22);hemi.intensity=1.75-du.value*1.1;sun.intensity=2.9-du.value*2.3;fill.intensity=.75-du.value*.5;S.fog.color.set('#e79a86').lerp(new T.Color('#5a3a5c'),du.value);
     const n=N.root.position,m=B.root.position;
-    if(free){let x=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+joy.x,y=(keys.KeyS||keys.ArrowDown?1:0)-(keys.KeyW||keys.ArrowUp?1:0)+joy.y;const l=Math.min(1,Math.hypot(x,y));if(l>.12){moved+=dt;const c=Math.cos(yaw),s=Math.sin(yaw);step(N,x*c+y*s,-x*s+y*c,3.3*Math.max(.45,l),dt);if(look.id===null)yaw-=x*dt*.85;if(state==='walk'&&moved>3)hint()}else step(N,0,0,0,dt)}else N.v*=.8;
-    if(follow){const c=Math.cos(N.root.rotation.y),s=Math.sin(N.root.rotation.y),tx=n.x-c*1.15,tz=n.z+s*1.15,dx=tx-m.x,dz=tz-m.z,d=Math.hypot(dx,dz);if(d>(B.v>.4?.25:1))step(B,dx,dz,Math.min(4.2,1+d*2),dt);else{step(B,0,0,0,dt);if(N.v<.3)turn(B,Math.atan2(n.x-m.x,n.z-m.z),dt*3)}}else B.v*=.8;
+    if(free){let x=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0)+joy.x,y=(keys.KeyS||keys.ArrowDown?1:0)-(keys.KeyW||keys.ArrowUp?1:0)+joy.y;const l=Math.min(1,Math.hypot(x,y));if(l>.12){moved+=dt;const c=Math.cos(yaw),s=Math.sin(yaw);step(N,x*c+y*s,-x*s+y*c,3.3*Math.max(.45,l),dt);if(look.id===null)yaw-=x*dt*.85;if(state==='walk'&&moved>3)hint()}else step(N,0,0,0,dt)}else if(!auto)N.v*=.8;
+    if(follow){const c=Math.cos(N.root.rotation.y),s=Math.sin(N.root.rotation.y),tx=n.x-c*1.15,tz=n.z+s*1.15,dx=tx-m.x,dz=tz-m.z,d=Math.hypot(dx,dz);if(d>(B.v>.4?.25:1))step(B,dx,dz,Math.min(4.2,1+d*2),dt);else{step(B,0,0,0,dt);if(N.v<.3)turn(B,Math.atan2(n.x-m.x,n.z-m.z),dt*3)}}else if(!auto)B.v*=.8;
     for(const p of[N,B]){const q=p.root.position,f=W.floor(q.x,q.z);q.y+=(f-q.y)*Math.min(1,dt*14)}
     if(state==='walk'){const d=n.distanceTo(m);turn(B,Math.atan2(n.x-m.x,n.z-m.z),dt*3);if(d<9&&!main.w){main.w=1;B.wave=2.4}setAct(d<2.4?'افتحي الرسالة':null,read)}
     if(state==='free'&&free){const d=Math.hypot(n.x-W.BENCH.x,n.z-W.BENCH.z);setAct(d<2.2?'اكعدي':null,()=>{sit()})}
-    N.update(dt,t);B.update(dt,t);hunt(dt);if(sayOff&&t>sayOff){sayOff=0;on('say',false)}move(dt);if(planeMode)pl.update(t);fly(t);
+    N.update(dt,t);B.update(dt,t);hunt(dt);if(auto)auto(dt);
+    candles.forEach((c,i)=>{const k=T.MathUtils.clamp((t-c.on)*2.5,0,1);c.s.scale.setScalar(.001+k*(.62+.07*Math.sin(t*8+i*2)));c.m.material.emissiveIntensity=k*.7});
+    if(pop>0){pop=Math.max(0,pop-dt*.9);popS.material.opacity=pop;popS.scale.setScalar(.3+(1-pop)*1.6)}
+    if(lan.visible){lanT+=dt;lseed.forEach((l,i)=>{const y=-2-l[2]+lanT*1.35*l[3];D.position.set(l[0]+Math.sin(t*.3+i)*1.5,y,l[1]);D.rotation.set(0,i,Math.sin(t*.8+i)*.08);D.scale.setScalar(y>0?.62:0);D.updateMatrix();lan.setMatrixAt(i,D.matrix)});lan.instanceMatrix.needsUpdate=true}
+    if(sayOff&&t>sayOff){sayOff=0;on('say',false)}move(dt);if(planeMode)pl.update(t);fly(t);
     W.crowns.forEach((c,i)=>{c.rotation.z=Math.sin(t*.9+i)*.035;c.rotation.x=Math.cos(t*.7+i*2)*.03});W.glows.forEach((g,i)=>{g.material.opacity=(.5+du.value*.5)*(.88+.12*Math.sin(t*7+i*3));g.scale.setScalar(1.1+du.value*1.5)});sk.clouds.forEach((c,i)=>c.position.x+=Math.sin(i)*dt*.12);
-    if(party>0){party-=dt;bT-=dt;if(bT<=0){bT=calm?1.6:.65;burst((Math.random()-.5)*(cam.aspect<1?20:44),15+Math.random()*13,planeMode==='tour'?14+Math.random()*20:-52-Math.random()*8,Math.random()<.3)}}
+    if(party>0){party-=dt;bT-=dt;if(bT<=0){bT=calm||state==='dance'?1.8:.65;burst((Math.random()-.5)*(cam.aspect<1?20:44),15+Math.random()*13,planeMode==='tour'?14+Math.random()*20:-52-Math.random()*8,Math.random()<.3)}}
     for(let i=0;i<PN;i++){const p=pv[i],k=i*3;if(p.l>0){p.l-=dt;const f=Math.exp(-dt*1.1);p.v.multiplyScalar(f);p.v.y-=dt*1.3;pp[k]+=p.v.x*dt;pp[k+1]+=p.v.y*dt;pp[k+2]+=p.v.z*dt;const q=Math.max(0,Math.min(1,p.l));pc[k]=p.c.r*q;pc[k+1]=p.c.g*q;pc[k+2]=p.c.b*q}else pc[k]=pc[k+1]=pc[k+2]=0}pg.attributes.position.needsUpdate=pg.attributes.color.needsUpdate=true;
     fd.forEach((f,i)=>{f.p.y-=dt*.6;f.p.x+=Math.sin(t+f.k)*dt*.4;if(f.p.y<0)f.p.y+=6;D.position.set(n.x+((f.p.x-n.x)%14+21)%14-7,n.y+f.p.y,n.z+((f.p.z-n.z)%14+21)%14-7);D.rotation.set(t*1.3+f.k,t+f.k,0);D.scale.setScalar(i/FN<petals?1:0);D.updateMatrix();fm.setMatrixAt(i,D.matrix)});fm.instanceMatrix.needsUpdate=true;
     // الكاميرا
@@ -110,6 +140,6 @@ async function main(){
   let last=performance.now(),slow=0,manual=false;
   (function loop(now){requestAnimationFrame(loop);if(manual)return;const r=(now-last)/1000||0;last=now;update(Math.min(.05,r));R.render(S,cam);
     if(r>.03&&r<.2)slow++;else slow=Math.max(0,slow-1);if(slow>50&&pr>1){pr=Math.max(1,pr-.35);R.setPixelRatio(pr);size();slow=0}})(last);
-  if(location.hash==='#test')window.game={async run(s){manual=true;for(let i=0;i<s*30;i++){update(1/30);await 0}R.render(S,cam)},get state(){return state},N,B,keys,bars,info:R.info,face(p,d=1.3){const h=p.root.position,r=p.root.rotation.y;cam.position.set(h.x+Math.sin(r+.5)*d,h.y+1.75,h.z+Math.cos(r+.5)*d);cam.lookAt(h.x,h.y+1.55,h.z);R.render(S,cam)}};
+  if(location.hash==='#test')A.setClock(()=>t),window.game={A,async run(s){manual=true;for(let i=0;i<s*30;i++){update(1/30);await 0}R.render(S,cam)},get state(){return state},N,B,keys,bars,info:R.info,face(p,d=1.3){const h=p.root.position,r=p.root.rotation.y;cam.position.set(h.x+Math.sin(r+.5)*d,h.y+1.75,h.z+Math.cos(r+.5)*d);cam.lookAt(h.x,h.y+1.55,h.z);R.render(S,cam)}};
 }
 main().catch(e=>{console.error(e);$('fade').classList.add('off');$('hint').textContent='المتصفح ما يدعم العرض الثلاثي الأبعاد. افتحي الرابط بـ Chrome أو Safari.';$('hint').classList.add('on')});
