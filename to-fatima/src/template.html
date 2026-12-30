@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<title>ليلة شتا لفاطمة</title>
-<meta name="claude:search" content="هدية تفاعلية ثلاثية الأبعاد بالعربي بأجواء كرسمس شتوية قديمة: شباك مغطى بالثلج ينمسح بالإصبع، بيانو كراند تعزف عليه فاطمة الأغنية نغمة نغمة فتضوي الشجرة، وبعدها علبة مخمل بيها طقم ألماس ورسالة من أحمد. Interactive 3D vintage Christmas piano gift.">
+<title>to Fatima</title>
+<meta name="claude:search" content="هدية تفاعلية ثلاثية الأبعاد بالعربي بأجواء كرسمس شتوية قديمة: فاطمة تمسح الثلج عن الشباك، تتمشى بالصالون للبيانو وتعزف الأغنية فتضوي الشجرة، تدور المفتاح بين الهدايا، وتفتح علبة بيها طقم ألماس ورسالة من أحمد. Interactive 3D vintage Christmas piano gift.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>
 /*FONTS*/
@@ -11,7 +11,7 @@
 :root{--ivory:#f7edd8;--ink:#33201a;--wine:#7a1a2b;--brass:#d8b56a;--b:env(safe-area-inset-bottom);--t:env(safe-area-inset-top)}
 html,body{margin:0;height:100%;overflow:hidden;background:#0d1d2e;color:var(--ivory);font:400 20px/1.6 Amiri,serif;color-scheme:dark;overscroll-behavior:none;user-select:none;-webkit-user-select:none}
 canvas{display:block;touch-action:none}#c{position:fixed;inset:0;width:100%;height:100%}
-#vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#0000 52%,#120708b8 118%)}
+#vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,#0000 62%,#12070880 125%)}
 button{font:700 22px/1 Amiri,serif;color:var(--ink);background:var(--ivory);border:0;border-radius:3px;padding:16px 30px 14px;min-height:52px;cursor:pointer;box-shadow:0 0 0 1px var(--brass),0 0 0 5px #33201acc,0 0 0 6px var(--brass);touch-action:manipulation}
 button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #fff;outline-offset:8px}
 .lay{position:fixed;inset:0;opacity:0;visibility:hidden;transition:opacity .8s,visibility .8s}.lay.on{opacity:1;visibility:visible}
@@ -28,6 +28,7 @@ button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #
 #kb i.dn{filter:brightness(.82)}#kb i.go{background:linear-gradient(#ffcf6b,#ffe9b0);box-shadow:0 0 26px 4px #ffbe4c;z-index:2;animation:pu 1s infinite alternate}#kb i.k.go{background:linear-gradient(#e59a22,#ffd982)}
 @keyframes pu{to{box-shadow:0 0 38px 11px #ffbe4c}}
 #say{position:fixed;left:0;top:0;z-index:1;pointer-events:none;background:var(--ivory);color:var(--ink);font-weight:700;font-size:20px;line-height:1.4;padding:8px 16px 5px;border-radius:18px;max-width:78vw;width:max-content;opacity:0;transition:opacity .25s}#say.on{opacity:1}
+#stick{position:fixed;left:0;top:0;width:112px;height:112px;margin:-56px;border-radius:50%;border:2px solid #f7edd888;background:#f7edd822;opacity:0;pointer-events:none;transition:opacity .2s}#stick i{position:absolute;left:32px;top:32px;width:44px;height:44px;border-radius:50%;background:#f7eddccc}#stick.on{opacity:1}
 /* الرسالة */
 #letter{display:grid;place-items:center;background:#1207088f;padding:20px;z-index:4}#paper{width:min(100%,430px);max-height:100%;overflow:auto;background:#f2e5c8;color:var(--ink);padding:38px 30px 30px;box-shadow:inset 0 0 60px #b8935277,0 24px 70px #000a;transform:translateY(50px) rotate(2deg);transition:transform 1s cubic-bezier(.2,.9,.3,1)}.on>#paper{transform:rotate(-1deg)}
 #paper h2,#paper .by{font:700 40px/1.4 "Aref Ruqaa",serif;color:var(--wine);margin:0}#paper h2{margin-bottom:14px}#paper p{margin:0 0 14px;font-size:22px;line-height:1.75}#paper .by{font-size:32px;text-align:end}#paper div{text-align:center;margin-top:22px}#paper button{background:var(--wine);color:var(--ivory);box-shadow:none}
@@ -43,7 +44,7 @@ button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #
 <canvas id="c" aria-label="صالون شتوي قديم بيه بيانو وشجرة كرسمس"></canvas>
 <div id="vig"></div><div id="fade"></div>
 <div id="hint" role="status"></div>
-<div id="say" role="status"></div>
+<div id="say" role="status"></div><div id="stick"><i></i></div>
 <section class="lay" id="cap"><h2 class="big" id="cap-t"></h2><p id="cap-p"></p></section>
 <section class="lay" id="keys"><div id="kb"></div></section>
 <button id="act"></button>

@@ -66,7 +66,7 @@ export class Person{
   }
   update(dt,t){
     const m=Math.min(1,this.v/1.6),o=this.girl?0:1;this.ph+=this.v*dt*3.1;const g={y:0,lL:0,rL:0,lK:0,rK:0,lA:0,rA:0,lE:-.18,rE:-.18,h:0,az:.13,azr:.13,t:0,hy:this.look,...P[this.pose]};
-    if(m>.02){const s=Math.sin(this.ph),c=Math.cos(this.ph);Object.assign(g,{lL:-s*.42*m,rL:s*.42*m,lK:Math.max(0,c)*.7*m,rK:Math.max(0,-c)*.7*m,lA:s*.4*m,rA:-s*.4*m,lE:-.35,rE:-.35,y:Math.abs(c)*.02*m})}
+    if(m>.02){const q=this.girl?.2:.42,w=this.girl?.22:.7,s=Math.sin(this.ph),c=Math.cos(this.ph);Object.assign(g,{lL:-s*q*m,rL:s*q*m,lK:Math.max(0,c)*w*m,rK:Math.max(0,-c)*w*m,lA:s*.4*m,rA:-s*.4*m,lE:-.35,rE:-.35,y:Math.abs(c)*.02*m})}
     const k=1-Math.exp(-dt*(m>.02?18:5)),c=this.c;for(const n in g)c[n]+=(g[n]-c[n])*k;
     this.b.position.y=.92+c.y;this.up.position.y=Math.sin(t*1.8+o)*.005;this.up.rotation.x=c.t;this.h.rotation.set(c.h,c.hy,Math.sin(t*.8+o*2)*.02);
     for(const n of['lL','rL','lK','rK','lA','rA','lE','rE'])this[n].rotation.x=c[n];this.lA.rotation.z=c.az;this.rA.rotation.z=-c.azr;

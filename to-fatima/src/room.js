@@ -35,7 +35,19 @@ export function room(S){
   const rod=mesh(new T.CylinderGeometry(.022,.022,ww+1.3,14).rotateZ(Math.PI/2),brass,cx,3.33,Z+.17,S);void rod;for(const s of[-1,1])mesh(new T.SphereGeometry(.05,16,12),brass,cx+s*(ww/2+.66),3.33,Z+.17,S);
   // مراية ذهبية قديمة
   const mir=(x,y,w,h)=>{const g=new T.Group();g.position.set(x,y,Z+.05);S.add(g);mesh(new T.TorusGeometry(.5,.05,12,60),brass,0,0,0,g);mesh(new T.CircleGeometry(.5,60),mat('#b9c4c2',{metalness:1,roughness:.12}),0,0,0,g);for(let i=0;i<24;i++){const a=i/24*6.283;mesh(new T.SphereGeometry(.032,8,6),brass,Math.cos(a)*.56,Math.sin(a)*.56,0,g)}g.scale.set(w,h,1)};mir(-2.35,2.15,.72,1);
-  return{glow,snow(dt,t){const a=sg.attributes.position;for(let i=0;i<SN;i++){sp[i*3+1]-=dt*(.22+(i%7)*.035);sp[i*3]+=Math.sin(t*.6+i)*dt*.07;if(sp[i*3+1]<0)sp[i*3+1]=4}a.needsUpdate=true}};
+  // موقد على الحايط اليمين
+  const fp=new T.Group();fp.position.set(4.28,0,1.5);fp.rotation.y=-Math.PI/2;S.add(fp);const st=mat('#d9cdb8',{roughness:.7}),bk=mat('#2a1712');for(const s of[-1,1]){box(.3,1.15,.36,st,s*.72,.575,.05,fp);box(.36,.1,.42,st,s*.72,.05,.07,fp);box(.36,.08,.42,st,s*.72,1.13,.07,fp)}box(1.74,.22,.36,st,0,1.06,.05,fp);box(2,.08,.52,wal,0,1.22,.1,fp);box(1.2,1,.04,bk,0,.5,-.1,fp);box(1.9,.05,.7,mat('#5b5048'),0,.025,.35,fp);box(1.5,2.4,.2,wall,0,2.46,-.06,fp).material=st;
+  const logs=mat('#3a2114',{emissive:'#ff4a10',emissiveIntensity:.25});for(let i=0;i<4;i++){const l=mesh(new T.CylinderGeometry(.055,.06,.62,10).rotateZ(Math.PI/2),logs,0,.12+(i>2?.1:0),.02+(i%3-1)*.09,fp);l.rotation.y=(i-1.5)*.2}
+  const ff=[];for(let i=0;i<9;i++){const f=new T.Sprite(new T.SpriteMaterial({map:glow,color:i%3?'#ff8a2a':'#ffd070',blending:T.AdditiveBlending,transparent:true,depthWrite:false,opacity:.8}));f.position.set((i-4)*.085,.32,.08);fp.add(f);ff.push(f)}
+  for(const s of[-1,1]){mesh(new T.CylinderGeometry(.018,.02,.26,12),mat('#f4e8cf'),s*.75,1.42,.12,fp);mesh(new T.CylinderGeometry(.05,.06,.04,20),brass,s*.75,1.28,.12,fp);const k=mesh(new T.CapsuleGeometry(.075,.22,6,14),velvet(s<0?'#7a1a2b':'#1d3f36'),s*.42,.98,.32,fp);k.scale.z=.5;const q=mesh(new T.CapsuleGeometry(.065,.09,6,14).rotateZ(1.2),k.material,s*.42+.06,.83,.32,fp);q.scale.z=.5;box(.19,.08,.1,mat('#f4f1ea'),s*.42,1.15,.32,fp)}
+  {const w=new T.Group();w.position.set(0,2.15,.1);fp.add(w);const c=[mat('#1f5a3c'),mat('#2f7a4e')];for(let i=0;i<70;i++){const an=i*.0898*2.02,l=mesh(new T.SphereGeometry(1,7,5),c[i%2],Math.cos(an)*.34+(R()-.5)*.1,Math.sin(an)*.34+(R()-.5)*.1,R()*.06,w);l.scale.set(.085,.02,.03);l.rotation.z=an+1.2+R()}for(let i=0;i<12;i++){const an=i*.5236;mesh(new T.SphereGeometry(.024,10,8),mat('#b3182c',{roughness:.3}),Math.cos(an)*.34,Math.sin(an)*.34,.08,w)}for(const s of[-1,1]){const b=mesh(new T.TorusGeometry(.08,.024,8,20),velvet('#8c1b2f'),s*.08,-.34,.1,w);b.scale.y=.7}}
+  // كرسي قديم وگرامفون يم الحايط اليسار
+  const ch=new T.Group();ch.position.set(-3.55,0,2.1);ch.rotation.y=1.25;S.add(ch);const vv=velvet('#1d4a5a');box(.8,.24,.75,vv,0,.36,0,ch);const cb=mesh(new T.CapsuleGeometry(.36,.42,8,22),vv,0,.88,-.36,ch);cb.scale.set(1.08,1,.36);for(const s of[-1,1]){mesh(new T.CapsuleGeometry(.1,.52,6,14).rotateX(Math.PI/2),vv,s*.42,.6,0,ch);box(.16,.3,.7,vv,s*.42,.42,0,ch);for(const z of[-.3,.3])mesh(new T.CylinderGeometry(.03,.02,.24,10),wal,s*.36,.12,z,ch)}
+  const gm=new T.Group();gm.position.set(-3.85,0,.0);S.add(gm);mesh(new T.CylinderGeometry(.34,.34,.04,32),wal,0,.72,0,gm);mesh(new T.CylinderGeometry(.04,.06,.7,14),wal,0,.36,0,gm);mesh(new T.CylinderGeometry(.2,.24,.04,24),wal,0,.02,0,gm);box(.4,.16,.4,wal,0,.82,0,gm);const disc=mesh(new T.CylinderGeometry(.17,.17,.012,36),mat('#111',{roughness:.3}),0,.91,0,gm);mesh(new T.CylinderGeometry(.05,.05,.014,20),mat('#8c1b2f'),.0,.912,0,gm);
+  const hp=[];for(let i=0;i<=14;i++){const u=i/14;hp.push(new T.Vector2(.025+.27*u**2.4,u*.5))}const hn=mesh(new T.LatheGeometry(hp,30),brass,-.08,1.12,-.1,gm);brass.side=T.DoubleSide;hn.rotation.set(.75,0,-.75);mesh(new T.TorusGeometry(.12,.014,8,20,2.2),brass,-.06,1.02,-.14,gm);
+  // باب ورا
+  box(1.15,2.35,.06,wal,.0,1.175,5.96,S);for(const y of[.6,1.65])box(.75,.8,.04,wal,0,y,5.92,S);mesh(new T.SphereGeometry(.04,14,10),brass,-.45,1.1,5.88,S);
+  return{glow,fire(t){let v=0;ff.forEach((f,i)=>{const k=.75+.25*Math.sin(t*(7+i%4)+i*2.1);v+=k;f.scale.set(.2*k+.08,(.5-Math.abs(i-4)*.05)*k,1);f.position.y=.2+f.scale.y*.36});disc.rotation.y=t*3;return v/9},snow(dt,t){const a=sg.attributes.position;for(let i=0;i<SN;i++){sp[i*3+1]-=dt*(.22+(i%7)*.035);sp[i*3]+=Math.sin(t*.6+i)*dt*.07;if(sp[i*3+1]<0)sp[i*3+1]=4}a.needsUpdate=true}};
 }
 // شجرة: طبقات أغصان بخامة إبر
 export function tree(S,glow,star,LN){
@@ -58,7 +70,7 @@ export function tree(S,glow,star,LN){
 }
 // بيانو كراند، العازف يباوع باتجاه +x
 export function piano(S,glow){
-  const o=new T.Group();S.add(o);const lac=new T.MeshPhysicalMaterial({color:'#0b0908',roughness:.18,clearcoat:1,clearcoatRoughness:.06}),brass=mat('#c9a052',{metalness:.95,roughness:.28});
+  const o=new T.Group();S.add(o);const lac=new T.MeshPhysicalMaterial({color:'#0b0908',roughness:.32,clearcoat:.7,clearcoatRoughness:.16}),brass=mat('#c9a052',{metalness:.95,roughness:.28});
   const shp=e=>{const s=new T.Shape();s.moveTo(-.62-e,1+e);s.lineTo(.95,1+e);s.bezierCurveTo(1.2+e,1+e,1.28+e,.72,1.12+e*.8,.5-e);s.bezierCurveTo(.9,.2,.5,.32-e,.26,-.12);s.bezierCurveTo(.12,-.4-e,.02,-.45-e,-.12,-.45-e);s.lineTo(-.62-e,-.45-e);s.closePath();return s};
   const ex=(s,h,b)=>new T.ExtrudeGeometry(s,{depth:h,curveSegments:32,bevelEnabled:!!b,bevelSize:b,bevelThickness:b,bevelSegments:3}).rotateX(-Math.PI/2);
   mesh(ex(shp(0),.27,.006),lac,0,.66,0,o);mesh(ex(shp(.02),.022,.006),lac,0,.945,0,o);const tr=mesh(ex(shp(.006),.008),brass,0,.7,0,o);tr.scale.set(1.002,1,1.002);

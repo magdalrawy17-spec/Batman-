@@ -1,10 +1,17 @@
 import song from './song.mp3';
 let ac,master,rev,on=true,loop=null;
+// الموسيقى الخلفية: ملف وحده حتى تفتح الصفحة بسرعة. توكف وقت العزف وترجع بعده
+let bg=null,bgG=null,bgOn=true,bgT=0;
+fetch('music.mp3').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{bg=new Audio(URL.createObjectURL(b));bg.loop=true;bgPlay()}).catch(()=>{});
+function bgPlay(){if(!ac||!bg||!bgOn)return;if(!bgG){bgG=ac.createGain();bgG.gain.value=0;ac.createMediaElementSource(bg).connect(bgG).connect(master)}
+  if(bg.paused&&!document.hidden)bg.play().then(()=>bgOn?bgG.gain.setTargetAtTime(.8,ac.currentTime,.9):bg.pause(),()=>{})}
+export function music(v){if(bgOn===v)return;bgOn=v;clearTimeout(bgT);if(v){bgPlay();if(bgG)bgG.gain.setTargetAtTime(.8,ac.currentTime,.9)}else if(bgG){bgG.gain.setTargetAtTime(0,ac.currentTime,.3);bgT=setTimeout(()=>!bgOn&&bg.pause(),1600)}}
+for(const e of['pointerup','click'])addEventListener(e,()=>{if(ac){if(ac.state!=='running')ac.resume();bgPlay()}});
 // المقطع: 6 مازورات 6/8 بالضبط، كل ضغطة = نص مازورة
 export const STEP=.9741,STEPS=12;
 const S0=.0697,LEN=STEP*STEPS;
 export function start(){
-  if(ac){ac.resume();return}
+  if(ac){if(ac.state!=='running')ac.resume();bgPlay();return}
   try{ac=new (window.AudioContext||window.webkitAudioContext)()}catch{return}
   try{navigator.audioSession.type='playback'}catch{}
   master=ac.createGain();master.gain.value=on?.85:0;master.connect(ac.createDynamicsCompressor()).connect(ac.destination);
@@ -19,7 +26,7 @@ export function start(){
     const sr=x.sampleRate,N=Math.round(LEN*sr),s=Math.round(S0*sr),F=Math.min(.5*sr|0,x.length-s-N),o=ac.createBuffer(x.numberOfChannels,N,sr);
     for(let c=0;c<x.numberOfChannels;c++){const a=x.getChannelData(c),q=o.getChannelData(c);for(let i=0;i<N;i++)q[i]=a[s+i];for(let i=0;i<F;i++){const k=i/F;q[i]=a[s+i]*Math.sqrt(k)+a[s+N+i]*Math.sqrt(1-k)}}
     loop=o;if(free)resume()},()=>{});
-  document.addEventListener('visibilitychange',()=>document.hidden?ac.suspend():ac.resume());
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){ac.suspend();bg&&bg.pause()}else{ac.resume();bgPlay()}});bgPlay();
 }
 export function toggle(){on=!on;if(ac)master.gain.setTargetAtTime(on?.85:0,ac.currentTime,.08);return on}
 // صوت بيانو: توافقيات تخفت
@@ -42,4 +49,4 @@ export function step(){if(!ready())return false;fed++;if(ac&&loop&&!src)resume()
 export function tick(){if(src&&!free&&pos()>fed+.1)release();return !src&&fed>0}
 export function setFree(){free=true;if(!src)resume()}
 export function reset(){release(.4);fed=0;free=false}
-export const probe=()=>{const a=ac.createAnalyser();a.fftSize=8192;master.connect(a);return()=>{const d=new Float32Array(8192);a.getFloatTimeDomainData(d);return{state:ac.state,len:loop?.duration,fed,pos:+pos().toFixed(2),playing:!!src,rms:+Math.sqrt(d.reduce((s,x)=>s+x*x,0)/8192).toFixed(3)}}};
+export const probe=()=>{const a=ac.createAnalyser();a.fftSize=8192;master.connect(a);return()=>{const d=new Float32Array(8192);a.getFloatTimeDomainData(d);return{state:ac.state,bg:bg&&{t:+bg.currentTime.toFixed(1),paused:bg.paused,g:+(bgG?.gain.value||0).toFixed(2),d:bg.duration},len:loop?.duration,fed,pos:+pos().toFixed(2),playing:!!src,rms:+Math.sqrt(d.reduce((s,x)=>s+x*x,0)/8192).toFixed(3)}}};
