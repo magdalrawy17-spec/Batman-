@@ -1,4 +1,6 @@
 import song from './song.mp3';
+import kiss from './kiss.mp3';
+import film from './film.mp3';
 let ac,master,rev,on=true,loop=null;
 // الموسيقى الخلفية: ملف وحده حتى تفتح الصفحة بسرعة. توكف وقت العزف وترجع بعده
 let bg=null,bgG=null,bgOn=true,bgT=0;
@@ -28,6 +30,13 @@ export function start(){
     loop=o;if(free)resume()},()=>{});
   document.addEventListener('visibilitychange',()=>{if(document.hidden){ac.suspend();bg&&bg.pause()}else{ac.resume();bgPlay()}});bgPlay();
 }
+// أغاني اللوحات: تلف بنعومة لحد ما تكمّل
+let cl=null;const CL={kiss,film},buf={};
+export async function clip(k){if(cl){const c=cl;cl=null;c.g.gain.setTargetAtTime(0,ac.currentTime,.35);if(c.s.buffer)c.s.stop(ac.currentTime+2.5)}
+  if(!k||!ac||!CL[k])return;const me=cl={g:ac.createGain(),s:ac.createBufferSource()};me.g.gain.value=0;me.g.connect(master);me.s.connect(me.g);
+  try{buf[k]??=await ac.decodeAudioData(CL[k].slice().buffer)}catch{return}
+  const x=buf[k],sr=x.sampleRate,F=.6*sr|0,N=x.length-F-(.06*sr|0),o=ac.createBuffer(x.numberOfChannels,N,sr),z=.03*sr|0;for(let c=0;c<x.numberOfChannels;c++){const i0=x.getChannelData(c),q=o.getChannelData(c);for(let i=0;i<N;i++)q[i]=i0[z+i];for(let i=0;i<F;i++)q[i]=i0[z+i]*Math.sqrt(i/F)+i0[z+N+i]*Math.sqrt(1-i/F)}
+  me.s.buffer=o;me.s.loop=true;me.s.start();if(cl===me)me.g.gain.setTargetAtTime(.9,ac.currentTime,.25);else me.s.stop()}
 export function toggle(){on=!on;if(ac)master.gain.setTargetAtTime(on?.85:0,ac.currentTime,.08);return on}
 // صوت بيانو: توافقيات تخفت
 export function note(m,vel=.5,delay=0){
@@ -49,4 +58,4 @@ export function step(){if(!ready())return false;fed++;if(ac&&loop&&!src)resume()
 export function tick(){if(src&&!free&&pos()>fed+.1)release();return !src&&fed>0}
 export function setFree(){free=true;if(!src)resume()}
 export function reset(){release(.4);fed=0;free=false}
-export const probe=()=>{const a=ac.createAnalyser();a.fftSize=8192;master.connect(a);return()=>{const d=new Float32Array(8192);a.getFloatTimeDomainData(d);return{state:ac.state,bg:bg&&{t:+bg.currentTime.toFixed(1),paused:bg.paused,g:+(bgG?.gain.value||0).toFixed(2),d:bg.duration},len:loop?.duration,fed,pos:+pos().toFixed(2),playing:!!src,rms:+Math.sqrt(d.reduce((s,x)=>s+x*x,0)/8192).toFixed(3)}}};
+export const probe=()=>{const a=ac.createAnalyser();a.fftSize=8192;master.connect(a);return()=>{const d=new Float32Array(8192);a.getFloatTimeDomainData(d);return{state:ac.state,clip:cl&&+cl.g.gain.value.toFixed(2),bg:bg&&{t:+bg.currentTime.toFixed(1),paused:bg.paused,g:+(bgG?.gain.value||0).toFixed(2),d:bg.duration},len:loop?.duration,fed,pos:+pos().toFixed(2),playing:!!src,rms:+Math.sqrt(d.reduce((s,x)=>s+x*x,0)/8192).toFixed(3)}}};

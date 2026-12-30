@@ -72,6 +72,6 @@ export class Person{
     for(const n of['lL','rL','lK','rK','lA','rA','lE','rE'])this[n].rotation.x=c[n];this.lA.rotation.z=c.az;this.rA.rotation.z=-c.azr;
     this.hit=this.hit.map(v=>Math.max(0,v-dt*4));this.lE.rotation.x+=this.hit[0]*.22;this.rE.rotation.x+=this.hit[1]*.22;
     if(this.sk){const s=c.y<-.2;this.sk.visible=!s;this.ss.visible=s;this.sk.rotation.x=Math.sin(this.ph)*.04*m;this.hair.rotation.x=-c.h*.6+.05*m+Math.sin(t*1.5)*.012}
-    const bl=(t+o*1.3)%4.1<.13?.1:1;this.eyes.forEach(e=>e.scale.y=bl);
+    const bl=this.sleepy||(t+o*1.3)%4.1<.13?.1:1;this.eyes.forEach(e=>e.scale.y=bl);
   }
 }
