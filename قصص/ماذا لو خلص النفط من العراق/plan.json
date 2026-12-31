@@ -1,0 +1,1612 @@
+{
+ "title": "ماذا لو خلص النفط من العراق؟",
+ "rule": "النفط خلص من العراق، وكل شي يعتمد عليه يوكف واحد ورا الثاني",
+ "dialect": "عراقي",
+ "length": "short",
+ "tail": 2,
+ "hero": {
+  "hoodie": "#D8413A",
+  "hood": "down"
+ },
+ "heroName": "أنت",
+ "signs": [
+  "كاهي وكيمر",
+  "سوبرماركت",
+  "صيرفة",
+  "مطعم كباب",
+  "أسواق"
+ ],
+ "cast": {
+  "mom": {
+   "kind": "abaya",
+   "name": "أمك",
+   "robe": "#26222E",
+   "scarf": "#3D3452"
+  },
+  "bro": {
+   "kind": "kid",
+   "name": "أخوك",
+   "topColor": "#F2B632",
+   "pants": "#3D6FB0"
+  },
+  "m1": {
+   "kind": "man",
+   "name": "جارك",
+   "topColor": "#5C8FBF",
+   "pants": "#3A3A44"
+  },
+  "m2": {
+   "kind": "man",
+   "name": "العامل",
+   "topColor": "#7DB34A",
+   "pants": "#4A3A34"
+  },
+  "w1": {
+   "kind": "abaya",
+   "name": "جارتك",
+   "robe": "#2B2733",
+   "scarf": "#5A4A7A"
+  },
+  "gen": {
+   "kind": "man",
+   "name": "أبو المولدة",
+   "topColor": "#8A8F98",
+   "pants": "#33363F"
+  },
+  "jas": {
+   "kind": "elder",
+   "name": "أبو جاسم"
+  },
+  "seller": {
+   "kind": "man",
+   "name": "صاحب الدكان",
+   "topColor": "#E9B44C",
+   "pants": "#4A3A34"
+  },
+  "kid": {
+   "kind": "kid",
+   "name": "حفيدك",
+   "topColor": "#D8413A",
+   "pants": "#3D6FB0"
+  }
+ },
+ "music": true,
+ "captions": true,
+ "question": "إذا خلص النفط باجر، شنو أول شي راح تسويه؟ اكتبها بالتعليقات 👇",
+ "description": "تخيل تقعد الصبح والنفط خلص من العراق… سره البانزين توصل للحلة، والزمال يصير بسعر التاهو. وبعدين يصير شي غريب.",
+ "thumb": {
+  "shot": 13,
+  "u": 0.85,
+  "words": [
+   "خلص",
+   "النفط"
+  ],
+  "side": "right",
+  "yellow": 1,
+  "cam": {
+   "x": 330,
+   "y": -330,
+   "zoom": 1.25
+  }
+ },
+ "board": [
+  {
+   "shot": 0,
+   "u": 0.9,
+   "label": "تخيل، تقعد الصبح… والن"
+  },
+  {
+   "shot": 2,
+   "u": 0.5,
+   "label": "ثاني يوم، سره البانزين"
+  },
+  {
+   "shot": 4,
+   "u": 0.95,
+   "label": "من كل مية دينار تدخل ل"
+  },
+  {
+   "shot": 5,
+   "u": 0.95,
+   "label": "يعني الراتب يتأخر، وبع"
+  },
+  {
+   "shot": 8,
+   "u": 0.9,
+   "label": "وأبو المولدة هم يطفي."
+  },
+  {
+   "shot": 11,
+   "u": 0.8,
+   "label": "والسيارة تصير قن دجاج."
+  },
+  {
+   "shot": 13,
+   "u": 0.9,
+   "label": "والزمال صار بسعر التاه"
+  },
+  {
+   "shot": 18,
+   "u": 0.9,
+   "label": "وفوق كل سطح لوح شمسي."
+  },
+  {
+   "shot": 21,
+   "u": 0.9,
+   "label": "بالإنتاج الحالي، يكفي "
+  },
+  {
+   "shot": 24,
+   "u": 0.9,
+   "label": "حفيدك."
+  }
+ ],
+ "shots": [
+  {
+   "say": "تخيل، تقعد الصبح… والنفط خلص من العراق.",
+   "cam": {
+    "x": -60,
+    "y": -350,
+    "zoom": 1.15
+   },
+   "ev": [
+    {
+     "word": "تخيل",
+     "do": "state",
+     "prop": "tv",
+     "set": "off"
+    },
+    {
+     "word": "والنفط",
+     "do": "state",
+     "prop": "tv",
+     "set": "on"
+    },
+    {
+     "word": "والنفط",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shocked",
+     "expr": "shocked",
+     "after": 0.25
+    },
+    {
+     "word": "خلص",
+     "do": "cam",
+     "to": {
+      "x": -330,
+      "y": -300,
+      "zoom": 1.75
+     },
+     "dur": 0.9
+    }
+   ],
+   "beat": "من النهاية",
+   "chapter": "الصبح بلا نفط",
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "sofaX": 420,
+   "rugX": 60,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 150,
+     "dir": -1,
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "id": "tv",
+     "kind": "tv",
+     "x": -420,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "say": "أول يوم، محد يصدق. الناس تقول: كلاوات.",
+   "cam": {
+    "x": 0,
+    "y": -360,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "محد",
+     "do": "pose",
+     "who": "m1",
+     "pose": "shrug",
+     "expr": "smile"
+    },
+    {
+     "word": "كلاوات",
+     "do": "pose",
+     "who": "m1",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "كلاوات",
+     "do": "pose",
+     "who": "m2",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "الناس",
+     "do": "pose",
+     "who": "w1",
+     "pose": "wave",
+     "expr": "smile"
+    },
+    {
+     "word": "كلاوات",
+     "do": "expr",
+     "who": "hero",
+     "expr": "worried"
+    }
+   ],
+   "beat": "من البداية",
+   "place": "street",
+   "time": "day",
+   "seed": 9,
+   "cars": false,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -430,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "m1",
+     "x": -60,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "m2",
+     "x": 220,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "w1",
+     "x": 560,
+     "dir": -1,
+     "expr": "calm"
+    }
+   ]
+  },
+  {
+   "say": "ثاني يوم، سره البانزين يوصل من بغداد للحلة.",
+   "cam": {
+    "x": 250,
+    "y": -360,
+    "zoom": 1.0,
+    "move": "pan",
+    "to": {
+     "x": 4250
+    }
+   },
+   "ev": [
+    {
+     "word": "البانزين",
+     "do": "pose",
+     "who": "m1",
+     "pose": "wave",
+     "expr": "worried"
+    },
+    {
+     "word": "بغداد",
+     "do": "pose",
+     "who": "m2",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "chapter": "السرة والراتب",
+   "place": "street",
+   "time": "day",
+   "seed": 12,
+   "cars": false,
+   "actors": [
+    {
+     "id": "m1",
+     "x": 330,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "m2",
+     "x": 1900,
+     "dir": -1,
+     "expr": "sad"
+    },
+    {
+     "id": "hero",
+     "x": 4080,
+     "dir": -1,
+     "expr": "shocked",
+     "pose": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "id": "pump",
+     "kind": "pump",
+     "x": 60,
+     "y": 0
+    },
+    {
+     "id": "s1",
+     "kind": "roadsign",
+     "x": 560,
+     "y": 0,
+     "label": "بغداد"
+    },
+    {
+     "id": "s2",
+     "kind": "roadsign",
+     "x": 4480,
+     "y": 0,
+     "label": "الحلة"
+    },
+    {
+     "id": "c0",
+     "kind": "car",
+     "x": 800,
+     "y": 0,
+     "color": "#E9E5DC",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    },
+    {
+     "id": "c1",
+     "kind": "car",
+     "x": 1280,
+     "y": 0,
+     "color": "#C9453B",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    },
+    {
+     "id": "c2",
+     "kind": "car",
+     "x": 1760,
+     "y": 0,
+     "color": "#3E6FA8",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    },
+    {
+     "id": "c3",
+     "kind": "car",
+     "x": 2240,
+     "y": 0,
+     "color": "#F2B632",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    },
+    {
+     "id": "c4",
+     "kind": "car",
+     "x": 2720,
+     "y": 0,
+     "color": "#5E6B73",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    },
+    {
+     "id": "c5",
+     "kind": "car",
+     "x": 3200,
+     "y": 0,
+     "color": "#2F7D63",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    },
+    {
+     "id": "c6",
+     "kind": "car",
+     "x": 3680,
+     "y": 0,
+     "color": "#E9E5DC",
+     "scale": 1.45,
+     "flip": true,
+     "engine": true
+    }
+   ]
+  },
+  {
+   "say": "وهنا تبدي المشكلة الحقيقية.",
+   "cam": {
+    "x": 4110,
+    "y": -400,
+    "zoom": 1.7,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "المشكلة",
+     "do": "pose",
+     "who": "hero",
+     "pose": "think",
+     "dir": 1,
+     "expr": "worried"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "من كل مية دينار تدخل للدولة… ثمانية وثمانين من النفط.",
+   "cam": {
+    "x": 60,
+    "y": -400,
+    "zoom": 1.12,
+    "move": "push",
+    "amt": 0.04
+   },
+   "ev": [
+    {
+     "word": "من",
+     "do": "pose",
+     "who": "hero",
+     "pose": "point",
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "word": "ثمانية",
+     "do": "state",
+     "prop": "coins",
+     "set": "go"
+    },
+    {
+     "word": "النفط",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "beat": "القاعدة",
+   "place": "school",
+   "time": "day",
+   "seed": 13,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -420,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "coins",
+     "kind": "coins",
+     "x": 190,
+     "y": -470,
+     "scale": 0.93
+    }
+   ]
+  },
+  {
+   "say": "يعني الراتب يتأخر، وبعدين يتأخر، وبعدين ينسوه.",
+   "cam": {
+    "x": 30,
+    "y": -340,
+    "zoom": 1.35,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "الراتب",
+     "do": "pose",
+     "who": "hero",
+     "pose": "tap",
+     "expr": "happy"
+    },
+    {
+     "word": "يتأخر",
+     "do": "state",
+     "prop": "atm",
+     "set": "باجر"
+    },
+    {
+     "word": "يتأخر",
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "worried"
+    },
+    {
+     "word": "يتأخر#2",
+     "do": "state",
+     "prop": "atm",
+     "set": "بعد شهر"
+    },
+    {
+     "word": "يتأخر#2",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shrug",
+     "expr": "sad"
+    },
+    {
+     "word": "ينسوه",
+     "do": "state",
+     "prop": "atm",
+     "set": "نسيناه"
+    },
+    {
+     "word": "ينسوه",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "place": "mall",
+   "time": "day",
+   "seed": 3,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -130,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "atm",
+     "kind": "atm",
+     "x": 170,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "say": "الكهرباء أغلبها تشتغل على النفط والغاز.",
+   "cam": {
+    "x": 40,
+    "y": -390,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "الكهرباء",
+     "do": "pose",
+     "who": "bro",
+     "pose": "point",
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "word": "تشتغل",
+     "do": "pose",
+     "who": "hero",
+     "pose": "lookUp",
+     "expr": "calm"
+    }
+   ],
+   "beat": "السلّم",
+   "chapter": "تنطفي الوطنية",
+   "place": "livingroom",
+   "time": "night",
+   "seed": 7,
+   "sofaX": 560,
+   "rugX": 0,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -140,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "bro",
+     "x": 200,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "mom",
+     "x": -480,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "bulb",
+     "kind": "bulb",
+     "x": 30,
+     "y": -610
+    }
+   ]
+  },
+  {
+   "say": "تنطفي الوطنية.",
+   "cam": {
+    "x": 40,
+    "y": -390,
+    "zoom": 1.22
+   },
+   "ev": [
+    {
+     "word": "تنطفي",
+     "do": "state",
+     "prop": "bulb",
+     "set": "off"
+    },
+    {
+     "word": "تنطفي",
+     "do": "dark",
+     "a": 0.62
+    },
+    {
+     "word": "تنطفي",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    },
+    {
+     "word": "الوطنية",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shocked",
+     "expr": "shocked"
+    },
+    {
+     "word": "الوطنية",
+     "do": "pose",
+     "who": "bro",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "وأبو المولدة هم يطفي.",
+   "cam": {
+    "x": 60,
+    "y": -300,
+    "zoom": 1.2
+   },
+   "ev": [
+    {
+     "word": "المولدة",
+     "do": "pose",
+     "who": "gen",
+     "pose": "tap",
+     "expr": "sad"
+    },
+    {
+     "word": "يطفي",
+     "do": "state",
+     "prop": "g",
+     "set": "off"
+    },
+    {
+     "word": "يطفي",
+     "do": "dark",
+     "a": 0.6
+    },
+    {
+     "word": "يطفي",
+     "do": "pose",
+     "who": "gen",
+     "pose": "shrug",
+     "expr": "sad"
+    },
+    {
+     "word": "يطفي",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "place": "street",
+   "time": "sunset",
+   "seed": 16,
+   "cars": false,
+   "actors": [
+    {
+     "id": "gen",
+     "x": -260,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "kind": "generator",
+     "x": 170,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "say": "الدولار يطير.",
+   "cam": {
+    "x": 0,
+    "y": -440,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "word": "يطير",
+     "do": "move",
+     "prop": "d",
+     "to": 520,
+     "toY": -1120,
+     "dur": 1.1,
+     "after": -0.35
+    },
+    {
+     "word": "يطير",
+     "do": "pose",
+     "who": "hero",
+     "pose": "reachHigh",
+     "expr": "shocked",
+     "after": -0.3
+    },
+    {
+     "word": "يطير",
+     "do": "jump",
+     "who": "hero",
+     "h": 120,
+     "dur": 0.6,
+     "after": -0.2
+    }
+   ],
+   "place": "street",
+   "time": "day",
+   "seed": 22,
+   "cars": false,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -110,
+     "dir": 1,
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "id": "d",
+     "kind": "dollar",
+     "x": 120,
+     "y": -470,
+     "front": true
+    }
+   ]
+  },
+  {
+   "say": "والسوق يفرغ.",
+   "cam": {
+    "x": 0,
+    "y": -360,
+    "zoom": 1.12
+   },
+   "ev": [
+    {
+     "word": "يفرغ",
+     "do": "state",
+     "prop": "sh",
+     "set": "go",
+     "after": -0.3
+    },
+    {
+     "word": "يفرغ",
+     "do": "pose",
+     "who": "seller",
+     "pose": "shrug",
+     "expr": "sad"
+    }
+   ],
+   "place": "shop",
+   "time": "day",
+   "seed": 4,
+   "actors": [
+    {
+     "id": "seller",
+     "x": 330,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "w1",
+     "x": -330,
+     "dir": 1,
+     "expr": "worried"
+    }
+   ],
+   "props": [
+    {
+     "id": "sh",
+     "kind": "shelf",
+     "x": 0,
+     "y": -30
+    }
+   ]
+  },
+  {
+   "say": "والسيارة تصير قن دجاج.",
+   "cam": {
+    "x": 20,
+    "y": -250,
+    "zoom": 1.45,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "تصير",
+     "do": "state",
+     "prop": "c",
+     "set": "coop",
+     "after": 0.25
+    },
+    {
+     "word": "قن",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.7
+    },
+    {
+     "word": "قن",
+     "do": "pose",
+     "who": "hero",
+     "pose": "laugh",
+     "expr": "laugh"
+    }
+   ],
+   "place": "street",
+   "time": "day",
+   "seed": 25,
+   "cars": false,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -420,
+     "dir": 1,
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "c",
+     "kind": "car",
+     "x": 90,
+     "y": 0,
+     "color": "#3E6FA8",
+     "scale": 1.7
+    }
+   ]
+  },
+  {
+   "say": "أبو جاسم باع التكسي، واشترى زمال.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.15
+   },
+   "ev": [
+    {
+     "word": "أبو",
+     "do": "pose",
+     "who": "jas",
+     "pose": "give",
+     "expr": "smile"
+    },
+    {
+     "word": "باع",
+     "do": "move",
+     "prop": "t",
+     "to": -1500,
+     "dur": 1.0
+    },
+    {
+     "word": "واشترى",
+     "do": "move",
+     "prop": "z",
+     "to": 330,
+     "dur": 0.9,
+     "after": -0.35
+    },
+    {
+     "word": "زمال",
+     "do": "pose",
+     "who": "jas",
+     "pose": "point",
+     "dir": 1,
+     "expr": "delighted"
+    }
+   ],
+   "chapter": "زمال أبو جاسم",
+   "place": "street",
+   "time": "day",
+   "seed": 28,
+   "cars": false,
+   "actors": [
+    {
+     "id": "jas",
+     "x": -70,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "t",
+     "kind": "car",
+     "x": -440,
+     "y": 0,
+     "color": "#F2B632",
+     "taxi": true,
+     "scale": 1.35,
+     "flip": true
+    },
+    {
+     "id": "z",
+     "kind": "donkey",
+     "x": 1500,
+     "y": 0,
+     "flip": true,
+     "saddle": true
+    }
+   ]
+  },
+  {
+   "say": "والزمال صار بسعر التاهو.",
+   "cam": {
+    "x": 260,
+    "y": -370,
+    "zoom": 1.3,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "صار",
+     "do": "show",
+     "prop": "star"
+    },
+    {
+     "word": "بسعر",
+     "do": "show",
+     "prop": "tag"
+    },
+    {
+     "word": "بسعر",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.6
+    },
+    {
+     "word": "التاهو",
+     "do": "pose",
+     "who": "jas",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "صار",
+     "do": "walk",
+     "who": "m1",
+     "to": 690,
+     "speed": 700
+    },
+    {
+     "word": "التاهو",
+     "do": "pose",
+     "who": "m1",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "same": true,
+   "actors": [
+    {
+     "id": "m1",
+     "x": 1300,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "props": [
+    {
+     "id": "star",
+     "kind": "stars",
+     "x": 310,
+     "y": -280,
+     "front": true
+    },
+    {
+     "id": "tag",
+     "kind": "tag",
+     "x": 310,
+     "y": -520,
+     "label": "بسعر التاهو",
+     "front": true
+    }
+   ]
+  },
+  {
+   "say": "بس بعد سنين، يصير شي غريب.",
+   "cam": {
+    "x": 0,
+    "y": -380,
+    "zoom": 1.35,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "شي",
+     "do": "pose",
+     "who": "hero",
+     "pose": "think",
+     "expr": "curious"
+    },
+    {
+     "word": "غريب",
+     "do": "expr",
+     "who": "hero",
+     "expr": "surprised"
+    }
+   ],
+   "beat": "اللفّة",
+   "chapter": "الأرض ترجع",
+   "place": "rooftop",
+   "time": "dawn",
+   "seed": 50,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 0,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ]
+  },
+  {
+   "say": "الناس ترجع للقاع.",
+   "cam": {
+    "x": 0,
+    "y": -370,
+    "zoom": 1.0
+   },
+   "ev": [
+    {
+     "at": -0.3,
+     "do": "walk",
+     "who": "m1",
+     "to": -60,
+     "speed": 260
+    },
+    {
+     "at": -0.3,
+     "do": "walk",
+     "who": "w1",
+     "to": -330,
+     "speed": 260
+    },
+    {
+     "at": -0.3,
+     "do": "walk",
+     "who": "hero",
+     "to": 230,
+     "speed": 260
+    },
+    {
+     "word": "للقاع",
+     "do": "expr",
+     "who": "hero",
+     "expr": "happy"
+    }
+   ],
+   "place": "park",
+   "time": "day",
+   "seed": 31,
+   "actors": [
+    {
+     "id": "w1",
+     "x": -760,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "m1",
+     "x": -500,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "hero",
+     "x": -240,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "p0",
+     "kind": "palm",
+     "x": -620,
+     "y": 0,
+     "scale": 1.1,
+     "front": false
+    },
+    {
+     "id": "p1",
+     "kind": "palm",
+     "x": -180,
+     "y": 0,
+     "scale": 0.95,
+     "front": false
+    },
+    {
+     "id": "p2",
+     "kind": "palm",
+     "x": 420,
+     "y": 0,
+     "scale": 1.15,
+     "front": false
+    },
+    {
+     "id": "p3",
+     "kind": "palm",
+     "x": 760,
+     "y": 0,
+     "scale": 1,
+     "front": false
+    }
+   ]
+  },
+  {
+   "say": "النخل يرجع،",
+   "cam": {
+    "x": 60,
+    "y": -440,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "النخل",
+     "do": "show",
+     "prop": "p0",
+     "after": -0.05
+    },
+    {
+     "word": "النخل",
+     "do": "show",
+     "prop": "p1",
+     "after": 0.08
+    },
+    {
+     "word": "النخل",
+     "do": "show",
+     "prop": "p2",
+     "after": 0.21000000000000002
+    },
+    {
+     "word": "النخل",
+     "do": "show",
+     "prop": "p3",
+     "after": 0.34
+    },
+    {
+     "word": "النخل",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "يرجع",
+     "do": "pose",
+     "who": "hero",
+     "pose": "lookUp",
+     "expr": "delighted"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "والمعامل تشتغل،",
+   "cam": {
+    "x": 60,
+    "y": -330,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "word": "والمعامل",
+     "do": "state",
+     "prop": "f",
+     "set": "on"
+    },
+    {
+     "word": "تشتغل",
+     "do": "pose",
+     "who": "m2",
+     "pose": "wave",
+     "expr": "happy"
+    }
+   ],
+   "place": "desert",
+   "time": "day",
+   "seed": 33,
+   "actors": [
+    {
+     "id": "m2",
+     "x": -460,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "f",
+     "kind": "factory",
+     "x": 120,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "say": "وفوق كل سطح لوح شمسي.",
+   "cam": {
+    "x": -40,
+    "y": -330,
+    "zoom": 1.0
+   },
+   "ev": [
+    {
+     "word": "وفوق",
+     "do": "show",
+     "prop": "q0"
+    },
+    {
+     "word": "كل",
+     "do": "show",
+     "prop": "q1"
+    },
+    {
+     "word": "سطح",
+     "do": "show",
+     "prop": "q2"
+    },
+    {
+     "word": "لوح",
+     "do": "show",
+     "prop": "q3"
+    },
+    {
+     "word": "لوح",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "شمسي",
+     "do": "pose",
+     "who": "hero",
+     "pose": "point",
+     "dir": -1,
+     "expr": "delighted"
+    }
+   ],
+   "place": "rooftop",
+   "time": "dawn",
+   "seed": 50,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 560,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "q0",
+     "kind": "panel",
+     "x": -760,
+     "y": 0,
+     "scale": 1.05
+    },
+    {
+     "id": "q1",
+     "kind": "panel",
+     "x": -410,
+     "y": 0,
+     "scale": 1.05
+    },
+    {
+     "id": "q2",
+     "kind": "panel",
+     "x": -60,
+     "y": 0,
+     "scale": 1.05
+    },
+    {
+     "id": "q3",
+     "kind": "panel",
+     "x": 290,
+     "y": 0,
+     "scale": 1.05
+    },
+    {
+     "id": "sun",
+     "kind": "sun",
+     "x": 60,
+     "y": -900
+    }
+   ]
+  },
+  {
+   "say": "لأن الشمس عدنا ما تخلص.",
+   "cam": {
+    "x": 150,
+    "y": -560,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "الشمس",
+     "do": "cam",
+     "to": {
+      "x": 150,
+      "y": -660,
+      "zoom": 1.1
+     },
+     "dur": 1.2
+    },
+    {
+     "word": "الشمس",
+     "do": "pose",
+     "who": "hero",
+     "pose": "lookUp",
+     "dir": -1,
+     "expr": "delighted"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "زين، شوكت يخلص النفط صدق؟",
+   "cam": {
+    "x": 0,
+    "y": -400,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "شوكت",
+     "do": "pose",
+     "who": "hero",
+     "pose": "think",
+     "expr": "curious"
+    },
+    {
+     "word": "صدق",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shrug",
+     "expr": "curious"
+    }
+   ],
+   "beat": "الثمن",
+   "chapter": "شوكت يخلص صدق",
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "sofaX": 620,
+   "rugX": 0,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 0,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ]
+  },
+  {
+   "say": "بالإنتاج الحالي، يكفي تقريبا ستة وتسعين سنة.",
+   "cam": {
+    "x": 60,
+    "y": -390,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "pose",
+     "who": "hero",
+     "pose": "point",
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "word": "يكفي",
+     "do": "state",
+     "prop": "y",
+     "set": "go"
+    },
+    {
+     "word": "سنة",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shocked",
+     "expr": "surprised"
+    }
+   ],
+   "place": "school",
+   "time": "day",
+   "seed": 13,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -420,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "y",
+     "kind": "years",
+     "x": 190,
+     "y": -470
+    }
+   ]
+  },
+  {
+   "say": "يعني لا تخاف،",
+   "cam": {
+    "x": -380,
+    "y": -400,
+    "zoom": 1.75
+   },
+   "ev": [
+    {
+     "word": "لا",
+     "do": "pose",
+     "who": "hero",
+     "pose": "wave",
+     "expr": "smile"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "مو إنت اللي راح تشوف آخر برميل.",
+   "cam": {
+    "x": 60,
+    "y": -320,
+    "zoom": 1.25,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "إنت",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shrug",
+     "expr": "smile"
+    },
+    {
+     "word": "آخر",
+     "do": "pose",
+     "who": "hero",
+     "pose": "point",
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "beat": "الرجعة",
+   "chapter": "آخر برميل",
+   "place": "desert",
+   "time": "sunset",
+   "seed": 60,
+   "hold": 0,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -200,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "props": [
+    {
+     "id": "b",
+     "kind": "barrel",
+     "x": 190,
+     "y": 0
+    }
+   ]
+  },
+  {
+   "say": "حفيدك.",
+   "cam": {
+    "x": 210,
+    "y": -250,
+    "zoom": 1.75
+   },
+   "ev": [
+    {
+     "word": "حفيدك",
+     "do": "walk",
+     "who": "kid",
+     "to": 325,
+     "speed": 1000,
+     "after": -0.5
+    },
+    {
+     "word": "حفيدك",
+     "do": "expr",
+     "who": "kid",
+     "expr": "delighted",
+     "after": 0.3
+    },
+    {
+     "word": "حفيدك",
+     "do": "pose",
+     "who": "kid",
+     "pose": "wave",
+     "expr": "delighted",
+     "after": 0.6
+    },
+    {
+     "word": "حفيدك",
+     "do": "pose",
+     "who": "hero",
+     "pose": "laugh",
+     "expr": "laugh",
+     "after": 0.5
+    }
+   ],
+   "same": true,
+   "actors": [
+    {
+     "id": "kid",
+     "x": 1150,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ]
+  }
+ ]
+}
