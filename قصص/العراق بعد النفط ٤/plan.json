@@ -1,0 +1,1434 @@
+{
+ "title": "العراق بعد النفط ٤",
+ "dialect": "عراقي",
+ "length": "short",
+ "style": "note",
+ "hero": {},
+ "cast": {
+  "dad": {
+   "kind": "thobe",
+   "name": "أبو حمودي",
+   "head": "none",
+   "beard": "mustache",
+   "robe": "#C9D3DA",
+   "skin": "#C48A5E",
+   "scale": 1.02
+  },
+  "mom": {
+   "kind": "woman",
+   "name": "أم حمودي",
+   "robe": "#5B3A63",
+   "scarf": "#D98C5F",
+   "skin": "#D0966E"
+  },
+  "ham": {
+   "kind": "kid",
+   "name": "حمودي",
+   "topColor": "#2F9E77",
+   "pants": "#3D4F70",
+   "scale": 0.7
+  },
+  "diya": {
+   "kind": "girl",
+   "name": "حمدية",
+   "topColor": "#F06FA0",
+   "pants": "#6A4FA0",
+   "scale": 0.58
+  },
+  "elder": {
+   "kind": "elder",
+   "name": "أبو جاسم"
+  },
+  "eng": {
+   "kind": "man",
+   "name": "المهندس",
+   "topColor": "#F08A2E",
+   "pants": "#33466B",
+   "beard": "mustache"
+  },
+  "man2": {
+   "kind": "man",
+   "name": "الجار",
+   "topColor": "#3F78B5",
+   "pants": "#4A4038",
+   "beard": "none"
+  },
+  "wom": {
+   "kind": "woman",
+   "name": "الجارة",
+   "robe": "#2F5D62",
+   "scarf": "#E6D3B1"
+  },
+  "suit": {
+   "kind": "man",
+   "name": "الضيف",
+   "topColor": "#22262F",
+   "pants": "#22262F",
+   "beard": "mustache"
+  },
+  "k1": {
+   "kind": "kid",
+   "name": "ط١",
+   "topColor": "#E08A2E",
+   "pants": "#3D4F70",
+   "scale": 0.5
+  },
+  "k2": {
+   "kind": "girl",
+   "name": "ط٢",
+   "topColor": "#3F9BD1",
+   "pants": "#6A4FA0",
+   "scale": 0.48
+  },
+  "k3": {
+   "kind": "kid",
+   "name": "ط٣",
+   "topColor": "#C2342C",
+   "pants": "#4A4038",
+   "scale": 0.52
+  }
+ },
+ "music": true,
+ "captions": true,
+ "shots": [
+  {
+   "say": "الگاع اللي عافها الجد، صارت بيضة. مو ثلج… ملح.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "ملح",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "ملح",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    },
+    {
+     "word": "ملح",
+     "do": "expr",
+     "who": "dad",
+     "expr": "shocked"
+    },
+    {
+     "word": "ملح",
+     "do": "expr",
+     "who": "ham",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "ملح",
+     "sy": 170
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثانية"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -260,
+     "dir": 1,
+     "expr": "curious"
+    },
+    {
+     "id": "mom",
+     "x": -60,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "ham",
+     "x": 120,
+     "dir": 1,
+     "expr": "curious"
+    },
+    {
+     "id": "diya",
+     "x": 260,
+     "dir": 1,
+     "expr": "curious"
+    }
+   ],
+   "place": "iqfarm",
+   "time": "day",
+   "green": 0,
+   "lit": true
+  },
+  {
+   "say": "أغلب الأراضي المسقية بوسط وجنوب العراق بيها ملوحة. لأن المي يتبخر، والملح يبقى.",
+   "cam": {
+    "x": 0,
+    "y": -60,
+    "zoom": 0.98
+   },
+   "ev": [
+    {
+     "word": "يتبخر",
+     "do": "state",
+     "prop": "sc",
+     "set": "go"
+    },
+    {
+     "word": "يبقى",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "sc",
+     "kind": "saltcut",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثانية"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "orange",
+   "disc": false
+  },
+  {
+   "say": "أول موسم. تعب سنة كاملة، يطلع منه سبع طماطات.",
+   "cam": {
+    "x": 0,
+    "y": -240,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "يطلع",
+     "do": "state",
+     "prop": "tm",
+     "set": "go"
+    },
+    {
+     "word": "سبع",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "سبع",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "طماطات",
+     "do": "expr",
+     "who": "dad",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "tm",
+     "kind": "tomatoes",
+     "x": 120,
+     "y": 0
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "٧ بس",
+     "sy": 160
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثانية"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -560,
+     "dir": 1,
+     "expr": "sleepy"
+    }
+   ],
+   "place": "burst",
+   "color": "red"
+  },
+  {
+   "say": "أم حمودي تاخذ وحدة، وتگصها أربعة. وتگول: ناكل اليوم، ونزرع باچر.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.35,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "ناكل",
+     "do": "say",
+     "who": "mom",
+     "text": "ناكل اليوم، ونزرع باچر",
+     "dur": 2.8
+    },
+    {
+     "word": "ونزرع",
+     "do": "expr",
+     "who": "dad",
+     "expr": "smile"
+    },
+    {
+     "word": "ونزرع",
+     "do": "expr",
+     "who": "ham",
+     "expr": "happy"
+    },
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "tm",
+     "set": "go"
+    }
+   ],
+   "props": [
+    {
+     "id": "tb",
+     "kind": "table",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "ln",
+     "kind": "lantern",
+     "x": 0,
+     "y": -112
+    },
+    {
+     "id": "tm",
+     "kind": "tomatoes",
+     "x": 175,
+     "y": -112,
+     "scale": 0.35,
+     "n": 1
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثانية"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -240,
+     "dir": 1,
+     "expr": "sad"
+    },
+    {
+     "id": "mom",
+     "x": 260,
+     "dir": -1,
+     "expr": "warm"
+    },
+    {
+     "id": "ham",
+     "x": -420,
+     "dir": 1,
+     "expr": "sad"
+    },
+    {
+     "id": "diya",
+     "x": 450,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "place": "iqhome",
+   "time": "night",
+   "dark": 0.72,
+   "power": false,
+   "lit": true,
+   "beamX": -600
+  },
+  {
+   "say": "أبو حمودي يتعلم من شيّاب القرية: اغسل الگاع بالمي، وسوي للمي طريق يطلع منه، وازرع الشعير قبل الحنطة لأنه يتحمل الملح.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "اغسل",
+     "do": "say",
+     "who": "elder",
+     "text": "اغسل الگاع بالمي",
+     "dur": 2.4
+    },
+    {
+     "word": "وازرع",
+     "do": "say",
+     "who": "elder",
+     "text": "الشعير قبل الحنطة",
+     "dur": 2.4
+    },
+    {
+     "word": "اغسل",
+     "do": "pose",
+     "who": "elder",
+     "pose": "point",
+     "expr": "determined"
+    },
+    {
+     "word": "وازرع",
+     "do": "pose",
+     "who": "dad",
+     "pose": "think",
+     "expr": "curious"
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثانية"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "elder",
+     "x": -160,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "dad",
+     "x": 130,
+     "dir": -1,
+     "expr": "curious"
+    },
+    {
+     "id": "ham",
+     "x": 320,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "place": "iqfarm",
+   "time": "day",
+   "green": 0.05,
+   "lit": true
+  },
+  {
+   "say": "وثاني موسم… الگاع تخضر.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "تخضر",
+     "do": "grow",
+     "a": 1,
+     "dur": 1.8
+    },
+    {
+     "word": "تخضر",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "تخضر",
+     "do": "pose",
+     "who": "ham",
+     "pose": "jump",
+     "expr": "delighted"
+    },
+    {
+     "word": "تخضر",
+     "do": "pose",
+     "who": "diya",
+     "pose": "jump",
+     "expr": "delighted"
+    },
+    {
+     "word": "تخضر",
+     "do": "expr",
+     "who": "dad",
+     "expr": "delighted"
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثالثة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "hold": 1.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": -200,
+     "dir": 1,
+     "expr": "curious"
+    },
+    {
+     "id": "mom",
+     "x": 0,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "ham",
+     "x": 190,
+     "dir": -1,
+     "expr": "curious"
+    },
+    {
+     "id": "diya",
+     "x": 330,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "place": "iqfarm",
+   "time": "day",
+   "green": 0.05,
+   "dense": true,
+   "lit": true
+  },
+  {
+   "say": "وحمودي عنده مشكلة ثانية. المضخة تريد كهرباء. يلگي لوح شمسي مكسور، بسطح مدرسة مهجورة.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "لوح",
+     "do": "show",
+     "prop": "pn"
+    },
+    {
+     "word": "لوح",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "لوح",
+     "do": "pose",
+     "who": "ham",
+     "pose": "point",
+     "expr": "delighted"
+    }
+   ],
+   "props": [
+    {
+     "id": "pn",
+     "kind": "panel",
+     "x": 240,
+     "y": 0,
+     "scale": 1.1
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثالثة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "ham",
+     "x": -160,
+     "dir": 1,
+     "expr": "curious",
+     "scale": 0.8
+    }
+   ],
+   "place": "rooftop",
+   "time": "day",
+   "seed": 9,
+   "lit": true
+  },
+  {
+   "say": "يفتحه. ويحترگ السلك. ويعيد. ويحترگ. ويعيد.",
+   "cam": {
+    "x": 100,
+    "y": -220,
+    "zoom": 1.6
+   },
+   "ev": [
+    {
+     "word": "ويحترگ",
+     "do": "shake",
+     "amp": 5
+    },
+    {
+     "word": "ويحترگ",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    },
+    {
+     "word": "ويحترگ",
+     "do": "expr",
+     "who": "ham",
+     "expr": "shocked"
+    },
+    {
+     "word": "ويعيد",
+     "do": "expr",
+     "who": "ham",
+     "expr": "determined"
+    },
+    {
+     "word": "ويحترگ#2",
+     "do": "shake",
+     "amp": 5
+    },
+    {
+     "word": "ويحترگ#2",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    },
+    {
+     "word": "ويحترگ#2",
+     "do": "expr",
+     "who": "ham",
+     "expr": "shocked"
+    },
+    {
+     "word": "ويعيد#2",
+     "do": "expr",
+     "who": "ham",
+     "expr": "determined"
+    }
+   ],
+   "props": [],
+   "same": true
+  },
+  {
+   "say": "وبليلة، گلوب واحد يشتعل.",
+   "cam": {
+    "x": 60,
+    "y": -330,
+    "zoom": 1.35
+   },
+   "ev": [
+    {
+     "word": "يشتعل",
+     "do": "state",
+     "prop": "bl",
+     "set": "on"
+    },
+    {
+     "word": "يشتعل",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "يشتعل",
+     "do": "pose",
+     "who": "ham",
+     "pose": "jump",
+     "expr": "delighted"
+    },
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "bl",
+     "set": "off"
+    }
+   ],
+   "props": [
+    {
+     "id": "bl",
+     "kind": "bulb",
+     "x": 120,
+     "y": -430
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثالثة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "hold": 1,
+   "actors": [
+    {
+     "id": "ham",
+     "x": -120,
+     "dir": 1,
+     "expr": "determined",
+     "scale": 0.8
+    }
+   ],
+   "place": "iqfarm",
+   "time": "night",
+   "dark": 0.6,
+   "green": 1,
+   "lit": true
+  },
+  {
+   "say": "گلوب صغير. بس القرية كلها طلعت تباوع عليه.",
+   "cam": {
+    "x": 60,
+    "y": -340,
+    "zoom": 1.0,
+    "move": "pull",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "القرية",
+     "do": "expr",
+     "who": "elder",
+     "expr": "delighted"
+    },
+    {
+     "word": "القرية",
+     "do": "expr",
+     "who": "wom",
+     "expr": "delighted"
+    }
+   ],
+   "props": [
+    {
+     "id": "bl",
+     "kind": "bulb",
+     "x": 120,
+     "y": -430
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "گاع الجد",
+     "sub": "السنة الثالثة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "ham",
+     "x": -60,
+     "dir": 1,
+     "expr": "delighted",
+     "scale": 0.8
+    },
+    {
+     "id": "elder",
+     "x": -420,
+     "dir": 1,
+     "expr": "surprised"
+    },
+    {
+     "id": "man2",
+     "x": -590,
+     "dir": 1,
+     "expr": "smile"
+    },
+    {
+     "id": "wom",
+     "x": 420,
+     "dir": -1,
+     "expr": "surprised"
+    },
+    {
+     "id": "dad",
+     "x": 300,
+     "dir": -1,
+     "expr": "laugh"
+    },
+    {
+     "id": "mom",
+     "x": 560,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "diya",
+     "x": -220,
+     "dir": 1,
+     "expr": "delighted"
+    }
+   ],
+   "place": "iqfarm",
+   "time": "night",
+   "dark": 0.5,
+   "green": 1,
+   "lit": true
+  },
+  {
+   "say": "لأن العراق خلص نفطه، بس عنده شي ما يخلص. بكربلاء وحدها، الشمس بتموز تطلع قرابة ثلاثطعش ساعة ونص باليوم.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.05,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "ثلاثطعش",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "ثلاثطعش",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "sn",
+     "kind": "sun",
+     "x": 0,
+     "y": -420,
+     "scale": 1.9
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "١٣ ساعة ونص شمس",
+     "sy": 820,
+     "size": 96
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "كربلاء",
+     "sub": "تموز"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "yellow",
+   "disc": false
+  },
+  {
+   "say": "لوح يصير عشرة. وعشرة يصيرون مية. والمضخة تشتغل، والمي يوصل، والگاع تكبر.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 0.95,
+    "move": "pull",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "عشرة",
+     "do": "state",
+     "prop": "sf",
+     "set": "go"
+    },
+    {
+     "word": "عشرة",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "مية",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "sf",
+     "kind": "solarfield",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "القرية",
+     "sub": "السنة الرابعة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "iqfarm",
+   "time": "day",
+   "green": 1,
+   "lit": true
+  },
+  {
+   "say": "وحمدية تگعد جوه الگلوب، تعلّم أطفال القرية القراية. وتگول: من أكبر، أصير دكتورة.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.4,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "تعلّم",
+     "do": "pose",
+     "who": "diya",
+     "pose": "point",
+     "expr": "happy"
+    },
+    {
+     "word": "أكبر",
+     "do": "say",
+     "who": "diya",
+     "text": "من أكبر أصير دكتورة",
+     "dur": 2.6
+    }
+   ],
+   "props": [
+    {
+     "id": "bl",
+     "kind": "bulb",
+     "x": 0,
+     "y": -520
+    },
+    {
+     "id": "bk",
+     "kind": "books",
+     "x": 60,
+     "y": -10
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "القرية",
+     "sub": "السنة الرابعة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "diya",
+     "x": -190,
+     "dir": 1,
+     "expr": "happy",
+     "scale": 0.72
+    },
+    {
+     "id": "k1",
+     "x": 190,
+     "dir": -1,
+     "expr": "curious"
+    },
+    {
+     "id": "k2",
+     "x": 300,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "k3",
+     "x": 410,
+     "dir": -1,
+     "expr": "delighted"
+    }
+   ],
+   "place": "iqhome",
+   "time": "night",
+   "dark": 0.35,
+   "power": false,
+   "lit": true,
+   "beamX": -600
+  },
+  {
+   "say": "والبلد كله يمر بنفس الدرس. معمل دبس ينفتح، لأن الدبس اللي من برا صار غالي.",
+   "cam": {
+    "x": 0,
+    "y": -270,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "ينفتح",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "ينفتح",
+     "do": "expr",
+     "who": "mom",
+     "expr": "delighted"
+    }
+   ],
+   "props": [
+    {
+     "id": "db",
+     "kind": "dibis",
+     "x": 140,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "السنة الخامسة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": -440,
+     "dir": 1,
+     "expr": "happy"
+    }
+   ],
+   "place": "burst",
+   "color": "orange"
+  },
+  {
+   "say": "وراه معمل طابوگ. وراه معمل خياطة. وعلى الخريطة، بالليل… ترجع تضوي نقطة، وراها عشرة، وراها مية.",
+   "cam": {
+    "x": 0,
+    "y": -420,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "at": -0.5,
+     "do": "blackout",
+     "dur": 0.01
+    },
+    {
+     "word": "ترجع",
+     "do": "relight",
+     "dur": 4
+    },
+    {
+     "word": "تضوي",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "عشرة",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "مية",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "السنة الخامسة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "map",
+   "time": "night",
+   "lit": true
+  },
+  {
+   "say": "مو كلشي زين. أكو ناس هاجرت، وأكو قرى ماتت من العطش، وأكو سنين جوع.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "جوع",
+     "do": "expr",
+     "who": "elder",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "السنة الخامسة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "elder",
+     "x": 0,
+     "dir": 1,
+     "expr": "sad"
+    }
+   ],
+   "place": "iqfarm",
+   "time": "sunset",
+   "green": 0,
+   "lit": true
+  },
+  {
+   "say": "بس لأول مرة، الناس ما تسأل: شوكت ينزل الراتب؟ تسأل: شنو نگدر نسوي؟",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "شنو",
+     "do": "say",
+     "who": "man2",
+     "text": "شنو نگدر نسوي؟",
+     "dur": 2.2
+    },
+    {
+     "word": "شنو",
+     "do": "pose",
+     "who": "man2",
+     "pose": "point",
+     "expr": "determined"
+    },
+    {
+     "word": "شنو",
+     "do": "expr",
+     "who": "eng",
+     "expr": "happy"
+    },
+    {
+     "word": "شنو",
+     "do": "expr",
+     "who": "wom",
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "السنة الخامسة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "man2",
+     "x": -200,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "eng",
+     "x": 60,
+     "dir": -1,
+     "expr": "curious"
+    },
+    {
+     "id": "wom",
+     "x": 260,
+     "dir": -1,
+     "expr": "curious"
+    },
+    {
+     "id": "elder",
+     "x": -420,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "day",
+   "lit": true
+  },
+  {
+   "say": "وبيوم، تجي سيارة غريبة للقرية. ينزل منها رجال، ويسأل: وين ألگى المهندس حمودي؟",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.05,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "move",
+     "prop": "cr",
+     "to": 520,
+     "dur": 2.2
+    },
+    {
+     "word": "وين",
+     "do": "say",
+     "who": "suit",
+     "text": "وين ألگى المهندس حمودي؟",
+     "dur": 2.6
+    },
+    {
+     "word": "المهندس",
+     "do": "expr",
+     "who": "ham",
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "id": "cr",
+     "kind": "car",
+     "x": 1300,
+     "y": 0,
+     "scale": 1.5,
+     "color": "#22262F",
+     "flip": true
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "القرية",
+     "sub": "السنة الخامسة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "ham",
+     "x": -330,
+     "dir": 1,
+     "expr": "curious",
+     "scale": 0.86
+    },
+    {
+     "id": "suit",
+     "x": 180,
+     "dir": -1,
+     "expr": "smile"
+    }
+   ],
+   "place": "iqfarm",
+   "time": "day",
+   "green": 1,
+   "panels": true,
+   "lit": true
+  },
+  {
+   "say": "حمودي عمره خمسطعش سنة. وإيده كلها طين.",
+   "cam": {
+    "x": -300,
+    "y": -330,
+    "zoom": 1.8,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "طين",
+     "do": "expr",
+     "who": "ham",
+     "expr": "smile"
+    },
+    {
+     "word": "طين",
+     "do": "say",
+     "who": "ham",
+     "text": "آني حمودي",
+     "dur": 1.8
+    }
+   ],
+   "props": [],
+   "same": true,
+   "hold": 1.4
+  }
+ ],
+ "thumb": {
+  "shot": 0,
+  "u": 0.5,
+  "words": [
+   "العراق",
+   "بعد",
+   "النفط"
+  ]
+ }
+}

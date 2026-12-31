@@ -1,0 +1,1397 @@
+{
+ "title": "العراق بعد النفط ٣",
+ "dialect": "عراقي",
+ "length": "short",
+ "style": "note",
+ "hero": {},
+ "cast": {
+  "dad": {
+   "kind": "thobe",
+   "name": "أبو حمودي",
+   "head": "none",
+   "beard": "mustache",
+   "robe": "#C9D3DA",
+   "skin": "#C48A5E",
+   "scale": 1.02
+  },
+  "mom": {
+   "kind": "woman",
+   "name": "أم حمودي",
+   "robe": "#5B3A63",
+   "scarf": "#D98C5F",
+   "skin": "#D0966E"
+  },
+  "ham": {
+   "kind": "kid",
+   "name": "حمودي",
+   "topColor": "#2F9E77",
+   "pants": "#3D4F70",
+   "scale": 0.7
+  },
+  "diya": {
+   "kind": "girl",
+   "name": "حمدية",
+   "topColor": "#F06FA0",
+   "pants": "#6A4FA0",
+   "scale": 0.58
+  },
+  "elder": {
+   "kind": "elder",
+   "name": "أبو جاسم"
+  },
+  "eng": {
+   "kind": "man",
+   "name": "المهندس",
+   "topColor": "#F08A2E",
+   "pants": "#33466B",
+   "beard": "mustache"
+  },
+  "man2": {
+   "kind": "man",
+   "name": "الجار",
+   "topColor": "#3F78B5",
+   "pants": "#4A4038",
+   "beard": "none"
+  },
+  "wom": {
+   "kind": "woman",
+   "name": "الجارة",
+   "robe": "#2F5D62",
+   "scarf": "#E6D3B1"
+  },
+  "doc": {
+   "kind": "man",
+   "name": "الدكتور",
+   "topColor": "#F4F7F8",
+   "pants": "#3E8E9E",
+   "beard": "none"
+  },
+  "nurse": {
+   "kind": "woman",
+   "name": "الممرضة",
+   "robe": "#4FA6A0",
+   "scarf": "#FFFFFF"
+  },
+  "drw": {
+   "kind": "woman",
+   "name": "الدكتورة",
+   "robe": "#F4F7F8",
+   "scarf": "#3E8E9E"
+  }
+ },
+ "music": true,
+ "captions": true,
+ "shots": [
+  {
+   "say": "من تصرف الدولة أكثر من اللي يدخل إلها، گدامها حل سهل: تطبع فلوس.",
+   "cam": {
+    "x": 0,
+    "y": -360,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "تطبع",
+     "do": "state",
+     "prop": "pr",
+     "set": "go"
+    },
+    {
+     "word": "تطبع",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "pr",
+     "kind": "press",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "الشهر الثالث"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "green"
+  },
+  {
+   "say": "والحل السهل، هو أكبر مشكلة. لأن الفلوس زادت، بس البضاعة ما زادت. فالسعر يصعد.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "word": "الفلوس",
+     "do": "state",
+     "prop": "g",
+     "set": "go"
+    },
+    {
+     "word": "يصعد",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    },
+    {
+     "word": "يصعد",
+     "do": "show",
+     "prop": "tt"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "kind": "graph",
+     "x": 0,
+     "y": 0,
+     "up": true,
+     "color": "#E8372C",
+     "dur": 3
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "الأسعار",
+     "sy": 130
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "الشهر الثالث"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "red"
+  },
+  {
+   "say": "كيس الطحين اللي چان بشغل يومين، صار بشغل أسبوعين.",
+   "cam": {
+    "x": 60,
+    "y": -300,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "word": "صار",
+     "do": "state",
+     "prop": "pb",
+     "set": "go"
+    },
+    {
+     "word": "صار",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "pb",
+     "kind": "pricebag",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "الشهر الثالث"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "orange",
+   "disc": false
+  },
+  {
+   "say": "فالناس تعوف الفلوس، وترجع للمقايضة. طبقة بيض بكيس چاي.",
+   "cam": {
+    "x": 0,
+    "y": -230,
+    "zoom": 1.2
+   },
+   "ev": [
+    {
+     "word": "طبقة",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "بكيس",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "bt",
+     "kind": "barter",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "الشهر الثالث"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "yellow",
+   "disc": false
+  },
+  {
+   "say": "وحمودي يصلّح راديو الجيران، وياخذ أجرته بصل.",
+   "cam": {
+    "x": 40,
+    "y": -220,
+    "zoom": 1.6
+   },
+   "ev": [
+    {
+     "word": "يصلّح",
+     "do": "state",
+     "prop": "rd",
+     "set": "open"
+    },
+    {
+     "word": "أجرته",
+     "do": "say",
+     "who": "ham",
+     "text": "أجرتي؟ كيلو بصل!",
+     "dur": 2.2
+    },
+    {
+     "word": "أجرته",
+     "do": "pose",
+     "who": "ham",
+     "pose": "laugh",
+     "expr": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "id": "rd",
+     "kind": "radio",
+     "x": 170,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "الشهر الثالث"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "ham",
+     "x": -240,
+     "dir": 1,
+     "expr": "determined"
+    }
+   ],
+   "place": "burst",
+   "color": "green"
+  },
+  {
+   "say": "سيارة أبو حمودي واگفة من شهور. أم حمودي تباوع عليها، وتگول: خوش مكان.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "خوش",
+     "do": "say",
+     "who": "mom",
+     "text": "خوش مكان…",
+     "dur": 1.8
+    },
+    {
+     "word": "خوش",
+     "do": "expr",
+     "who": "mom",
+     "expr": "sly"
+    }
+   ],
+   "props": [
+    {
+     "id": "cr",
+     "kind": "car",
+     "x": 150,
+     "y": 0,
+     "scale": 1.6,
+     "color": "#C9453B"
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "الشهر الرابع"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": -330,
+     "dir": 1,
+     "expr": "curious"
+    },
+    {
+     "id": "dad",
+     "x": -520,
+     "dir": 1,
+     "expr": "sad"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "day",
+   "shut": true,
+   "lit": true
+  },
+  {
+   "say": "وثاني يوم… صارت قن دجاج.",
+   "cam": {
+    "x": 120,
+    "y": -240,
+    "zoom": 1.45
+   },
+   "ev": [
+    {
+     "word": "صارت",
+     "do": "state",
+     "prop": "cr",
+     "set": "coop"
+    },
+    {
+     "word": "صارت",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "صارت",
+     "do": "expr",
+     "who": "dad",
+     "expr": "shocked"
+    },
+    {
+     "word": "صارت",
+     "do": "expr",
+     "who": "mom",
+     "expr": "delighted"
+    }
+   ],
+   "props": [],
+   "same": true,
+   "hold": 0.6
+  },
+  {
+   "say": "وجارهم أبو جاسم باع التكسي، واشترى زمال. الشارع كله ضحك عليه.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.05,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "ضحك",
+     "do": "pose",
+     "who": "man2",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "ضحك",
+     "do": "pose",
+     "who": "eng",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "ضحك",
+     "do": "say",
+     "who": "man2",
+     "text": "هههه! وين تروح بيه؟",
+     "dur": 2
+    }
+   ],
+   "props": [
+    {
+     "id": "dn",
+     "kind": "donkey",
+     "x": 0,
+     "y": 0,
+     "scale": 1.25,
+     "saddle": true
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "الشهر الرابع"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "elder",
+     "x": -250,
+     "dir": 1,
+     "expr": "determined"
+    },
+    {
+     "id": "man2",
+     "x": 360,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "eng",
+     "x": 560,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "day",
+   "shut": true,
+   "lit": true
+  },
+  {
+   "say": "بعد شهر، الشارع كله يحجز عنده.",
+   "cam": {
+    "x": 60,
+    "y": -330,
+    "zoom": 1.1
+   },
+   "ev": [
+    {
+     "word": "شهر",
+     "do": "pose",
+     "who": "elder",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "شهر",
+     "do": "pose",
+     "who": "man2",
+     "pose": "wave",
+     "expr": "worried"
+    },
+    {
+     "word": "شهر",
+     "do": "pose",
+     "who": "eng",
+     "pose": "reachHigh",
+     "expr": "worried"
+    },
+    {
+     "word": "يحجز",
+     "do": "say",
+     "who": "eng",
+     "text": "آني قبله!",
+     "dur": 1.6
+    }
+   ],
+   "props": [],
+   "same": true
+  },
+  {
+   "say": "ويجي الشهر السادس. والشارع ينترس ناس. موظفين، ومتقاعدين، وشباب. وكلهم يصيحون نفس الكلمة: وين رواتبنا؟",
+   "cam": {
+    "x": 0,
+    "y": -340,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "رواتبنا",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "رواتبنا",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.8
+    }
+   ],
+   "props": [
+    {
+     "id": "cw",
+     "kind": "crowd",
+     "x": 0,
+     "y": 0,
+     "n": 40
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "وين رواتبنا؟",
+     "sy": 190,
+     "color": "#FFD34D"
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "الشهر السادس"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "iqstreet",
+   "time": "day",
+   "shut": true,
+   "lit": true
+  },
+  {
+   "say": "يجي الصيف. خمسين درجة، بلا سبلت ولا مبردة. والعائلة تنام فوگ السطح.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.05,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "خمسين",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "خمسين",
+     "do": "show",
+     "prop": "n1"
+    },
+    {
+     "word": "تنام",
+     "do": "expr",
+     "who": "dad",
+     "expr": "sleepy"
+    }
+   ],
+   "props": [
+    {
+     "id": "m1",
+     "kind": "mat",
+     "x": -420,
+     "y": 0
+    },
+    {
+     "id": "m2",
+     "kind": "mat",
+     "x": 420,
+     "y": 0,
+     "color": "#1F4E9E"
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "٥٠ درجة",
+     "sx": 960,
+     "sy": 180,
+     "bg": "#D9382E",
+     "fg": "#FFFFFF"
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "تموز"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "rooftop",
+   "time": "sunset",
+   "seed": 5,
+   "actors": [
+    {
+     "id": "dad",
+     "x": -220,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "mom",
+     "x": -40,
+     "dir": 1,
+     "expr": "sleepy"
+    },
+    {
+     "id": "ham",
+     "x": 120,
+     "dir": -1,
+     "expr": "sleepy"
+    },
+    {
+     "id": "diya",
+     "x": 240,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "وحمدية تشوف شي ما شايفته بحياتها. سما بغداد، متروسة نجوم.",
+   "cam": {
+    "x": 0,
+    "y": -440,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "sk",
+     "set": "off"
+    },
+    {
+     "word": "تشوف",
+     "do": "pose",
+     "who": "diya",
+     "pose": "lookUp",
+     "expr": "delighted"
+    },
+    {
+     "word": "متروسة",
+     "do": "say",
+     "who": "diya",
+     "text": "بابا! شوف النجوم!",
+     "dur": 2.2
+    }
+   ],
+   "props": [
+    {
+     "id": "sk",
+     "kind": "skyline",
+     "x": 0,
+     "y": 0,
+     "dur": 0.1
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "تموز"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "diya",
+     "x": -240,
+     "dir": 1,
+     "expr": "curious",
+     "scale": 1.0,
+     "y": -10
+    },
+    {
+     "id": "dad",
+     "x": -520,
+     "dir": 1,
+     "expr": "warm",
+     "y": -10
+    }
+   ],
+   "place": "burst",
+   "color": "night",
+   "disc": false
+  },
+  {
+   "say": "بس مو كل الليالي حلوة. بليلة، حمدية تصخن. الصيدلية فارغة، والمستشفى بعيد. أبو حمودي يركض بيها.",
+   "cam": {
+    "move": "follow",
+    "on": "dad",
+    "zoom": 1.15,
+    "y": -330,
+    "lead": 120
+   },
+   "ev": [
+    {
+     "at": 0.2,
+     "do": "run",
+     "who": "dad",
+     "to": 1700,
+     "speed": 250
+    },
+    {
+     "at": 0.2,
+     "do": "run",
+     "who": "diya",
+     "to": 1590,
+     "speed": 250
+    },
+    {
+     "word": "بعيد",
+     "do": "say",
+     "who": "dad",
+     "text": "تحملي بابا…",
+     "dur": 2
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "ليلة صعبة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -420,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "diya",
+     "x": -530,
+     "dir": 1,
+     "expr": "sad"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "night",
+   "power": false,
+   "dark": 0.35,
+   "shut": true,
+   "lit": true
+  },
+  {
+   "say": "يوصل. الممرات متروسة. الدكتورة تشتغل على ضوه فانوس. ومولدة وحدة، وأجهزة أكثر من اللي تگدر تشغلها.",
+   "cam": {
+    "x": 0,
+    "y": -340,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "وأجهزة",
+     "do": "expr",
+     "who": "drw",
+     "expr": "sad"
+    },
+    {
+     "word": "وأجهزة",
+     "do": "say",
+     "who": "drw",
+     "text": "لازم نختار شنو يشتغل",
+     "dur": 2.6
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "kind": "beds",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "ln",
+     "kind": "lantern",
+     "x": -60,
+     "y": -250,
+     "front": true
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "ليلة صعبة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "drw",
+     "x": 60,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "dad",
+     "x": 420,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "diya",
+     "x": 300,
+     "dir": -1,
+     "expr": "sad"
+    }
+   ],
+   "place": "iqhospital",
+   "time": "night",
+   "dark": 0.62,
+   "lit": true,
+   "beam": false
+  },
+  {
+   "say": "حمدية تنجى. بس أبو حمودي شاف بعينه شنو يعني بلد بلا كهرباء.",
+   "cam": {
+    "x": 330,
+    "y": -300,
+    "zoom": 1.7,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "تنجى",
+     "do": "expr",
+     "who": "diya",
+     "expr": "smile"
+    },
+    {
+     "word": "شاف",
+     "do": "expr",
+     "who": "dad",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "same": true,
+   "hold": 0.5
+  },
+  {
+   "say": "يرجع للبيت، ويگول: خلص. نبيع كلشي، ونطلع من العراق.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.35,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "خلص",
+     "do": "say",
+     "who": "dad",
+     "text": "خلص. نطلع من العراق",
+     "dur": 2.8
+    },
+    {
+     "word": "خلص",
+     "do": "pose",
+     "who": "dad",
+     "pose": "point",
+     "expr": "determined"
+    },
+    {
+     "word": "ونطلع",
+     "do": "expr",
+     "who": "mom",
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "id": "tb",
+     "kind": "table",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "ln",
+     "kind": "lantern",
+     "x": 0,
+     "y": -112
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "ليلة صعبة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -240,
+     "dir": 1,
+     "expr": "sad"
+    },
+    {
+     "id": "mom",
+     "x": 250,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "ham",
+     "x": 430,
+     "dir": -1,
+     "expr": "sad"
+    }
+   ],
+   "place": "iqhome",
+   "time": "night",
+   "dark": 0.72,
+   "power": false,
+   "lit": true,
+   "beamX": -600
+  },
+  {
+   "say": "وهو مو وحده. المطارات مزدحمة بناس تفكر نفس تفكيره. وكل دكتور يطلع، يخلي وراه مستشفى أضعف.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.03
+   },
+   "ev": [
+    {
+     "word": "يطلع",
+     "do": "state",
+     "prop": "pl",
+     "set": "go"
+    },
+    {
+     "word": "مستشفى",
+     "do": "show",
+     "prop": "n1"
+    },
+    {
+     "word": "مستشفى",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "يطلع",
+     "do": "expr",
+     "who": "doc",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "pl",
+     "kind": "plane",
+     "x": 420,
+     "y": -60,
+     "scale": 1.1
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "كل دكتور يطلع = مستشفى أضعف",
+     "sx": 960,
+     "sy": 880
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "المطار",
+     "sub": "نهاية السنة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "doc",
+     "x": -640,
+     "dir": 1,
+     "expr": "sad"
+    },
+    {
+     "id": "nurse",
+     "x": -470,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "eng",
+     "x": -300,
+     "dir": 1,
+     "expr": "sad"
+    },
+    {
+     "id": "wom",
+     "x": -130,
+     "dir": 1,
+     "expr": "worried"
+    }
+   ],
+   "place": "iqairport",
+   "time": "sunset",
+   "lit": true
+  },
+  {
+   "say": "أم حمودي ما تجاوبه. تفتح إيدها، وبيها نواية تمر.",
+   "cam": {
+    "x": 0,
+    "y": -280,
+    "zoom": 1.2,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "نواية",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "sd",
+     "kind": "seed",
+     "x": 0,
+     "y": 60
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "نفس الليلة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "night"
+  },
+  {
+   "say": "وتگول: جدك ما چان عنده بير نفط. جدك چان عنده گاع.",
+   "cam": {
+    "x": 0,
+    "y": -370,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "جدك",
+     "do": "say",
+     "who": "mom",
+     "text": "جدك ما چان عنده بير نفط",
+     "dur": 2.4
+    },
+    {
+     "word": "جدك#2",
+     "do": "say",
+     "who": "mom",
+     "text": "جدك چان عنده گاع",
+     "dur": 2.2
+    },
+    {
+     "word": "گاع",
+     "do": "expr",
+     "who": "dad",
+     "expr": "surprised"
+    }
+   ],
+   "props": [
+    {
+     "id": "tb",
+     "kind": "table",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "ln",
+     "kind": "lantern",
+     "x": 0,
+     "y": -112
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "نفس الليلة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -230,
+     "dir": 1,
+     "expr": "sad"
+    },
+    {
+     "id": "mom",
+     "x": 240,
+     "dir": -1,
+     "expr": "warm"
+    }
+   ],
+   "place": "iqhome",
+   "time": "night",
+   "dark": 0.72,
+   "power": false,
+   "lit": true,
+   "beamX": -600
+  },
+  {
+   "say": "باچر الصبح، العائلة تحمّل غراضها على زمال أبو جاسم. وتطلع من بغداد.",
+   "cam": {
+    "move": "follow",
+    "on": "dad",
+    "zoom": 1.0,
+    "y": -330,
+    "lead": 160
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "dad",
+     "to": 700
+    },
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "mom",
+     "to": 480
+    },
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "ham",
+     "to": 330
+    },
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "diya",
+     "to": 200
+    },
+    {
+     "at": 0,
+     "do": "move",
+     "prop": "dn",
+     "to": 960,
+     "dur": 9,
+     "linear": true
+    }
+   ],
+   "props": [
+    {
+     "id": "dn",
+     "kind": "donkey",
+     "x": 260,
+     "y": 0,
+     "scale": 1.25,
+     "saddle": true
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "بداية جديدة"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "hold": 1.4,
+   "actors": [
+    {
+     "id": "dad",
+     "x": 0,
+     "dir": 1,
+     "expr": "determined"
+    },
+    {
+     "id": "mom",
+     "x": -220,
+     "dir": 1,
+     "expr": "smile"
+    },
+    {
+     "id": "ham",
+     "x": -370,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "diya",
+     "x": -500,
+     "dir": 1,
+     "expr": "happy"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "dawn",
+   "shut": true,
+   "lit": true
+  }
+ ],
+ "thumb": {
+  "shot": 0,
+  "u": 0.5,
+  "words": [
+   "العراق",
+   "بعد",
+   "النفط"
+  ]
+ }
+}

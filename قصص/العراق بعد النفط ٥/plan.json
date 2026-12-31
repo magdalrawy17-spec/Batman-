@@ -1,0 +1,1260 @@
+{
+ "title": "العراق بعد النفط ٥",
+ "dialect": "عراقي",
+ "length": "short",
+ "style": "note",
+ "hero": {},
+ "cast": {
+  "dad": {
+   "kind": "thobe",
+   "name": "أبو حمودي",
+   "head": "none",
+   "beard": "mustache",
+   "robe": "#C9D3DA",
+   "skin": "#C48A5E",
+   "scale": 1.02
+  },
+  "mom": {
+   "kind": "woman",
+   "name": "أم حمودي",
+   "robe": "#5B3A63",
+   "scarf": "#D98C5F",
+   "skin": "#D0966E"
+  },
+  "ham": {
+   "kind": "kid",
+   "name": "حمودي",
+   "topColor": "#2F9E77",
+   "pants": "#3D4F70",
+   "scale": 0.7
+  },
+  "diya": {
+   "kind": "girl",
+   "name": "حمدية",
+   "topColor": "#F06FA0",
+   "pants": "#6A4FA0",
+   "scale": 0.58
+  },
+  "dad10": {
+   "kind": "thobe",
+   "name": "أبو حمودي",
+   "head": "none",
+   "beard": "mustache",
+   "robe": "#C9D3DA",
+   "skin": "#C48A5E",
+   "scale": 1.02,
+   "hair": "#A9A49B"
+  },
+  "ham10": {
+   "kind": "man",
+   "name": "حمودي",
+   "topColor": "#2F9E77",
+   "pants": "#3D4F70",
+   "beard": "none"
+  },
+  "diya10": {
+   "kind": "woman",
+   "name": "حمدية",
+   "robe": "#F4F7F8",
+   "scarf": "#F3B6CB",
+   "scale": 0.92
+  },
+  "elder": {
+   "kind": "elder",
+   "name": "أبو جاسم"
+  },
+  "man2": {
+   "kind": "man",
+   "name": "الجار",
+   "topColor": "#3F78B5",
+   "pants": "#4A4038",
+   "beard": "none"
+  },
+  "wom": {
+   "kind": "woman",
+   "name": "الجارة",
+   "robe": "#2F5D62",
+   "scarf": "#E6D3B1"
+  },
+  "drw": {
+   "kind": "woman",
+   "name": "الدكتورة",
+   "robe": "#F4F7F8",
+   "scarf": "#3E8E9E"
+  }
+ },
+ "music": true,
+ "captions": true,
+ "shots": [
+  {
+   "say": "مرت عشر سنين على ذاك الصبح.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "عشر",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "عشر",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "ca",
+     "set": "go"
+    }
+   ],
+   "props": [
+    {
+     "id": "ca",
+     "kind": "calendar",
+     "x": 0,
+     "y": 20,
+     "unit": "السنة",
+     "n": 9,
+     "to": 10,
+     "scale": 1.1
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "بعد ١٠ سنين",
+     "sy": 130
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "blue"
+  },
+  {
+   "say": "حمودي صار عمره عشرين. عنده ورشة ألواح شمسية، ويشتغلون وياه ثلاثين شاب.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "ورشة",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "عشرين",
+     "do": "expr",
+     "who": "ham10",
+     "expr": "delighted"
+    }
+   ],
+   "props": [
+    {
+     "id": "ws",
+     "kind": "workshop",
+     "x": 60,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "ham10",
+     "x": -720,
+     "dir": 1,
+     "expr": "happy"
+    }
+   ],
+   "place": "burst",
+   "color": "orange"
+  },
+  {
+   "say": "حمدية عمرها سبعطعش. تدرس حتى تصير دكتورة، بنفس المستشفى اللي ركض بيها أبوها إله بنص الليل.",
+   "cam": {
+    "x": 0,
+    "y": -340,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "دكتورة",
+     "do": "expr",
+     "who": "diya10",
+     "expr": "delighted"
+    },
+    {
+     "word": "دكتورة",
+     "do": "say",
+     "who": "diya10",
+     "text": "هنا نجيت… وهنا أشتغل",
+     "dur": 2.8
+    }
+   ],
+   "props": [
+    {
+     "id": "bd",
+     "kind": "beds",
+     "x": 140,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "المستشفى",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "diya10",
+     "x": -420,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "drw",
+     "x": -180,
+     "dir": -1,
+     "expr": "warm"
+    }
+   ],
+   "place": "iqhospital",
+   "time": "day",
+   "lit": true,
+   "beam": false
+  },
+  {
+   "say": "أم حمودي عدها معمل دبس. وأبو جاسم اشترى تكسي كهربائي. بس الزمال… ما باعه.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "دبس",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "الزمال",
+     "do": "say",
+     "who": "elder",
+     "text": "هذا؟ ما ينباع!",
+     "dur": 2.2
+    },
+    {
+     "word": "الزمال",
+     "do": "pose",
+     "who": "elder",
+     "pose": "laugh",
+     "expr": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "id": "db",
+     "kind": "dibis",
+     "x": -560,
+     "y": 0,
+     "scale": 0.55
+    },
+    {
+     "id": "cr",
+     "kind": "car",
+     "x": 300,
+     "y": 0,
+     "scale": 1.5,
+     "color": "#F2B632",
+     "taxi": true
+    },
+    {
+     "id": "dn",
+     "kind": "donkey",
+     "x": 690,
+     "y": 0,
+     "scale": 1.1,
+     "saddle": true
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "mom",
+     "x": -330,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "elder",
+     "x": 30,
+     "dir": 1,
+     "expr": "happy"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "day",
+   "lit": true
+  },
+  {
+   "say": "والنخل رجع يطلع. العراق چان بيه فوگ الثلاثين مليون نخلة، وخسر تقريباً نصها. وهسه، الناس ترجع تزرع.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "الثلاثين",
+     "do": "show",
+     "prop": "n1"
+    },
+    {
+     "word": "الثلاثين",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "تزرع",
+     "do": "state",
+     "prop": "sd",
+     "set": "go"
+    }
+   ],
+   "props": [
+    {
+     "id": "p1",
+     "kind": "palm",
+     "x": -420,
+     "y": 0,
+     "scale": 1.1
+    },
+    {
+     "id": "p2",
+     "kind": "palm",
+     "x": 430,
+     "y": 0,
+     "scale": 1.0
+    },
+    {
+     "id": "sd",
+     "kind": "seed",
+     "x": 0,
+     "y": 90,
+     "scale": 0.6
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "+٣٠ مليون نخلة",
+     "sx": 960,
+     "sy": 180
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "البصرة",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "iqfarm",
+   "time": "day",
+   "green": 1,
+   "lit": true
+  },
+  {
+   "say": "العراق ما صار أغنى من قبل. بس صار عايش من شغله، مو من بيره.",
+   "cam": {
+    "x": 0,
+    "y": -420,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.12
+   },
+   "ev": [
+    {
+     "word": "عايش",
+     "do": "tint",
+     "color": "#4DAF5A",
+     "dur": 1.2
+    },
+    {
+     "word": "عايش",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "map",
+   "time": "day",
+   "lit": true
+  },
+  {
+   "say": "أبو حمودي گاعد فوگ السطح، يشرب چايه. وحمدية تسأله: بابا، لو النفط يرجع باچر… تريده؟",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "بابا",
+     "do": "say",
+     "who": "diya10",
+     "text": "بابا، لو النفط يرجع… تريده؟",
+     "dur": 3
+    }
+   ],
+   "props": [
+    {
+     "id": "q1",
+     "kind": "panel",
+     "x": -760,
+     "y": 0
+    },
+    {
+     "id": "q2",
+     "kind": "panel",
+     "x": 720,
+     "y": 0
+    },
+    {
+     "id": "tb",
+     "kind": "table",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "tr",
+     "kind": "teatray",
+     "x": 0,
+     "y": -112
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "بعد ١٠ سنين"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad10",
+     "x": -270,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "diya10",
+     "x": 270,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "place": "rooftop",
+   "time": "sunset",
+   "seed": 50,
+   "lit": true
+  },
+  {
+   "say": "يسكت شوية. ويگول: أريده. بس هالمرة، ما ننام عليه.",
+   "cam": {
+    "x": -230,
+    "y": -380,
+    "zoom": 1.7,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "يسكت",
+     "do": "pose",
+     "who": "dad10",
+     "pose": "think",
+     "expr": "calm"
+    },
+    {
+     "word": "أريده",
+     "do": "say",
+     "who": "dad10",
+     "text": "أريده…",
+     "dur": 1.2
+    },
+    {
+     "word": "هالمرة",
+     "do": "say",
+     "who": "dad10",
+     "text": "بس هالمرة ما ننام عليه",
+     "dur": 2.4
+    },
+    {
+     "word": "هالمرة",
+     "do": "pose",
+     "who": "dad10",
+     "pose": "idle",
+     "expr": "smile"
+    }
+   ],
+   "props": [],
+   "same": true,
+   "hold": 1.2
+  },
+  {
+   "say": "هاي چانت قصة. ارجعوا وياية للواقع.",
+   "cam": {
+    "x": 0,
+    "y": -230,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "للواقع",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "للواقع",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "hm",
+     "kind": "hammurabi",
+     "x": 0,
+     "y": -110,
+     "scale": 1.1
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sy": 130,
+     "color": "#FFD34D"
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sub": "٢٠٢٦"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "blue"
+  },
+  {
+   "say": "النفط ما خلص. وعلى إنتاج هالأيام، الاحتياطي يكفي تقريباً تسعين سنة.",
+   "cam": {
+    "x": 0,
+    "y": -290,
+    "zoom": 1.1
+   },
+   "ev": [
+    {
+     "word": "تسعين",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "تسعين",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "b1",
+     "kind": "barrel",
+     "x": -380,
+     "y": 0,
+     "scale": 2
+    },
+    {
+     "id": "b2",
+     "kind": "barrel",
+     "x": 0,
+     "y": 0,
+     "scale": 2.5
+    },
+    {
+     "id": "b3",
+     "kind": "barrel",
+     "x": 380,
+     "y": 0,
+     "scale": 2
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "حوالي ٩٠ سنة",
+     "sy": 130
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sub": "٢٠٢٦"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "orange"
+  },
+  {
+   "say": "بس أكو شي لازم تعرفوه. بسنة ألفين وستة وعشرين، انسد مضيق هرمز، وصادرات العراق نزلت قرابة ثلاث أرباع.",
+   "cam": {
+    "x": 900,
+    "y": 150,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "انسد",
+     "do": "show",
+     "prop": "x"
+    },
+    {
+     "word": "انسد",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.9
+    },
+    {
+     "word": "ثلاث",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "ثلاث",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "hz",
+     "kind": "city",
+     "x": 1165,
+     "y": 190,
+     "text": "مضيق هرمز",
+     "size": 66
+    },
+    {
+     "id": "x",
+     "kind": "cross",
+     "x": 1165,
+     "y": 325,
+     "scale": 0.4
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "الصادرات −٧٥٪",
+     "sy": 820,
+     "size": 96
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sub": "٢٠٢٦"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "map",
+   "time": "day",
+   "lit": true
+  },
+  {
+   "say": "بلا ما يخلص ولا بير، الرواتب تأخرت، والدينار نزل سعره الرسمي.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "تأخرت",
+     "do": "state",
+     "prop": "at",
+     "set": "تأخرت"
+    },
+    {
+     "word": "تأخرت",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    },
+    {
+     "word": "تأخرت",
+     "do": "expr",
+     "who": "man2",
+     "expr": "worried"
+    },
+    {
+     "word": "تأخرت",
+     "do": "say",
+     "who": "man2",
+     "text": "بعد ما نزل؟",
+     "dur": 2
+    }
+   ],
+   "props": [
+    {
+     "id": "at",
+     "kind": "atm",
+     "x": 80,
+     "y": 0,
+     "scale": 1.05
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sub": "٢٠٢٦"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "man2",
+     "x": -170,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "wom",
+     "x": -380,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "elder",
+     "x": -560,
+     "dir": 1,
+     "expr": "sad"
+    }
+   ],
+   "place": "iqstreet",
+   "time": "day",
+   "lit": true
+  },
+  {
+   "say": "يعني أول صفحة من هالقصة… إحنا قريناها صدگ.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "صدگ",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "nb",
+     "kind": "notebook",
+     "x": 0,
+     "y": 40,
+     "title": "الصفحة الأولى",
+     "items": [
+      "راتب متأخر",
+      "دينار أضعف",
+      "صادرات أقل",
+      "مو خيال"
+     ]
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sub": "٢٠٢٦"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "hold": 0.6,
+   "place": "burst",
+   "color": "red"
+  },
+  {
+   "say": "والنفط مو شرط يخلص حتى نخسره. يكفي ينسد طريقه، لو يرخص سعره، لو العالم يستغني عنه.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "word": "يرخص",
+     "do": "state",
+     "prop": "g",
+     "set": "go"
+    },
+    {
+     "word": "يرخص",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "يرخص",
+     "do": "show",
+     "prop": "tt"
+    }
+   ],
+   "props": [
+    {
+     "id": "g",
+     "kind": "graph",
+     "x": 0,
+     "y": 0,
+     "dur": 2.2
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "سعر النفط",
+     "sy": 130
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "الواقع",
+     "sub": "٢٠٢٦"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "grey"
+  },
+  {
+   "say": "بس الحل هم مو خيال. بكربلاء، انفتحت أول محطة شمسية چبيرة بالعراق. بعدها صغيرة. بس اشتعلت… مثل گلوب حمودي.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 0.95,
+    "move": "pull",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "انفتحت",
+     "do": "state",
+     "prop": "sf",
+     "set": "go"
+    },
+    {
+     "word": "انفتحت",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "گلوب",
+     "do": "expr",
+     "who": "ham10",
+     "expr": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "sf",
+     "kind": "solarfield",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "sn",
+     "kind": "sun",
+     "x": -420,
+     "y": -640,
+     "scale": 1
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "كربلاء",
+     "sub": "الواقع"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [],
+   "place": "desert",
+   "time": "day",
+   "lit": true
+  },
+  {
+   "say": "الشمس موجودة من اليوم. والنهرين موجودين من اليوم. والنواية بإيدنا من اليوم.",
+   "cam": {
+    "x": 0,
+    "y": -280,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "والنواية",
+     "do": "state",
+     "prop": "sd",
+     "set": "go"
+    },
+    {
+     "word": "والنواية",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "sd",
+     "kind": "seed",
+     "x": 0,
+     "y": 60
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "العراق",
+     "sub": "اليوم"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "place": "burst",
+   "color": "green"
+  },
+  {
+   "say": "فالسؤال مو: شوكت يخلص النفط؟ السؤال: إذا خلص باچر، بيتكم شگد يتحمل؟",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.15,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "السؤال",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "بيتكم",
+     "do": "say",
+     "who": "dad",
+     "text": "بيتكم شگد يتحمل؟",
+     "dur": 2.6
+    },
+    {
+     "word": "بيتكم",
+     "do": "pose",
+     "who": "dad",
+     "pose": "point",
+     "expr": "curious"
+    }
+   ],
+   "props": [
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "سؤالنا إلكم"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -250,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "mom",
+     "x": -30,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "ham",
+     "x": 170,
+     "dir": 1,
+     "expr": "curious"
+    },
+    {
+     "id": "diya",
+     "x": 320,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "place": "iqhome",
+   "time": "day",
+   "lit": true,
+   "beamX": -600
+  },
+  {
+   "say": "اكتبولي بالتعليقات. وهاي قناة حمورابي.",
+   "cam": {
+    "x": 0,
+    "y": -20,
+    "zoom": 1.0,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "حمورابي",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "حمورابي",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "av",
+     "kind": "avatar",
+     "x": 0,
+     "y": -20,
+     "scale": 1.05
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "حمورابي",
+     "sy": 130,
+     "color": "#FFD34D",
+     "size": 140
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "سؤالنا إلكم"
+    },
+    {
+     "id": "br_",
+     "kind": "brand",
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "hold": 1.8,
+   "place": "burst",
+   "color": "blue",
+   "disc": false
+  }
+ ],
+ "thumb": {
+  "shot": 0,
+  "u": 0.5,
+  "words": [
+   "العراق",
+   "بعد",
+   "النفط"
+  ]
+ }
+}
