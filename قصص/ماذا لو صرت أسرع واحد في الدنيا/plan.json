@@ -1,0 +1,1370 @@
+{
+ "title": "ماذا لو صرت أسرع واحد في الدنيا؟",
+ "rule": "تنقز مرة تصير أسرع واحد في الدنيا، وتنقز مرة ثانية ترجع عادي",
+ "dialect": "سعودي",
+ "length": "short",
+ "hero": {
+  "hoodie": "#D8413A",
+  "hood": "down"
+ },
+ "heroName": "أنت",
+ "cast": {
+  "mom": {
+   "kind": "abaya",
+   "name": "أمك",
+   "robe": "#26222E",
+   "scarf": "#3D3452"
+  },
+  "bro": {
+   "kind": "kid",
+   "name": "أخوك",
+   "topColor": "#F2B632",
+   "pants": "#3D6FB0"
+  },
+  "friend": {
+   "kind": "thobe",
+   "name": "خويك",
+   "head": "none",
+   "beard": "none",
+   "robe": "#F2EFE8",
+   "skin": "#C99167"
+  },
+  "seller": {
+   "kind": "thobe",
+   "name": "البيّاع",
+   "skin": "#B57B52"
+  },
+  "woman1": {
+   "kind": "abaya",
+   "robe": "#2B2733",
+   "scarf": "#5A4A7A"
+  },
+  "man1": {
+   "kind": "thobe"
+  }
+ },
+ "music": true,
+ "captions": true,
+ "question": "لو صرت أسرع واحد في الدنيا، مين اللي بتبطّي عشانه؟ اكتبها في التعليقات 👇",
+ "description": "تخيّل إنك من اليوم، تنقز مرة وتصير أسرع واحد في الدنيا… وتنقز ثاني ترجع عادي. وش بتسوي فيها؟ وش الثمن؟",
+ "thumb": {
+  "shot": 1,
+  "u": 0.7,
+  "words": [
+   "أسرع",
+   "واحد"
+  ],
+  "side": "left",
+  "yellow": 0,
+  "cam": {
+   "x": 1650,
+   "y": -400,
+   "zoom": 1.4
+  }
+ },
+ "board": [
+  {
+   "shot": 0,
+   "u": 0.5,
+   "label": "من النهاية"
+  },
+  {
+   "shot": 1,
+   "u": 0.85,
+   "label": "الكورة"
+  },
+  {
+   "shot": 2,
+   "u": 0.45,
+   "label": "القاعدة"
+  },
+  {
+   "shot": 7,
+   "u": 0.5,
+   "label": "من البداية"
+  },
+  {
+   "shot": 10,
+   "u": 0.8,
+   "label": "السلّم: الكورة"
+  },
+  {
+   "shot": 13,
+   "u": 0.55,
+   "label": "السلّم: الحبحب"
+  },
+  {
+   "shot": 16,
+   "u": 0.6,
+   "label": "الثمن"
+  },
+  {
+   "shot": 18,
+   "u": 0.7,
+   "label": "ما ترجع"
+  },
+  {
+   "shot": 21,
+   "u": 0.6,
+   "label": "اللفّة"
+  },
+  {
+   "shot": 24,
+   "u": 0.7,
+   "label": "الرجعة"
+  }
+ ],
+ "shots": [
+  {
+   "say": "المطر ينزل على مهله، والناس تمشي على مهلها… وأنت تركض بينهم مثل البرق.",
+   "cam": {
+    "move": "follow",
+    "on": "hero",
+    "zoom": 1.1,
+    "y": -330,
+    "lead": 170
+   },
+   "ev": [
+    {
+     "at": -1.5,
+     "do": "slowmo",
+     "rate": 0.1
+    },
+    {
+     "at": -1.2,
+     "do": "run",
+     "who": "hero",
+     "to": 1500,
+     "speed": 430
+    },
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "woman1",
+     "to": 1900
+    },
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "man1",
+     "to": -2000
+    },
+    {
+     "word": "البرق",
+     "do": "lines"
+    },
+    {
+     "word": "وأنت",
+     "do": "expr",
+     "who": "hero",
+     "expr": "delighted"
+    }
+   ],
+   "beat": "من النهاية",
+   "chapter": "أسرع من المطر",
+   "place": "street",
+   "time": "day",
+   "rain": 1,
+   "seed": 6,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -1500,
+     "dir": 1,
+     "expr": "determined"
+    },
+    {
+     "id": "woman1",
+     "x": -500,
+     "dir": 1,
+     "expr": "calm",
+     "holdF": true
+    },
+    {
+     "id": "man1",
+     "x": 500,
+     "dir": -1,
+     "expr": "calm",
+     "holdF": true
+    }
+   ],
+   "props": [
+    {
+     "id": "umb1",
+     "kind": "umbrella",
+     "on": "woman1.F",
+     "color": "#8C2F4A",
+     "handOff": [
+      0,
+      6
+     ]
+    },
+    {
+     "id": "umb2",
+     "kind": "umbrella",
+     "on": "man1.F",
+     "color": "#2B2F3A",
+     "handOff": [
+      0,
+      6
+     ]
+    }
+   ],
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "٥٠٠"
+   }
+  },
+  {
+   "say": "كورة أخوك طارت في الهوا… وتوصلها قبل ما تطيح.",
+   "cam": {
+    "x": 1750,
+    "y": -420,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "slowmo",
+     "rate": 0.12
+    },
+    {
+     "word": "كورة",
+     "do": "throw",
+     "prop": "ball",
+     "vx": -330,
+     "vy": -900,
+     "spin": 3
+    },
+    {
+     "word": "كورة",
+     "do": "pose",
+     "who": "bro",
+     "pose": "shocked",
+     "expr": "surprised"
+    },
+    {
+     "word": "وتوصلها",
+     "do": "dash",
+     "who": "hero",
+     "to": 1770,
+     "speed": 900
+    },
+    {
+     "word": "قبل",
+     "do": "pose",
+     "who": "hero",
+     "pose": "reachHigh",
+     "expr": "determined"
+    },
+    {
+     "word": "تطيح",
+     "do": "grab",
+     "who": "hero",
+     "prop": "ball"
+    },
+    {
+     "word": "تطيح",
+     "do": "expr",
+     "who": "hero",
+     "expr": "delighted",
+     "after": 0.2
+    }
+   ],
+   "same": true,
+   "hold": 0.8,
+   "actors": [
+    {
+     "id": "bro",
+     "x": 2150,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "ball",
+     "kind": "ball",
+     "x": 2080,
+     "y": -170,
+     "r": 30
+    }
+   ],
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "٥٠٠"
+   }
+  },
+  {
+   "say": "لأن من اليوم، تنقز مرة… وتصير أسرع واحد في الدنيا.",
+   "cam": {
+    "x": 1790,
+    "y": -390,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "normal"
+    },
+    {
+     "at": 0,
+     "do": "pose",
+     "who": "hero",
+     "pose": "hold",
+     "expr": "sly"
+    },
+    {
+     "word": "تنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 110,
+     "dur": 0.6
+    },
+    {
+     "word": "وتصير",
+     "do": "slowmo",
+     "rate": 0.08
+    },
+    {
+     "word": "أسرع",
+     "do": "expr",
+     "who": "hero",
+     "expr": "delighted"
+    }
+   ],
+   "beat": "القاعدة",
+   "same": true,
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "٥٠٠"
+   }
+  },
+  {
+   "say": "وتنقز مرة ثانية… وترجع عادي.",
+   "cam": {
+    "x": 1850,
+    "y": -370,
+    "zoom": 1.2
+   },
+   "ev": [
+    {
+     "word": "وتنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 110,
+     "dur": 0.6
+    },
+    {
+     "word": "وترجع",
+     "do": "normal"
+    },
+    {
+     "word": "عادي",
+     "do": "expr",
+     "who": "hero",
+     "expr": "happy"
+    },
+    {
+     "word": "عادي",
+     "do": "pose",
+     "who": "bro",
+     "pose": "idle",
+     "expr": "delighted"
+    }
+   ],
+   "same": true,
+   "hold": 1,
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "٥٠٠"
+   }
+  },
+  {
+   "say": "بس خلني أرجعك لأول مرة صارت فيها السالفة.",
+   "cam": {
+    "x": 180,
+    "y": -350,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [],
+   "beat": "من البداية",
+   "chapter": "أول مرة",
+   "place": "bedroom",
+   "time": "dawn",
+   "seed": 11,
+   "bedX": -60,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 110,
+     "dir": 1,
+     "expr": "asleep",
+     "y": -232,
+     "pose": "sleep",
+     "blanket": "#E59A4A"
+    }
+   ],
+   "props": [
+    {
+     "id": "alarm",
+     "kind": "alarm",
+     "x": 315,
+     "y": -206,
+     "hour": 7,
+     "min": 0
+    }
+   ]
+  },
+  {
+   "say": "المنبه يرن، وأنت متأخر على المدرسة.",
+   "cam": {
+    "x": 230,
+    "y": -300,
+    "zoom": 1.5
+   },
+   "ev": [
+    {
+     "word": "يرن",
+     "do": "ring",
+     "prop": "alarm",
+     "dur": 2
+    },
+    {
+     "word": "متأخر",
+     "do": "expr",
+     "who": "hero",
+     "expr": "shocked"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "تركض للصالة، وأمك تصب الشاي… وتنقز فوق السجادة.",
+   "cam": {
+    "x": -60,
+    "y": -370,
+    "zoom": 1.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "run",
+     "who": "hero",
+     "to": 60,
+     "speed": 420
+    },
+    {
+     "word": "تصب",
+     "do": "pour",
+     "prop": "dallah",
+     "into": "glass",
+     "dur": 2.6,
+     "level": 0.8
+    },
+    {
+     "word": "وتنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 130,
+     "dur": 0.7
+    },
+    {
+     "word": "وتنقز",
+     "do": "slowmo",
+     "rate": 0.08,
+     "after": 0.3
+    }
+   ],
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "sofaX": 560,
+   "rugX": 60,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 900,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "mom",
+     "x": -560,
+     "dir": 1,
+     "expr": "calm",
+     "pose": "pour"
+    }
+   ],
+   "props": [
+    {
+     "id": "dallah",
+     "kind": "dallah",
+     "on": "mom.F",
+     "handOff": [
+      46,
+      16
+     ]
+    },
+    {
+     "id": "glass",
+     "kind": "glass",
+     "x": -200,
+     "y": -122,
+     "level": 0.1
+    }
+   ]
+  },
+  {
+   "say": "وفجأة… الشاي ينزل بالقطّارة، وأمك ترمش في دقيقة.",
+   "cam": {
+    "x": -330,
+    "y": -330,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "shocked"
+    }
+   ],
+   "same": true,
+   "hold": 0.5
+  },
+  {
+   "say": "تطالع الساعة. ما مرت إلا ثانية.",
+   "cam": {
+    "x": 60,
+    "y": -390,
+    "zoom": 1.8
+   },
+   "ev": [
+    {
+     "word": "تطالع",
+     "do": "pose",
+     "who": "hero",
+     "pose": "think",
+     "expr": "curious"
+    },
+    {
+     "word": "ثانية",
+     "do": "expr",
+     "who": "hero",
+     "expr": "sly"
+    }
+   ],
+   "same": true
+  },
+  {
+   "say": "توصل المدرسة قبل الجرس، وقبل المدير… وقبل الشمس تقريباً.",
+   "cam": {
+    "x": 0,
+    "y": -360,
+    "zoom": 1.05,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "at": -0.5,
+     "do": "dash",
+     "who": "hero",
+     "to": 0,
+     "speed": 1000
+    },
+    {
+     "word": "المدرسة",
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "happy"
+    },
+    {
+     "word": "المدير",
+     "do": "pose",
+     "who": "hero",
+     "pose": "lookUp",
+     "expr": "curious"
+    },
+    {
+     "word": "تقريباً",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shrug",
+     "expr": "sly"
+    }
+   ],
+   "beat": "السلّم",
+   "chapter": "قبل الجرس",
+   "place": "school",
+   "time": "dawn",
+   "seed": 13,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -1300,
+     "dir": 1,
+     "expr": "determined"
+    }
+   ],
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "١"
+   }
+  },
+  {
+   "say": "في الحديقة، تشوت الكورة… وتسبقها، وتصير أنت الحارس.",
+   "cam": {
+    "x": 0,
+    "y": -420,
+    "zoom": 0.95
+   },
+   "ev": [
+    {
+     "word": "تشوت",
+     "do": "pose",
+     "who": "hero",
+     "pose": "run",
+     "expr": "determined",
+     "after": -0.2
+    },
+    {
+     "word": "تشوت",
+     "do": "throw",
+     "prop": "ball",
+     "vx": 560,
+     "vy": -1000,
+     "spin": 5
+    },
+    {
+     "word": "تشوت",
+     "do": "slowmo",
+     "rate": 0.1,
+     "after": 0.2
+    },
+    {
+     "word": "تشوت",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.5,
+     "after": -0.07
+    },
+    {
+     "word": "وتسبقها",
+     "do": "dash",
+     "who": "hero",
+     "to": 560,
+     "speed": 1000
+    },
+    {
+     "word": "وتسبقها",
+     "do": "lines"
+    },
+    {
+     "word": "الحارس",
+     "do": "turn",
+     "who": "hero",
+     "dir": -1
+    },
+    {
+     "word": "الحارس",
+     "do": "pose",
+     "who": "hero",
+     "pose": "reachHigh",
+     "expr": "determined"
+    }
+   ],
+   "chapter": "تلعب ضد نفسك",
+   "place": "park",
+   "time": "day",
+   "seed": 30,
+   "hold": 0.4,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -560,
+     "dir": 1,
+     "expr": "sly"
+    }
+   ],
+   "props": [
+    {
+     "id": "ball",
+     "kind": "ball",
+     "x": -450,
+     "y": -30,
+     "r": 30
+    }
+   ],
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "١٢"
+   }
+  },
+  {
+   "say": "تلعب ضد نفسك… وتخسر.",
+   "cam": {
+    "x": 480,
+    "y": -380,
+    "zoom": 1.4
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "normal"
+    },
+    {
+     "word": "وتخسر",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shrug",
+     "expr": "worried"
+    }
+   ],
+   "same": true,
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "١٢"
+   }
+  },
+  {
+   "say": "وفي السوق، هرم الحبحب كله يطيح.",
+   "cam": {
+    "x": 420,
+    "y": -380,
+    "zoom": 1.15
+   },
+   "ev": [
+    {
+     "at": 0.1,
+     "do": "walk",
+     "who": "hero",
+     "to": 180,
+     "speed": 330
+    },
+    {
+     "word": "يطيح",
+     "do": "topple",
+     "group": "melons",
+     "side": "left",
+     "up": 3.6,
+     "power": 1.2
+    },
+    {
+     "word": "يطيح",
+     "do": "expr",
+     "who": "hero",
+     "expr": "shocked"
+    },
+    {
+     "word": "يطيح",
+     "do": "slowmo",
+     "rate": 0.25,
+     "after": 0.12
+    }
+   ],
+   "chapter": "هرم الحبحب",
+   "place": "souq",
+   "time": "day",
+   "seed": 21,
+   "stall": {
+    "x": 600,
+    "w": 420,
+    "h": 110
+   },
+   "actors": [
+    {
+     "id": "hero",
+     "x": -120,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "seller",
+     "x": 960,
+     "dir": 1,
+     "expr": "calm",
+     "pose": "idle"
+    }
+   ],
+   "groups": [
+    {
+     "id": "melons",
+     "kind": "melon",
+     "x": 600,
+     "rows": 4,
+     "r": 34,
+     "tableH": 132,
+     "w": 420,
+     "seed": 5
+    }
+   ],
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "١٢"
+   }
+  },
+  {
+   "say": "تنقز… وترجّعه حبة حبة، قبل ما البيّاع يلتفت.",
+   "cam": {
+    "x": 520,
+    "y": -370,
+    "zoom": 1.1
+   },
+   "ev": [
+    {
+     "word": "تنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 100,
+     "dur": 0.5
+    },
+    {
+     "word": "تنقز",
+     "do": "slowmo",
+     "rate": 0.04
+    },
+    {
+     "word": "وترجّعه",
+     "do": "rebuild",
+     "who": "hero",
+     "group": "melons",
+     "dur": 2.8
+    },
+    {
+     "word": "وترجّعه",
+     "do": "dash",
+     "who": "hero",
+     "to": 430,
+     "speed": 900
+    },
+    {
+     "word": "حبة",
+     "do": "pose",
+     "who": "hero",
+     "pose": "carry"
+    },
+    {
+     "word": "حبة#2",
+     "do": "dash",
+     "who": "hero",
+     "to": 700,
+     "speed": 900
+    },
+    {
+     "word": "قبل",
+     "do": "dash",
+     "who": "hero",
+     "to": 380,
+     "speed": 900
+    },
+    {
+     "word": "البيّاع",
+     "do": "dash",
+     "who": "hero",
+     "to": 230,
+     "speed": 900
+    },
+    {
+     "word": "يلتفت",
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "sly",
+     "after": 0.3
+    }
+   ],
+   "same": true,
+   "hold": 1.2,
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "١٣"
+   }
+  },
+  {
+   "say": "يلتفت… ويلقى الهرم كامل، ويحك راسه.",
+   "cam": {
+    "x": 640,
+    "y": -380,
+    "zoom": 1.1
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "normal"
+    },
+    {
+     "word": "يلتفت",
+     "do": "pose",
+     "who": "seller",
+     "pose": "think",
+     "dir": -1,
+     "expr": "curious"
+    },
+    {
+     "word": "كامل",
+     "do": "expr",
+     "who": "hero",
+     "expr": "happy"
+    }
+   ],
+   "same": true,
+   "counter": {
+    "label": "مرات السرعة",
+    "value": "١٣"
+   }
+  },
+  {
+   "say": "بس فيه شي ما انتبهت له. الدقيقة عندهم… ساعة كاملة عندك.",
+   "cam": {
+    "x": 0,
+    "y": -370,
+    "zoom": 1.3,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "الدقيقة",
+     "do": "expr",
+     "who": "hero",
+     "expr": "worried"
+    }
+   ],
+   "beat": "الثمن",
+   "chapter": "ساعات لحالك",
+   "place": "rooftop",
+   "time": "sunset",
+   "seed": 50,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 0,
+     "dir": 1,
+     "expr": "calm"
+    }
+   ],
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "٣٠٠"
+   }
+  },
+  {
+   "say": "خويك يسولف لك، والكلمة تطلع منه في ساعة. تمل… وتمشي لحالك.",
+   "cam": {
+    "x": 60,
+    "y": -380,
+    "zoom": 1.2
+   },
+   "ev": [
+    {
+     "at": -1,
+     "do": "slowmo",
+     "rate": 0.05
+    },
+    {
+     "word": "تمل",
+     "do": "expr",
+     "who": "hero",
+     "expr": "sad"
+    },
+    {
+     "word": "وتمشي",
+     "do": "walk",
+     "who": "hero",
+     "to": -900,
+     "speed": 230
+    }
+   ],
+   "place": "street",
+   "time": "sunset",
+   "seed": 9,
+   "hold": 0.6,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -60,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "friend",
+     "x": 230,
+     "dir": -1,
+     "expr": "happy",
+     "pose": "wave"
+    }
+   ],
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "٩٠٠"
+   }
+  },
+  {
+   "say": "وفي ليلة، تنقز عشان ترجع عادي… وما ترجع.",
+   "cam": {
+    "x": 0,
+    "y": -370,
+    "zoom": 1.25
+   },
+   "ev": [
+    {
+     "at": -1,
+     "do": "slowmo",
+     "rate": 0.04
+    },
+    {
+     "word": "تنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 120,
+     "dur": 0.6
+    },
+    {
+     "word": "وما",
+     "do": "expr",
+     "who": "hero",
+     "expr": "worried"
+    }
+   ],
+   "beat": "اللفّة",
+   "chapter": "الدنيا ما ترجع",
+   "place": "livingroom",
+   "time": "night",
+   "seed": 7,
+   "sofaX": 560,
+   "rugX": 0,
+   "hold": 0.5,
+   "actors": [
+    {
+     "id": "hero",
+     "x": -160,
+     "dir": 1,
+     "expr": "calm"
+    },
+    {
+     "id": "bro",
+     "x": 250,
+     "dir": -1,
+     "expr": "happy",
+     "pose": "idle"
+    }
+   ],
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "٩٩٩"
+   }
+  },
+  {
+   "say": "تنقز، وتنقز، وتنقز… والدنيا للحين بطيئة.",
+   "cam": {
+    "x": -120,
+    "y": -390,
+    "zoom": 1.5
+   },
+   "ev": [
+    {
+     "word": "تنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 130,
+     "dur": 0.5
+    },
+    {
+     "word": "وتنقز",
+     "do": "jump",
+     "who": "hero",
+     "h": 130,
+     "dur": 0.5
+    },
+    {
+     "word": "وتنقز#2",
+     "do": "jump",
+     "who": "hero",
+     "h": 130,
+     "dur": 0.5
+    },
+    {
+     "word": "بطيئة",
+     "do": "pose",
+     "who": "hero",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "same": true,
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "٩٩٩"
+   }
+  },
+  {
+   "say": "وأخوك الصغير يمد لك يده… على مهله.",
+   "cam": {
+    "x": 180,
+    "y": -330,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "sad"
+    },
+    {
+     "word": "يمد",
+     "do": "pose",
+     "who": "bro",
+     "pose": "give",
+     "expr": "warm"
+    }
+   ],
+   "same": true,
+   "hold": 0.6,
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "٩٩٩"
+   }
+  },
+  {
+   "say": "وأول مرة ما تستعجل. توقف قدامه، وتنتظر.",
+   "cam": {
+    "x": 60,
+    "y": -350,
+    "zoom": 1.4
+   },
+   "ev": [
+    {
+     "word": "توقف",
+     "do": "walk",
+     "who": "hero",
+     "to": 60,
+     "speed": 160
+    },
+    {
+     "word": "وتنتظر",
+     "do": "expr",
+     "who": "hero",
+     "expr": "warm"
+    }
+   ],
+   "same": true,
+   "hold": 1,
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "١٠٠٠"
+   }
+  },
+  {
+   "say": "ساعة كاملة… لين توصل يده ليدك. وترجع الدنيا.",
+   "cam": {
+    "x": 150,
+    "y": -340,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "توصل",
+     "do": "walk",
+     "who": "hero",
+     "to": 85,
+     "speed": 60
+    },
+    {
+     "word": "وترجع",
+     "do": "normal"
+    },
+    {
+     "word": "الدنيا",
+     "do": "expr",
+     "who": "hero",
+     "expr": "delighted"
+    },
+    {
+     "word": "الدنيا",
+     "do": "pose",
+     "who": "bro",
+     "pose": "laugh",
+     "expr": "laugh"
+    }
+   ],
+   "same": true,
+   "hold": 0.8,
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "١٠٠٠"
+   }
+  },
+  {
+   "say": "طلع اللي يرجّعك مو النقزة… يرجّعك إنك تصبر لأحد.",
+   "cam": {
+    "x": 150,
+    "y": -390,
+    "zoom": 1.9
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "surprised"
+    },
+    {
+     "word": "تصبر",
+     "do": "expr",
+     "who": "hero",
+     "expr": "warm"
+    }
+   ],
+   "same": true,
+   "counter": {
+    "label": "ساعات لحالك",
+    "value": "صفر"
+   }
+  },
+  {
+   "say": "نفس الشارع، ونفس المطر. والكورة طارت… بس هالمرة تخليها تطيح.",
+   "cam": {
+    "x": 1880,
+    "y": -400,
+    "zoom": 1.1
+   },
+   "ev": [
+    {
+     "word": "طارت",
+     "do": "throw",
+     "prop": "ball",
+     "vx": -150,
+     "vy": -1000,
+     "spin": 3
+    },
+    {
+     "word": "طارت",
+     "do": "pose",
+     "who": "bro",
+     "pose": "lookUp",
+     "expr": "surprised"
+    },
+    {
+     "word": "طارت",
+     "do": "pose",
+     "who": "hero",
+     "pose": "lookUp",
+     "expr": "calm"
+    },
+    {
+     "word": "تخليها",
+     "do": "pose",
+     "who": "hero",
+     "pose": "idle",
+     "expr": "smile"
+    }
+   ],
+   "beat": "الرجعة",
+   "chapter": "نفس الشارع",
+   "hold": 1,
+   "place": "street",
+   "time": "day",
+   "rain": 1,
+   "seed": 6,
+   "actors": [
+    {
+     "id": "hero",
+     "x": 1650,
+     "dir": 1,
+     "expr": "warm"
+    },
+    {
+     "id": "bro",
+     "x": 2150,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "props": [
+    {
+     "id": "ball",
+     "kind": "ball",
+     "x": 2060,
+     "y": -170,
+     "r": 30
+    }
+   ]
+  },
+  {
+   "say": "وتمشي مع أخوك… خطوة خطوة، والمطر يبللكم.",
+   "cam": {
+    "move": "follow",
+    "on": "hero",
+    "zoom": 1.2,
+    "y": -340,
+    "lead": -60
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "turn",
+     "who": "bro",
+     "dir": -1
+    },
+    {
+     "at": 0,
+     "do": "walk",
+     "who": "bro",
+     "to": 1020,
+     "speed": 190
+    },
+    {
+     "word": "وتمشي",
+     "do": "walk",
+     "who": "hero",
+     "to": 840,
+     "speed": 130
+    },
+    {
+     "word": "خطوة",
+     "do": "expr",
+     "who": "hero",
+     "expr": "happy"
+    },
+    {
+     "word": "يبللكم",
+     "do": "expr",
+     "who": "bro",
+     "expr": "laugh"
+    }
+   ],
+   "same": true,
+   "hold": 0.6
+  },
+  {
+   "say": "لو صرت أسرع واحد في الدنيا… مين اللي بتبطّي عشانه؟",
+   "cam": {
+    "move": "follow",
+    "on": "hero",
+    "zoom": 1.05,
+    "y": -340,
+    "lead": -60
+   },
+   "ev": [],
+   "beat": "سؤالك",
+   "same": true
+  }
+ ]
+}
