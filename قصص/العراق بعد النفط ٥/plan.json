@@ -490,7 +490,7 @@
      "expr": "curious"
     }
    ],
-   "place": "rooftop",
+   "place": "iqroof",
    "time": "sunset",
    "seed": 50,
    "lit": true
@@ -565,8 +565,8 @@
      "id": "hm",
      "kind": "hammurabi",
      "x": 0,
-     "y": -110,
-     "scale": 1.1
+     "y": -190,
+     "scale": 0.88
     },
     {
      "id": "tt",
@@ -1149,8 +1149,8 @@
      "id": "av",
      "kind": "avatar",
      "x": 0,
-     "y": -20,
-     "scale": 1.05
+     "y": 20,
+     "scale": 0.95
     },
     {
      "id": "tt",

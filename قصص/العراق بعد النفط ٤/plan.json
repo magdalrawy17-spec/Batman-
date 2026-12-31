@@ -640,7 +640,7 @@
      "scale": 0.8
     }
    ],
-   "place": "rooftop",
+   "place": "iqroof",
    "time": "day",
    "seed": 9,
    "lit": true
