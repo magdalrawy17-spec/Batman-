@@ -1,0 +1,1902 @@
+{
+ "title": "العراق بعد النفط ١",
+ "dialect": "عراقي",
+ "length": "short",
+ "style": "note",
+ "hero": {},
+ "cast": {
+  "dad": {
+   "kind": "thobe",
+   "name": "أبو حمودي",
+   "head": "none",
+   "beard": "mustache",
+   "robe": "#C9D3DA",
+   "skin": "#C48A5E",
+   "scale": 1.02
+  },
+  "mom": {
+   "kind": "woman",
+   "name": "أم حمودي",
+   "robe": "#5B3A63",
+   "scarf": "#D98C5F",
+   "skin": "#D0966E"
+  },
+  "ham": {
+   "kind": "kid",
+   "name": "حمودي",
+   "topColor": "#2F9E77",
+   "pants": "#3D4F70",
+   "scale": 0.7
+  },
+  "diya": {
+   "kind": "girl",
+   "name": "حمدية",
+   "topColor": "#F06FA0",
+   "pants": "#6A4FA0",
+   "scale": 0.58
+  },
+  "eng": {
+   "kind": "man",
+   "name": "المهندس",
+   "topColor": "#F08A2E",
+   "pants": "#33466B",
+   "beard": "mustache"
+  },
+  "man2": {
+   "kind": "man",
+   "name": "الجار",
+   "topColor": "#3F78B5",
+   "pants": "#4A4038",
+   "beard": "none"
+  },
+  "wom": {
+   "kind": "woman",
+   "name": "الجارة",
+   "robe": "#2F5D62",
+   "scarf": "#E6D3B1"
+  }
+ },
+ "music": true,
+ "captions": true,
+ "shots": [
+  {
+   "say": "هاي عائلة أبو حمودي. عايشين ببغداد، حالهم حال أي عائلة عراقية.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.2,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "عائلة",
+     "do": "show",
+     "prop": "n1"
+    },
+    {
+     "word": "عائلة",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "عايشين",
+     "do": "expr",
+     "who": "dad",
+     "expr": "happy"
+    },
+    {
+     "word": "حالهم",
+     "do": "expr",
+     "who": "diya",
+     "expr": "delighted"
+    }
+   ],
+   "props": [
+    {
+     "id": "cl",
+     "kind": "clock",
+     "x": 150,
+     "y": -640,
+     "hour": 8,
+     "min": 5
+    },
+    {
+     "id": "fr",
+     "kind": "familyframe",
+     "x": -130,
+     "y": -640
+    },
+    {
+     "id": "co",
+     "kind": "cooler",
+     "x": 900,
+     "y": -30
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "عائلة أبو حمودي",
+     "sx": 1560,
+     "sy": 90
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -330,
+     "dir": 1,
+     "expr": "smile"
+    },
+    {
+     "id": "mom",
+     "x": -90,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "ham",
+     "x": 130,
+     "dir": 1,
+     "expr": "delighted"
+    },
+    {
+     "id": "diya",
+     "x": 310,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "sofaX": 560,
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "rugX": 0,
+   "lit": true
+  },
+  {
+   "say": "أبو حمودي موظف، وراتبه يمشّي البيت.",
+   "cam": {
+    "x": 0,
+    "y": -280,
+    "zoom": 1.2,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "موظف",
+     "do": "show",
+     "prop": "n1"
+    },
+    {
+     "word": "موظف",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "وراتبه",
+     "do": "pose",
+     "who": "dad",
+     "pose": "point",
+     "expr": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "dk",
+     "kind": "desk",
+     "x": 130,
+     "y": 0
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "موظف حكومي",
+     "sx": 960,
+     "sy": 170
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "blue",
+   "actors": [
+    {
+     "id": "dad",
+     "x": -430,
+     "dir": 1,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "أم حمودي تعرف وين يروح كل دينار.",
+   "cam": {
+    "x": -60,
+    "y": -330,
+    "zoom": 1.4,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "تعرف",
+     "do": "pose",
+     "who": "mom",
+     "pose": "think",
+     "expr": "sly"
+    },
+    {
+     "word": "دينار",
+     "do": "expr",
+     "who": "mom",
+     "expr": "smile"
+    }
+   ],
+   "props": [
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "وزيرة المالية",
+     "sx": 960,
+     "sy": 170
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "kitchen",
+   "time": "day",
+   "seed": 3,
+   "actors": [
+    {
+     "id": "mom",
+     "x": -60,
+     "dir": 1,
+     "expr": "smile"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "حمودي عمره عشر سنين، يفكك أي شي يلگيه.",
+   "cam": {
+    "x": 30,
+    "y": -210,
+    "zoom": 1.7
+   },
+   "ev": [
+    {
+     "word": "يفكك",
+     "do": "state",
+     "prop": "rd",
+     "set": "open"
+    },
+    {
+     "word": "يفكك",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "يفكك",
+     "do": "pose",
+     "who": "ham",
+     "pose": "point",
+     "expr": "delighted"
+    },
+    {
+     "word": "عشر",
+     "do": "show",
+     "prop": "n1"
+    }
+   ],
+   "props": [
+    {
+     "id": "rd",
+     "kind": "radio",
+     "x": 170,
+     "y": 0,
+     "scale": 1.0
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "حمودي، ١٠ سنين",
+     "sx": 960,
+     "sy": 150
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "green",
+   "actors": [
+    {
+     "id": "ham",
+     "x": -270,
+     "dir": 1,
+     "expr": "curious"
+    }
+   ]
+  },
+  {
+   "say": "وحمدية عمرها سبعة، وما تفارگ حصالتها.",
+   "cam": {
+    "x": 30,
+    "y": -190,
+    "zoom": 1.9
+   },
+   "ev": [
+    {
+     "word": "تفارگ",
+     "do": "state",
+     "prop": "pg",
+     "set": "coin"
+    },
+    {
+     "word": "حصالتها",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "تفارگ",
+     "do": "expr",
+     "who": "diya",
+     "expr": "delighted"
+    },
+    {
+     "word": "سبعة",
+     "do": "show",
+     "prop": "n1"
+    }
+   ],
+   "props": [
+    {
+     "id": "pg",
+     "kind": "piggy",
+     "x": 130,
+     "y": 0,
+     "scale": 1.25
+    },
+    {
+     "id": "n1",
+     "kind": "note",
+     "x": 0,
+     "y": 0,
+     "text": "حمدية، ٧ سنين",
+     "sx": 960,
+     "sy": 150
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "purple",
+   "actors": [
+    {
+     "id": "diya",
+     "x": -170,
+     "dir": 1,
+     "expr": "happy"
+    }
+   ]
+  },
+  {
+   "say": "اليوم، چانوا يتريگون عادي.",
+   "cam": {
+    "x": 40,
+    "y": -330,
+    "zoom": 1.25
+   },
+   "ev": [
+    {
+     "word": "يتريگون",
+     "do": "pose",
+     "who": "dad",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "tv",
+     "set": "off"
+    }
+   ],
+   "props": [
+    {
+     "id": "cl",
+     "kind": "clock",
+     "x": 150,
+     "y": -640,
+     "hour": 8,
+     "min": 5
+    },
+    {
+     "id": "fr",
+     "kind": "familyframe",
+     "x": -130,
+     "y": -640
+    },
+    {
+     "id": "tv",
+     "kind": "tv",
+     "x": -520,
+     "y": 0
+    },
+    {
+     "id": "tb",
+     "kind": "table",
+     "x": 60,
+     "y": 0
+    },
+    {
+     "id": "tr",
+     "kind": "teatray",
+     "x": 30,
+     "y": -112
+    },
+    {
+     "id": "br",
+     "kind": "bread",
+     "x": 170,
+     "y": -112
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -190,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "mom",
+     "x": 470,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "ham",
+     "x": 250,
+     "dir": -1,
+     "expr": "happy"
+    },
+    {
+     "id": "diya",
+     "x": 640,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "sofaX": 1100,
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "rugX": 0,
+   "lit": true
+  },
+  {
+   "say": "وما يدرون إن بالبصرة، آخر بير نفط نشف.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.05,
+    "move": "push",
+    "amt": 0.15
+   },
+   "ev": [
+    {
+     "word": "آخر",
+     "do": "state",
+     "prop": "j1",
+     "set": "off"
+    },
+    {
+     "word": "نفط",
+     "do": "state",
+     "prop": "j2",
+     "set": "off"
+    },
+    {
+     "word": "نشف",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    },
+    {
+     "word": "نشف",
+     "do": "pose",
+     "who": "eng",
+     "pose": "shocked",
+     "expr": "shocked"
+    },
+    {
+     "word": "نشف",
+     "do": "show",
+     "prop": "tt"
+    }
+   ],
+   "props": [
+    {
+     "id": "j1",
+     "kind": "pumpjack",
+     "x": -480,
+     "y": 0
+    },
+    {
+     "id": "j2",
+     "kind": "pumpjack",
+     "x": 600,
+     "y": 0
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "نشف",
+     "sy": 170
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "البصرة",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "eng",
+     "x": 60,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "خبر عاجل. خلص نفط العراق.",
+   "cam": {
+    "x": 0,
+    "y": -300,
+    "zoom": 1.1,
+    "move": "push",
+    "amt": 0.14
+   },
+   "ev": [
+    {
+     "word": "خبر",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    },
+    {
+     "word": "خلص",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "خلص",
+     "do": "shake",
+     "amp": 4
+    }
+   ],
+   "props": [
+    {
+     "id": "tv",
+     "kind": "tv",
+     "x": 0,
+     "y": 0,
+     "scale": 1.75
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "خلص النفط",
+     "sy": 135
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "red"
+  },
+  {
+   "say": "أبو حمودي يضحك، ويگول: وإحنا شعلينا؟ قابل عندنا نفط بالبيت؟",
+   "cam": {
+    "x": -120,
+    "y": -390,
+    "zoom": 1.8,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "يضحك",
+     "do": "pose",
+     "who": "dad",
+     "pose": "laugh",
+     "expr": "laugh"
+    },
+    {
+     "word": "شعلينا",
+     "do": "pose",
+     "who": "dad",
+     "pose": "shrug",
+     "expr": "sly"
+    },
+    {
+     "word": "بالبيت",
+     "do": "expr",
+     "who": "ham",
+     "expr": "curious"
+    }
+   ],
+   "props": [
+    {
+     "id": "cl",
+     "kind": "clock",
+     "x": 150,
+     "y": -640,
+     "hour": 8,
+     "min": 5
+    },
+    {
+     "id": "fr",
+     "kind": "familyframe",
+     "x": -130,
+     "y": -640
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -190,
+     "dir": 1,
+     "expr": "happy"
+    },
+    {
+     "id": "ham",
+     "x": 120,
+     "dir": -1,
+     "expr": "happy"
+    }
+   ],
+   "sofaX": 560,
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "rugX": 0,
+   "lit": true
+  },
+  {
+   "say": "عنده. البيت كله نفط، بس هو ما يشوفه.",
+   "cam": {
+    "x": 0,
+    "y": -420,
+    "zoom": 0.94,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "عنده",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "kind": "xhouse",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "orange",
+   "disc": false
+  },
+  {
+   "say": "أول شي، راتبه.",
+   "cam": {
+    "x": 300,
+    "y": -500,
+    "zoom": 1.55
+   },
+   "ev": [
+    {
+     "word": "راتبه",
+     "do": "state",
+     "prop": "h",
+     "set": 1
+    },
+    {
+     "word": "راتبه",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "kind": "xhouse",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "orange",
+   "disc": false
+  },
+  {
+   "say": "من كل مية دينار تدخل للدولة، ثمانية وثمانين تجي من النفط.",
+   "cam": {
+    "x": 0,
+    "y": -20,
+    "zoom": 1.12
+   },
+   "ev": [
+    {
+     "word": "ثمانية",
+     "do": "state",
+     "prop": "cn",
+     "set": "go"
+    },
+    {
+     "word": "وثمانين",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "cn",
+     "kind": "coins",
+     "x": 0,
+     "y": 0,
+     "scale": 1.0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "yellow",
+   "disc": false
+  },
+  {
+   "say": "ثاني شي، الكهرباء.",
+   "cam": {
+    "x": -300,
+    "y": -500,
+    "zoom": 1.55
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "h",
+     "set": 1
+    },
+    {
+     "word": "الكهرباء",
+     "do": "state",
+     "prop": "h",
+     "set": 2
+    },
+    {
+     "word": "الكهرباء",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "kind": "xhouse",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "orange",
+   "disc": false
+  },
+  {
+   "say": "أكثر من تسعين بالمية منها تطلع من محطات تحرگ غاز ونفط.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 0.95,
+    "move": "push",
+    "amt": 0.04
+   },
+   "ev": [
+    {
+     "word": "تسعين",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "تسعين",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "ch",
+     "kind": "chain",
+     "x": 0,
+     "y": -60
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "أكثر من ٩٠٪",
+     "sy": 150
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "blue",
+   "disc": false
+  },
+  {
+   "say": "وحتى الغاز، أغلبه يطلع ويا النفط من نفس البير. يوگف هذا، يوگف هذا.",
+   "cam": {
+    "x": 0,
+    "y": -130,
+    "zoom": 0.98,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "word": "يوگف",
+     "do": "state",
+     "prop": "w",
+     "set": "off"
+    },
+    {
+     "word": "يوگف",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.7
+    }
+   ],
+   "props": [
+    {
+     "id": "w",
+     "kind": "twowell",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "blue",
+   "disc": false
+  },
+  {
+   "say": "ثالث شي، الأكل والدوا.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.15
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "h",
+     "set": 2
+    },
+    {
+     "word": "الأكل",
+     "do": "state",
+     "prop": "h",
+     "set": 3
+    },
+    {
+     "word": "والدوا",
+     "do": "state",
+     "prop": "h",
+     "set": 4
+    },
+    {
+     "word": "الأكل",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    },
+    {
+     "word": "والدوا",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "kind": "xhouse",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "orange",
+   "disc": false
+  },
+  {
+   "say": "العراق يبيع نفط، ياخذ دولار، وبالدولار يشتري من برا.",
+   "cam": {
+    "x": 0,
+    "y": -270,
+    "zoom": 0.98
+   },
+   "ev": [
+    {
+     "word": "نفط",
+     "do": "state",
+     "prop": "tr",
+     "set": 1
+    },
+    {
+     "word": "دولار",
+     "do": "state",
+     "prop": "tr",
+     "set": 2
+    },
+    {
+     "word": "يشتري",
+     "do": "state",
+     "prop": "tr",
+     "set": 3
+    },
+    {
+     "word": "نفط",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "دولار",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "يشتري",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "tr",
+     "kind": "trade",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "green",
+   "disc": false
+  },
+  {
+   "say": "يعني اللي خلص مو بس بانزين. اللي خلص هو الشي اللي شايل البيت كله.",
+   "cam": {
+    "x": 0,
+    "y": -420,
+    "zoom": 0.94,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "state",
+     "prop": "h",
+     "set": 4
+    },
+    {
+     "word": "شايل",
+     "do": "state",
+     "prop": "h",
+     "set": 5
+    },
+    {
+     "word": "شايل",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.9
+    },
+    {
+     "word": "شايل",
+     "do": "shake",
+     "amp": 6
+    }
+   ],
+   "props": [
+    {
+     "id": "h",
+     "kind": "xhouse",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "grey",
+   "disc": false
+  },
+  {
+   "say": "أبو حمودي يبطل يضحك.",
+   "cam": {
+    "x": -190,
+    "y": -400,
+    "zoom": 2.0,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "يبطل",
+     "do": "expr",
+     "who": "dad",
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "id": "cl",
+     "kind": "clock",
+     "x": 150,
+     "y": -640,
+     "hour": 8,
+     "min": 5
+    },
+    {
+     "id": "fr",
+     "kind": "familyframe",
+     "x": -130,
+     "y": -640
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -190,
+     "dir": 1,
+     "expr": "laugh"
+    }
+   ],
+   "sofaX": 560,
+   "hold": 0.5,
+   "place": "livingroom",
+   "time": "day",
+   "seed": 7,
+   "rugX": 0,
+   "lit": true
+  },
+  {
+   "say": "يركض يعبي سيارته. بس بغداد كلها فكرت نفس الفكرة، وبنفس اللحظة.",
+   "cam": {
+    "move": "follow",
+    "on": "dad",
+    "zoom": 1.0,
+    "y": -330,
+    "lead": 120
+   },
+   "ev": [
+    {
+     "at": 0,
+     "do": "run",
+     "who": "dad",
+     "to": 1500,
+     "speed": 330
+    },
+    {
+     "at": 0.4,
+     "do": "run",
+     "who": "eng",
+     "to": 1200,
+     "speed": 330
+    },
+    {
+     "at": 0.7,
+     "do": "run",
+     "who": "man2",
+     "to": 900,
+     "speed": 340
+    },
+    {
+     "at": 1.1,
+     "do": "run",
+     "who": "wom",
+     "to": 600,
+     "speed": 330
+    }
+   ],
+   "props": [
+    {
+     "id": "car0",
+     "kind": "car",
+     "x": 1750,
+     "y": 0,
+     "scale": 1.45,
+     "color": "#E9E5DC"
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "street",
+   "time": "day",
+   "seed": 12,
+   "cars": false,
+   "signs": [
+    "كاهي وكيمر",
+    "صيرفة"
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -500,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "eng",
+     "x": -860,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "man2",
+     "x": -1150,
+     "dir": 1,
+     "expr": "shocked"
+    },
+    {
+     "id": "wom",
+     "x": -1450,
+     "dir": 1,
+     "expr": "worried"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "السره تلف شارع، وراه شارع، وراه منطقة كاملة.",
+   "cam": {
+    "x": 0,
+    "y": -250,
+    "zoom": 1.25,
+    "move": "pull",
+    "amt": 0.4
+   },
+   "ev": [
+    {
+     "word": "تلف",
+     "do": "state",
+     "prop": "q",
+     "set": "go",
+     "dur": 4.2
+    },
+    {
+     "word": "منطقة",
+     "do": "show",
+     "prop": "tt"
+    },
+    {
+     "word": "منطقة",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "q",
+     "kind": "cityqueue",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "tt",
+     "kind": "title",
+     "x": 0,
+     "y": 0,
+     "text": "سره البانزين",
+     "sy": 150
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "disc": false
+  },
+  {
+   "say": "ومن يوصل للمضخة… يلگاها فارغة.",
+   "cam": {
+    "x": -240,
+    "y": -330,
+    "zoom": 1.3,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "يلگاها",
+     "do": "pose",
+     "who": "dad",
+     "pose": "shrug",
+     "expr": "sad"
+    },
+    {
+     "word": "فارغة",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    }
+   ],
+   "props": [
+    {
+     "id": "pump",
+     "kind": "pump",
+     "x": -640,
+     "y": 0
+    },
+    {
+     "id": "c0",
+     "kind": "car",
+     "x": 0,
+     "y": 0,
+     "color": "#3E6FA8",
+     "scale": 1.45,
+     "flip": true
+    },
+    {
+     "id": "c1",
+     "kind": "car",
+     "x": 470,
+     "y": 0,
+     "color": "#E9E5DC",
+     "scale": 1.45,
+     "flip": true
+    },
+    {
+     "id": "c2",
+     "kind": "car",
+     "x": 940,
+     "y": 0,
+     "color": "#C9453B",
+     "scale": 1.45,
+     "flip": true
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "street",
+   "time": "sunset",
+   "seed": 12,
+   "cars": false,
+   "signs": [
+    "كاهي وكيمر",
+    "صيرفة"
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -380,
+     "dir": -1,
+     "expr": "worried"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "أم حمودي أذكى. راحت للسوگ. لگت الرفوف نصها فارغ،",
+   "cam": {
+    "x": -60,
+    "y": -340,
+    "zoom": 1.12
+   },
+   "ev": [
+    {
+     "word": "لگت",
+     "do": "state",
+     "prop": "sf",
+     "set": "go"
+    },
+    {
+     "word": "الرفوف",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    },
+    {
+     "word": "فارغ",
+     "do": "expr",
+     "who": "mom",
+     "expr": "shocked"
+    }
+   ],
+   "props": [
+    {
+     "id": "sf",
+     "kind": "halfshelf",
+     "x": 130,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "yellow",
+   "actors": [
+    {
+     "id": "mom",
+     "x": -620,
+     "dir": 1,
+     "expr": "determined",
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "say": "ورجعت بكيس طحين وثلاث شمعات.",
+   "cam": {
+    "x": 30,
+    "y": -230,
+    "zoom": 1.35
+   },
+   "ev": [
+    {
+     "word": "طحين",
+     "do": "show",
+     "prop": "fl"
+    },
+    {
+     "word": "طحين",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    },
+    {
+     "word": "وثلاث",
+     "do": "show",
+     "prop": "cd"
+    },
+    {
+     "word": "وثلاث",
+     "do": "sfx",
+     "type": "pop",
+     "g": 0.5
+    }
+   ],
+   "props": [
+    {
+     "id": "fl",
+     "kind": "flour",
+     "x": 0,
+     "y": 0,
+     "scale": 0.95
+    },
+    {
+     "id": "cd",
+     "kind": "candles",
+     "x": 330,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "اليوم الأول"
+    }
+   ],
+   "place": "burst",
+   "color": "yellow",
+   "actors": [
+    {
+     "id": "mom",
+     "x": -430,
+     "dir": 1,
+     "expr": "smile"
+    }
+   ]
+  },
+  {
+   "say": "وبالليل، حمدية تباوع من الشباك. البيوت تنطفي وحدة ورا الثانية.",
+   "cam": {
+    "x": 0,
+    "y": -440,
+    "zoom": 0.98,
+    "move": "push",
+    "amt": 0.08
+   },
+   "ev": [
+    {
+     "word": "تنطفي",
+     "do": "state",
+     "prop": "sk",
+     "set": "off",
+     "dur": 3.2
+    },
+    {
+     "word": "تنطفي",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.6
+    },
+    {
+     "word": "وحدة",
+     "do": "expr",
+     "who": "diya",
+     "expr": "worried"
+    }
+   ],
+   "props": [
+    {
+     "id": "sk",
+     "kind": "skyline",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "wf",
+     "kind": "sill",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "أول ليلة"
+    }
+   ],
+   "place": "burst",
+   "disc": false,
+   "hold": 0.6,
+   "actors": [
+    {
+     "id": "diya",
+     "x": -560,
+     "dir": 1,
+     "expr": "curious",
+     "y": -20,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "say": "بس مولدة الشارع بعدها تشتغل. والجيران كلهم يسمعون صوتها،",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.12,
+    "move": "push",
+    "amt": 0.05
+   },
+   "ev": [],
+   "props": [
+    {
+     "id": "gn",
+     "kind": "generator",
+     "x": 0,
+     "y": 0,
+     "scale": 1.15
+    },
+    {
+     "id": "fg",
+     "kind": "fuel",
+     "x": 0,
+     "y": -520
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "أول ليلة"
+    }
+   ],
+   "place": "street",
+   "time": "night",
+   "dark": 0.12,
+   "seed": 12,
+   "cars": false,
+   "signs": [
+    "كاهي وكيمر",
+    "صيرفة"
+   ],
+   "actors": [
+    {
+     "id": "dad",
+     "x": -430,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "eng",
+     "x": 420,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "man2",
+     "x": 620,
+     "dir": -1,
+     "expr": "sad"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "ويفكرون بنفس السؤال: شگد باقي بيها گاز؟",
+   "cam": {
+    "x": 0,
+    "y": -420,
+    "zoom": 1.55
+   },
+   "ev": [
+    {
+     "word": "شگد",
+     "do": "state",
+     "prop": "fg",
+     "set": "go"
+    },
+    {
+     "word": "السؤال",
+     "do": "pose",
+     "who": "dad",
+     "pose": "think",
+     "expr": "worried"
+    }
+   ],
+   "props": [],
+   "same": true
+  },
+  {
+   "say": "وفجأة… تسكت.",
+   "cam": {
+    "x": 0,
+    "y": -330,
+    "zoom": 1.1
+   },
+   "ev": [
+    {
+     "word": "تسكت",
+     "do": "state",
+     "prop": "gn",
+     "set": "off"
+    },
+    {
+     "word": "تسكت",
+     "do": "dark",
+     "a": 0.7,
+     "dur": 0.35
+    },
+    {
+     "word": "تسكت",
+     "do": "sfx",
+     "type": "thud",
+     "g": 0.9
+    },
+    {
+     "word": "تسكت",
+     "do": "pose",
+     "who": "dad",
+     "pose": "shocked",
+     "expr": "shocked"
+    }
+   ],
+   "props": [],
+   "same": true,
+   "hold": 1
+  },
+  {
+   "say": "حمدية تسأل: بابا، شوكت ترجع الكهرباء؟",
+   "cam": {
+    "x": 120,
+    "y": -280,
+    "zoom": 1.6,
+    "move": "push",
+    "amt": 0.06
+   },
+   "ev": [
+    {
+     "word": "بابا",
+     "do": "expr",
+     "who": "diya",
+     "expr": "sad"
+    }
+   ],
+   "props": [
+    {
+     "id": "fr",
+     "kind": "familyframe",
+     "x": -130,
+     "y": -640
+    },
+    {
+     "id": "tb",
+     "kind": "table",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": "ln",
+     "kind": "lantern",
+     "x": 0,
+     "y": -112
+    },
+    {
+     "id": "st",
+     "kind": "stamp",
+     "x": 0,
+     "y": 0,
+     "text": "بغداد",
+     "sub": "أول ليلة"
+    }
+   ],
+   "place": "livingroom",
+   "time": "night",
+   "dark": 0.74,
+   "seed": 7,
+   "rugX": 0,
+   "sofaX": 560,
+   "actors": [
+    {
+     "id": "dad",
+     "x": -230,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "mom",
+     "x": 240,
+     "dir": -1,
+     "expr": "worried"
+    },
+    {
+     "id": "ham",
+     "x": -420,
+     "dir": 1,
+     "expr": "worried"
+    },
+    {
+     "id": "diya",
+     "x": 410,
+     "dir": -1,
+     "expr": "curious"
+    }
+   ],
+   "lit": true
+  },
+  {
+   "say": "أبو حمودي يباوع لأم حمودي. وأول مرة بحياته… ما عنده جواب.",
+   "cam": {
+    "x": 0,
+    "y": -360,
+    "zoom": 1.45,
+    "move": "push",
+    "amt": 0.1
+   },
+   "ev": [
+    {
+     "word": "يباوع",
+     "do": "expr",
+     "who": "mom",
+     "expr": "sad"
+    },
+    {
+     "word": "عنده",
+     "do": "expr",
+     "who": "dad",
+     "expr": "sad"
+    }
+   ],
+   "props": [],
+   "same": true,
+   "hold": 1.4
+  }
+ ],
+ "thumb": {
+  "shot": 17,
+  "u": 0.9,
+  "words": [
+   "بيتك",
+   "نفط"
+  ]
+ }
+}
