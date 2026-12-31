@@ -79,7 +79,7 @@
    "scarf": "#3E8E9E"
   }
  },
- "music": true,
+ "music": false,
  "captions": true,
  "shots": [
   {
@@ -139,7 +139,7 @@
    },
    "ev": [
     {
-     "word": "الفلوس",
+     "word": "أكبر",
      "do": "state",
      "prop": "g",
      "set": "go"
@@ -164,7 +164,7 @@
      "y": 0,
      "up": true,
      "color": "#E8372C",
-     "dur": 3
+     "dur": 5.5
     },
     {
      "id": "tt",

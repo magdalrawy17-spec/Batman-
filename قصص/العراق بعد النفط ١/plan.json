@@ -69,7 +69,7 @@
    "scarf": "#FFFFFF"
   }
  },
- "music": true,
+ "music": false,
  "captions": true,
  "shots": [
   {
@@ -237,11 +237,6 @@
     "amt": 0.06
    },
    "ev": [
-    {
-     "word": "تعرف",
-     "do": "show",
-     "prop": "nb"
-    },
     {
      "word": "تعرف",
      "do": "sfx",
@@ -1680,11 +1675,11 @@
    },
    "ev": [
     {
-     "word": "تنطفي",
+     "word": "البيوت",
      "do": "state",
      "prop": "sk",
      "set": "off",
-     "dur": 3.2
+     "dur": 2.3
     },
     {
      "word": "تنطفي",

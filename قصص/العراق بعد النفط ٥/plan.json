@@ -83,74 +83,9 @@
    "scarf": "#3E8E9E"
   }
  },
- "music": true,
+ "music": false,
  "captions": true,
  "shots": [
-  {
-   "say": "مرت عشر سنين على ذاك الصبح.",
-   "cam": {
-    "x": 0,
-    "y": -300,
-    "zoom": 1.1,
-    "move": "push",
-    "amt": 0.06
-   },
-   "ev": [
-    {
-     "word": "عشر",
-     "do": "sfx",
-     "type": "pop",
-     "g": 0.5
-    },
-    {
-     "word": "عشر",
-     "do": "show",
-     "prop": "tt"
-    },
-    {
-     "at": 0,
-     "do": "state",
-     "prop": "ca",
-     "set": "go"
-    }
-   ],
-   "props": [
-    {
-     "id": "ca",
-     "kind": "calendar",
-     "x": 0,
-     "y": 20,
-     "unit": "السنة",
-     "n": 9,
-     "to": 10,
-     "scale": 1.1
-    },
-    {
-     "id": "tt",
-     "kind": "title",
-     "x": 0,
-     "y": 0,
-     "text": "بعد ١٠ سنين",
-     "sy": 130
-    },
-    {
-     "id": "st",
-     "kind": "stamp",
-     "x": 0,
-     "y": 0,
-     "text": "العراق",
-     "sub": "بعد ١٠ سنين"
-    },
-    {
-     "id": "br_",
-     "kind": "brand",
-     "x": 0,
-     "y": 0
-    }
-   ],
-   "place": "burst",
-   "color": "blue"
-  },
   {
    "say": "حمودي صار عمره عشرين. عنده ورشة ألواح شمسية، ويشتغلون وياه ثلاثين شاب.",
    "cam": {

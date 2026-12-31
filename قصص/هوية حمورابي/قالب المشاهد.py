@@ -32,7 +32,7 @@ tbl=[p("tb","table",0),p("ln","lantern",0,-112)]
 def part1():
     s("هاي عائلة أبو حمودي. عايشين ببغداد، حالهم حال أي عائلة عراقية.",P1(1.15,a=.1),[sh("عائلة","n1"),sfx("عائلة"),ex("عايشين","diya","delighted")],[N("عائلة أبو حمودي",sy=290)],("بغداد","اليوم الأول"),actors=[a("dad",-330,1,"smile"),a("mom",-90,1,"happy"),a("ham",130,1,"delighted"),a("diya",310,-1,"happy")],**home())
     s("أبو حمودي موظف، وراتبه يمشّي البيت.",P1(1.2,y=-280),[sh("موظف","n1"),sfx("موظف"),po("وراتبه","dad","point","smile")],[p("dk","desk",130),N("موظف حكومي",sy=170)],actors=[a("dad",-430,1,"happy")],**B("blue"))
-    s("أم حمودي تعرف وين يروح كل دينار.",P1(1.2,y=-300),[sh("تعرف","nb"),sfx("تعرف"),ex("دينار","mom","smile")],[p("nb","notebook",200,20,scale=.95,items=["أكل","كهرباء ومولدة","مدرسة","دوا الجدة"])],actors=[a("mom",-420,1,"sly")],**B("yellow"))
+    s("أم حمودي تعرف وين يروح كل دينار.",P1(1.2,y=-300),[sfx("تعرف"),ex("دينار","mom","smile")],[p("nb","notebook",200,20,scale=.95,items=["أكل","كهرباء ومولدة","مدرسة","دوا الجدة"])],actors=[a("mom",-420,1,"sly")],**B("yellow"))
     s("حمودي عمره عشر سنين، يفكك أي شي يلگيه.",cam(30,-210,1.7),[stt("يفكك","rd","open"),sfx("يفكك"),po("يفكك","ham","point","delighted"),sh("عشر","n1")],[p("rd","radio",170),N("حمودي، ١٠ سنين",sy=150)],actors=[a("ham",-270,1,"curious")],**B("green"))
     s("وحمدية عمرها سبعة، وما تفارگ حصالتها.",cam(30,-190,1.9),[stt("تفارگ","pg","coin"),sfx("حصالتها"),ex("تفارگ","diya","delighted"),sh("سبعة","n1")],[p("pg","piggy",130,scale=1.25),N("حمدية، ٧ سنين",sy=150)],actors=[a("diya",-170,1,"happy")],**B("purple"))
     s("اليوم، چانوا يتريگون عادي.",P1(1.15),[po("يتريگون","dad","laugh","laugh")],spread,actors=[a("dad",-250,1,"happy"),a("mom",420,-1,"happy"),a("ham",-60,1,"happy"),a("diya",290,-1,"happy")],**home())
@@ -55,7 +55,7 @@ def part1():
     s("ومن يوصل للمضخة… يلگاها فارغة.",P1(1.2,x=-200),[po("يلگاها","dad","shrug","sad"),say("فارغة","dad","خلص؟!",1.6),sfx("فارغة","thud",.6)],[p("pump","pump",-620)]+[p(f"c{i}","car",60+i*470,color=c,scale=1.45,flip=True) for i,c in enumerate(["#3E6FA8","#E9E5DC","#C9453B"])],hold=.7,actors=[a("dad",-340,-1,"worried")],**street("sunset"))
     s("أم حمودي أذكى. راحت للسوگ. لگت الرفوف نصها فارغ،",cam(-60,-340,1.12),[stt("لگت","sf","go"),sfx("الرفوف"),ex("فارغ","mom","shocked")],[p("sf","halfshelf",130)],actors=[a("mom",-620,1,"determined",scale=1.3)],**B("yellow"))
     s("ورجعت بكيس طحين وثلاث شمعات.",cam(30,-230,1.35),[sh("بكيس","fl"),sfx("طحين","thud",.6),sh("وثلاث","cd"),sfx("وثلاث")],[p("fl","flour",0,scale=.95),p("cd","candles",330)],actors=[a("mom",-430,1,"smile")],**B("yellow"))
-    s("وبالليل، حمدية تباوع من الشباك. البيوت تنطفي وحدة ورا الثانية.",P1(.98,y=-440,a=.08),[stt("تنطفي","sk","off",dur=3.2),sfx("تنطفي","thud",.6),ex("وحدة","diya","worried")],[p("sk","skyline"),p("wf","sill")],("بغداد","أول ليلة"),hold=.6,actors=[a("diya",-560,1,"curious",y=-20,scale=1.0)],**B("night",disc=False))
+    s("وبالليل، حمدية تباوع من الشباك. البيوت تنطفي وحدة ورا الثانية.",P1(.98,y=-440,a=.08),[stt("البيوت","sk","off",dur=2.3),sfx("تنطفي","thud",.6),ex("وحدة","diya","worried")],[p("sk","skyline"),p("wf","sill")],("بغداد","أول ليلة"),hold=.6,actors=[a("diya",-560,1,"curious",y=-20,scale=1.0)],**B("night",disc=False))
     s("وبالمستشفى، الكهرباء تنگطع بنص عملية.",P1(1.05,y=-360),[stt("تنگطع","op","off"),W("تنگطع","dark",a=.72,dur=.2),sfx("تنگطع","thud",.9),po("عملية","doc","shocked","shocked")],[p("op","opbed",60)],actors=[a("doc",-190,1,"determined"),a("nurse",330,-1,"determined")],**hosp("day",dark=.1))
     s("ثواني ظلمة… وتشتغل مولدة المستشفى. والدكتور يكمل.",cam(0,-360,1.12),[stt("وتشتغل","op","on"),W("وتشتغل","dark",a=0,dur=.3),sfx("وتشتغل"),po("يكمل","doc","idle","determined"),say("يكمل","doc","كملوا!",1.4)],same=True,hold=.8)
     s("بالشارع، مولدة المنطقة بعدها تشتغل. وكل الجيران يفكرون بنفس السؤال: شگد باقي بيها گاز؟",P1(1.1),[stt("شگد","fg","go"),say("شگد","dad","شگد باقي بيها؟",2.2),po("شگد","dad","think","worried")],[p("gn","generator",40,scale=1.15),p("fg","fuel",40,-470)],actors=[a("dad",-400,1,"worried"),a("eng",440,-1,"worried"),a("man2",640,-1,"sad")],**street("night",dark=.1))
@@ -85,7 +85,7 @@ def part2():
     s("أبو حمودي يطلع للشارع. وما يريد أحد يشوف وجهه.",P1(1.3,a=.12),[A(.3,"turn","dad",dir=-1)],actors=[a("dad",0,1,"sad")],hold=1.2,**street("night",power=False,dark=.3))
 def part3():
     s("من تصرف الدولة أكثر من اللي يدخل إلها، گدامها حل سهل: تطبع فلوس.",P1(1.0,y=-360),[stt("تطبع","pr","go"),sfx("تطبع")],[p("pr","press")],("العراق","الشهر الثالث"),**B("green"))
-    s("والحل السهل، هو أكبر مشكلة. لأن الفلوس زادت، بس البضاعة ما زادت. فالسعر يصعد.",cam(0,-300,1.05),[stt("الفلوس","g","go"),sfx("يصعد","thud",.7),sh("يصعد","tt")],[p("g","graph",0,up=True,color="#E8372C",dur=3),T("الأسعار",sy=130)],**B("red"))
+    s("والحل السهل، هو أكبر مشكلة. لأن الفلوس زادت، بس البضاعة ما زادت. فالسعر يصعد.",cam(0,-300,1.05),[stt("أكبر","g","go"),sfx("يصعد","thud",.7),sh("يصعد","tt")],[p("g","graph",0,up=True,color="#E8372C",dur=5.5),T("الأسعار",sy=130)],**B("red"))
     s("كيس الطحين اللي چان بشغل يومين، صار بشغل أسبوعين.",cam(60,-300,1.05),[stt("صار","pb","go"),sfx("صار","thud",.7)],[p("pb","pricebag")],**B("orange",disc=False))
     s("فالناس تعوف الفلوس، وترجع للمقايضة. طبقة بيض بكيس چاي.",cam(0,-230,1.2),[sfx("طبقة"),sfx("بكيس")],[p("bt","barter")],**B("yellow",disc=False))
     s("وحمودي يصلّح راديو الجيران، وياخذ أجرته بصل.",cam(40,-220,1.6),[stt("يصلّح","rd","open"),say("أجرته","ham","أجرتي؟ كيلو بصل!",2.2),po("أجرته","ham","laugh","laugh")],[p("rd","radio",170)],actors=[a("ham",-240,1,"determined")],**B("green"))
@@ -103,7 +103,7 @@ def part3():
     s("وهو مو وحده. المطارات مزدحمة بناس تفكر نفس تفكيره. وكل دكتور يطلع، يخلي وراه مستشفى أضعف.",P1(.95,y=-330,a=.03),[stt("يطلع","pl","go"),sh("مستشفى","n1"),sfx("مستشفى"),ex("يطلع","doc","sad")],[p("pl","plane",420,-60,scale=1.1),N("كل دكتور يطلع = مستشفى أضعف",sy=880)],("المطار","نهاية السنة"),actors=[a("doc",-640,1,"sad"),a("nurse",-470,1,"worried"),a("eng",-300,1,"sad"),a("wom",-130,1,"worried")],place="iqairport",time="sunset")
     s("أم حمودي ما تجاوبه. تفتح إيدها، وبيها نواية تمر.",cam(0,-280,1.2,move="push",amt=.08),[sfx("نواية"),],[p("sd","seed",0,60)],("بغداد","نفس الليلة"),**B("night"))
     s("وتگول: جدك ما چان عنده بير نفط. جدك چان عنده گاع.",cam(0,-370,1.6,move="push",amt=.06),[say("جدك","mom","جدك ما چان عنده بير نفط",2.4),say("جدك#2","mom","جدك چان عنده گاع",2.2),ex("گاع","dad","surprised")],tbl,actors=[a("dad",-230,1,"sad"),a("mom",240,-1,"warm")],**night())
-    s("باچر الصبح، العائلة تحمّل غراضها على زمال أبو جاسم. وتطلع من بغداد.",dict(move="follow",on="dad",zoom=1.0,y=-330,lead=160),[A(0,"walk","dad",to=700),A(0,"walk","mom",to=480),A(0,"walk","ham",to=330),A(0,"walk","diya",to=200),A(0,"move",prop="dn",to=960,dur=9,linear=True)],[p("dn","donkey",260,scale=1.25,saddle=True)],("بغداد","بداية جديدة"),hold=1.4,actors=[a("dad",0,1,"determined"),a("mom",-220,1,"smile"),a("ham",-370,1,"happy"),a("diya",-500,1,"happy")],**street("dawn",shut=True))
+    s("باچر الصبح، العائلة تحمّل غراضها على زمال أبو جاسم.",dict(move="follow",on="dad",zoom=1.0,y=-330,lead=160),[A(0,"walk","dad",to=700),A(0,"walk","mom",to=480),A(0,"walk","ham",to=330),A(0,"walk","diya",to=200),A(0,"move",prop="dn",to=960,dur=9,linear=True)],[p("dn","donkey",260,scale=1.25,saddle=True)],("بغداد","بداية جديدة"),hold=1.4,actors=[a("dad",0,1,"determined"),a("mom",-220,1,"smile"),a("ham",-370,1,"happy"),a("diya",-500,1,"happy")],**street("dawn",shut=True))
 def part4():
     s("الگاع اللي عافها الجد، صارت بيضة. مو ثلج… ملح.",P1(1.0),[sh("ملح","tt"),sfx("ملح","thud",.7),ex("ملح","dad","shocked"),ex("ملح","ham","sad")],[T("ملح")],("گاع الجد","السنة الثانية"),actors=[a("dad",-260,1,"curious"),a("mom",-60,1,"worried"),a("ham",120,1,"curious"),a("diya",260,1,"curious")],**farm(green=0))
     s("أغلب الأراضي المسقية بوسط وجنوب العراق بيها ملوحة. لأن المي يتبخر، والملح يبقى.",cam(0,-60,.98),[stt("يتبخر","sc","go"),sfx("يبقى")],[p("sc","saltcut")],**B("orange",disc=False))
@@ -126,9 +126,11 @@ def part4():
     s("بس لأول مرة، الناس ما تسأل: شوكت ينزل الراتب؟ تسأل: شنو نگدر نسوي؟",P1(1.1),[say("شنو","man2","شنو نگدر نسوي؟",2.2),po("شنو","man2","point","determined"),ex("شنو","eng","happy"),ex("شنو","wom","happy")],actors=[a("man2",-200,1,"calm"),a("eng",60,-1,"curious"),a("wom",260,-1,"curious"),a("elder",-420,1,"calm")],**street("day"))
     s("وبيوم، تجي سيارة غريبة للقرية. ينزل منها رجال، ويسأل: وين ألگى المهندس حمودي؟",P1(1.05),[A(0,"move",prop="cr",to=520,dur=2.2),say("وين","suit","وين ألگى المهندس حمودي؟",2.6),ex("المهندس","ham","shocked")],[p("cr","car",1300,scale=1.5,color="#22262F",flip=True)],("القرية","السنة الخامسة"),actors=[a("ham",-330,1,"curious",scale=.86),a("suit",180,-1,"smile")],**farm(green=1,panels=True))
     s("حمودي عمره خمسطعش سنة. وإيده كلها طين.",cam(-300,-330,1.8,move="push",amt=.08),[ex("طين","ham","smile"),say("طين","ham","آني حمودي",1.8)],same=True,hold=1.4)
-def part5():
+def inter():
     s("مرت عشر سنين على ذاك الصبح.",P1(1.1,y=-300),[sfx("عشر"),sh("عشر","tt")],[p("ca","calendar",0,20,unit="السنة",n=9,to=10,scale=1.1),T("بعد ١٠ سنين",sy=130)],("العراق","بعد ١٠ سنين"),**B("blue"))
     S[-1]["ev"].append(at0("ca","go"))
+def part5():
+    CTX["st"]=("العراق","بعد ١٠ سنين")
     s("حمودي صار عمره عشرين. عنده ورشة ألواح شمسية، ويشتغلون وياه ثلاثين شاب.",P1(1.0,y=-330),[sfx("ورشة"),ex("عشرين","ham10","delighted")],[p("ws","workshop",60)],actors=[a("ham10",-720,1,"happy")],**B("orange"))
     s("حمدية عمرها سبعطعش. تدرس حتى تصير دكتورة، بنفس المستشفى اللي ركض بيها أبوها إله بنص الليل.",P1(1.1,y=-340),[ex("دكتورة","diya10","delighted"),say("دكتورة","diya10","هنا نجيت… وهنا أشتغل",2.8)],[p("bd","beds",140)],("المستشفى","بعد ١٠ سنين"),actors=[a("diya10",-420,1,"happy"),a("drw",-180,-1,"warm")],**hosp())
     s("أم حمودي عدها معمل دبس. وأبو جاسم اشترى تكسي كهربائي. بس الزمال… ما باعه.",P1(1.0),[sfx("دبس"),say("الزمال","elder","هذا؟ ما ينباع!",2.2),po("الزمال","elder","laugh","laugh")],[p("db","dibis",-560,scale=.55),p("cr","car",300,scale=1.5,color="#F2B632",taxi=True),p("dn","donkey",690,scale=1.1,saddle=True)],("بغداد","بعد ١٠ سنين"),actors=[a("mom",-330,-1,"happy"),a("elder",30,1,"happy")],**street("day"))
@@ -155,6 +157,8 @@ D="قصص/العراق بعد النفط/";os.makedirs(D,exist_ok=True);full="# 
 for i,f in enumerate([part1,part2,part3,part4,part5]):
     S.clear();f();n=f"العراق بعد النفط {AN[i]}"
     used={x["id"] for q in S for x in q.get("actors",[])}
-    os.makedirs("قصص/"+n,exist_ok=True);json.dump(dict(title=n,dialect="عراقي",length="short",style="note",hero={},cast={k:v for k,v in cast.items() if k in used},music=True,captions=True,shots=S,thumb=dict(shot=0,u=.5,words=["العراق","بعد","النفط"])),open(f"قصص/{n}/plan.json","w"),ensure_ascii=False,indent=1)
+    os.makedirs("قصص/"+n,exist_ok=True);json.dump(dict(title=n,dialect="عراقي",length="short",style="note",hero={},cast={k:v for k,v in cast.items() if k in used},music=False,captions=True,shots=S,thumb=dict(shot=0,u=.5,words=["العراق","بعد","النفط"])),open(f"قصص/{n}/plan.json","w"),ensure_ascii=False,indent=1)
     t="\n".join(q["say"] for q in S)+"\n";open(D+f"مقطع {i+1}.txt","w").write(t);w=len(t.split());tot+=w;full+=f"\n## المقطع {i+1}: {TT[i]}\n\n"+t.replace("\n","\n\n");print(i+1,w,len(S))
 open(D+"السكربت كامل.md","w").write(full);print(tot,round(tot/2.08/60,2))
+
+S.clear();inter();os.makedirs("قصص/العراق بعد النفط فاصل",exist_ok=True);json.dump(dict(title="العراق بعد النفط فاصل",dialect="عراقي",length="short",style="note",hero={},cast={},music=False,captions=False,shots=S,thumb=dict(shot=0,u=.5,words=["بعد","عشر"])),open("قصص/العراق بعد النفط فاصل/plan.json","w"),ensure_ascii=False,indent=1)
